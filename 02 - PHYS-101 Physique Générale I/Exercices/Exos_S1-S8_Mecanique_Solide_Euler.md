@@ -46,6 +46,15 @@ tags:
 >    Quand $t \to \infty$, $e^{-\beta t} \to 0$, d'où l'asymptote verticale :
 >    $$x_{\max} = \frac{v_0\cos 45^\circ}{\beta} = \frac{20 \times \frac{\sqrt{2}}{2}}{0.2} = 50\sqrt{2} \approx \mathbf{70.71\text{ m}}$$
 
+> [!abstract]- Théorie brute (Rappel de cours) — Balistique avec frottement visqueux linéaire
+> - **Modèle de frottement fluide visqueux (régime laminaire / Stokes)** : force dissipative opposée au vecteur vitesse $\vec{F}_f = -b\vec{v}$ ($b > 0$ en $[\text{kg/s}]$ ou $[\text{N}\cdot\text{s/m}]$).
+> - **Équations différentielles découplées** dans un repère galiléen $(O, \hat{x}, \hat{z})$ avec $\vec{g} = -g\hat{z}$ et $\beta = \dfrac{b}{m}$ $[\text{s}^{-1}]$ :
+>   $$\begin{cases} m\ddot{x} = -b\dot{x} \\ m\ddot{z} = -mg - b\dot{z} \end{cases} \iff \begin{cases} \ddot{x} + \beta\dot{x} = 0 \\ \ddot{z} + \beta\dot{z} = -g \end{cases}$$
+> - **Intégration analytique exacte** (avec $(x(0), z(0)) = (x_0, z_0)$ et $(\dot{x}(0), \dot{z}(0)) = (v_{0x}, v_{0z})$) :
+>   - *Axe horizontal* : $\dot{x}(t) = v_{0x} e^{-\beta t} \implies x(t) = x_0 + \dfrac{v_{0x}}{\beta}\big(1 - e^{-\beta t}\big)$, qui possède une **asymptote verticale** en $x_{\max} = x_0 + \dfrac{v_{0x}}{\beta}$ lorsque $t \to \infty$.
+>   - *Axe vertical* : solution particulière constante $\dot{z}_p = v_{\lim} = -\dfrac{g}{\beta}$ (**vitesse limite de chute**, trouvée directement en posant $\ddot{z} = 0$ !) + solution homogène $C e^{-\beta t}$, soit :
+>     $$\dot{z}(t) = -\frac{g}{\beta} + \left(v_{0z} + \frac{g}{\beta}\right)e^{-\beta t}, \qquad z(t) = z_0 - \frac{g}{\beta}t + \frac{1}{\beta}\left(v_{0z} + \frac{g}{\beta}\right)\big(1 - e^{-\beta t}\big)$$
+
 ---
 
 ### Exercice 2 — Oscillateur harmonique vertical avec poulie (S3) `[Niveau 2 : Série / Examen]`
@@ -69,6 +78,15 @@ tags:
 >    - En posant $u(t) = x(t) - \bar{x}$ ($\ddot{u} = \ddot{x}$), la constante disparaît :
 >      $$\ddot{u} + \frac{4k}{m}u = 0 \implies \omega = \sqrt{\frac{4k}{m}} = \mathbf{2\sqrt{\frac{k}{m}}}$$
 >    *(La poulie double le bras de déformation du ressort et multiplie la raideur apparente par $4$ !)*
+
+> [!abstract]- Théorie brute (Rappel de cours) — Systèmes masse–poulie–ressort & Décalage d'équilibre
+> - **Propriétés d'une corde inextensible sans masse et d'une poulie sans masse ni inertie** :
+>   1. La norme $T$ de la tension est **uniforme** tout le long d'une même corde ($m_{\text{corde}} = 0 \implies \sum\vec{F} = \vec{0}$ sur tout segment).
+>   2. Sur tout nœud ou poulie de masse nulle, la somme des forces est nulle à tout instant (ex. jonction corde–ressort : $T = k(y - l_0)$ ; poulie mobile soutenue par 2 brins : force résultante $2T$ vers le haut).
+>   3. **Contrainte cinématique de longueur** : exprimer la longueur totale constante $L$ de la corde en fonction des coordonnées des éléments mobiles (ex. $2x - y = \text{cste} \implies \dot{y} = 2\dot{x} \implies \ddot{y} = 2\ddot{x}$).
+> - **Résolution d'un oscillateur harmonique décalé $\ddot{x} + \omega^2 x = C_{\text{cste}}$** :
+>   1. Déterminer la position d'équilibre $\bar{x}$ en annulant l'accélération ($\ddot{x} = 0 \implies \bar{x} = C_{\text{cste}}/\omega^2$).
+>   2. Poser l'écart à l'équilibre $u(t) = x(t) - \bar{x}$ ($\ddot{u} = \ddot{x}$), ce qui élimine toutes les constantes : $\ddot{u} + \omega^2 u = 0$, de pulsation propre $\omega = \sqrt{k_{\text{eff}}/m}$ et de solution $x(t) = \bar{x} + A\cos(\omega t) + B\sin(\omega t)$.
 
 ---
 
@@ -103,6 +121,19 @@ tags:
 >
 > ![[phys101_potentiel_stabilite_anneau.png]]
 
+> [!abstract]- Théorie brute (Rappel de cours) — Potentiel effectif, Bifurcation de Stabilité & Petites Oscillations
+> - **Équation du mouvement issue d'un potentiel (ou potentiel effectif) à 1 ddl $\theta$** :
+>   Lorsqu'un point de masse $m$ évolue sans frottement sur un cercle de rayon $R$ tournant à vitesse angulaire imposée $\Omega$ autour d'un axe vertical, son équation tangentielle selon $\vec{e}_\theta$ ($mR\ddot{\theta} - mR\Omega^2\sin\theta\cos\theta = -mg\sin\theta$) s'écrit :
+>   $$mR^2\ddot{\theta} = -\frac{dV_{\text{eff}}}{d\theta}, \qquad \text{avec } V_{\text{eff}}(\theta) = \underbrace{-mgR\cos\theta}_{V_g(\theta)} \underbrace{-\frac{1}{2}m\Omega^2(R\sin\theta)^2}_{V_{\text{centrifuge}}(\theta)}$$
+> - **Recherche des équilibres & Critère de stabilité par la dérivée seconde** :
+>   1. *Équilibres $\theta_0$* : résoudre $V'_{\text{eff}}(\theta_0) = 0$ (toujours factoriser plutôt que diviser par $\sin\theta$ pour ne pas perdre $0$ et $\pi$ !).
+>   2. *Stabilité* : évaluer $V''_{\text{eff}}(\theta_0)$ :
+>      - **$V''_{\text{eff}}(\theta_0) > 0$** (minimum local) $\implies$ **équilibre STABLE** ;
+>      - **$V''_{\text{eff}}(\theta_0) < 0$** (maximum local) $\implies$ **équilibre INSTABLE**.
+> - **Pulsation $\omega$ des petites oscillations autour d'un équilibre stable $\theta_0$** :
+>   En posant $u(t) = \theta(t) - \theta_0 \ll 1$, le développement de Taylor $V'_{\text{eff}}(\theta_0 + u) \simeq V''_{\text{eff}}(\theta_0)\,u$ donne $mR^2\ddot{u} + V''_{\text{eff}}(\theta_0)u = 0$, d'où directement :
+>   $$\omega = \sqrt{\frac{V''_{\text{eff}}(\theta_0)}{mR^2}}$$
+
 ---
 
 ### Exercice 4 — Oscillateur amorti et forcé : Méthode matricielle $2 \times 2$ (S5) `[Niveau 2 : Série / Examen]`
@@ -130,6 +161,18 @@ tags:
 >    - $\omega_r = \sqrt{\omega_0^2 - 2\gamma^2} = \sqrt{16 - 2} = \sqrt{14} \approx \mathbf{3.74\text{ rad/s}}$.
 >    - $e^{-\gamma t_{95}} = 0.05 \implies t_{95} = -\dfrac{\ln(0.05)}{1} \approx \mathbf{3.00\text{ s}}$.
 
+> [!abstract]- Théorie brute (Rappel de cours) — Oscillateur Amorti Forcé & Méthode Matricielle $2 \times 2$
+> - **Forme canonique normalisée** (toujours diviser par $m$ d'abord !) :
+>   $$\ddot{x} + 2\gamma\dot{x} + \omega_0^2 x = F_0\sin(\omega t) + F_1\cos(\omega t), \qquad \omega_0 = \sqrt{\frac{k}{m}}, \quad \gamma = \frac{b}{2m}$$
+> - **Régime libre sous-critique ($\gamma < \omega_0$)** :
+>   $$x_h(t) = e^{-\gamma t}\big(A\cos\Omega t + B\sin\Omega t\big), \qquad \Omega = \sqrt{\omega_0^2 - \gamma^2}, \quad \tau = \frac{1}{2\gamma} = \frac{m}{b}, \quad Q = \Omega\tau$$
+> - **Régime forcé stationnaire $x_p(t) = \alpha_0\sin(\omega t) + \alpha_1\cos(\omega t)$ (Système $2 \times 2$ de Müllhaupt)** :
+>   En identifiant les coefficients de $\sin(\omega t)$ (1ʳᵉ ligne) et de $\cos(\omega t)$ (2ᵉ ligne) :
+>   $$\begin{pmatrix} \omega_0^2 - \omega^2 & -2\gamma\omega \\ 2\gamma\omega & \omega_0^2 - \omega^2 \end{pmatrix}\begin{pmatrix} \alpha_0 \\ \alpha_1 \end{pmatrix} = \begin{pmatrix} F_0 \\ F_1 \end{pmatrix}, \qquad \det = (\omega_0^2 - \omega^2)^2 + (2\gamma\omega)^2$$
+>   $$\text{Inverse } 2\times 2 : \; \begin{pmatrix} a & -c \\ c & a \end{pmatrix}^{-1} = \frac{1}{a^2 + c^2}\begin{pmatrix} a & c \\ -c & a \end{pmatrix}$$
+> - **Amplitude stationnaire & Pulsation de résonance d'amplitude** :
+>   $$\hat{\alpha}(\omega) = \sqrt{\alpha_0^2 + \alpha_1^2} = \frac{\sqrt{F_0^2 + F_1^2}}{\sqrt{(\omega_0^2 - \omega^2)^2 + 4\gamma^2\omega^2}}, \qquad \omega_r = \sqrt{\omega_0^2 - 2\gamma^2} = \sqrt{\frac{k}{m} - \frac{b^2}{2m^2}}$$
+
 ---
 
 ### Exercice 5 — Cinématique en repère tournant via Poisson (S6) `[Niveau 2 : Série / Examen]`
@@ -151,6 +194,17 @@ tags:
 >    $$m\big(\ddot{r} - r\omega^2\sin^2\theta_0\big) = -mg\cos\theta_0 \implies \ddot{r} - \omega^2\sin^2\theta_0\, r = -g\cos\theta_0$$
 >    - Équilibre ($\ddot{r} = 0$) : $r_{\text{eq}} = \dfrac{g\cos\theta_0}{\omega^2\sin^2\theta_0}$.
 >    - En posant $u = r - r_{\text{eq}}$, on a $\ddot{u} - (\omega^2\sin^2\theta_0)u = 0$ : les solutions divergent en $e^{+\omega\sin\theta_0\, t}$, donc cet équilibre est **instable** !
+
+> [!abstract]- Théorie brute (Rappel de cours) — Formule de Poisson & Coordonnées Sphériques sous contraintes
+> - **Formule de Poisson** : pour tout vecteur unitaire $\hat{e}_i(t)$ d'un trièdre orthonormé direct tournant à la vitesse angulaire instantanée $\vec{\omega}$ par rapport au référentiel galiléen :
+>   $$\frac{d\hat{e}_i}{dt} = \vec{\omega} \wedge \hat{e}_i$$
+> - **Coordonnées sphériques $(r, \theta, \varphi)$** ($\theta$ colatitude depuis $\hat{z}$, $\varphi$ azimut, $\hat{e}_r \wedge \hat{e}_\theta = \hat{e}_\varphi$) :
+>   Avec $\hat{z} = \cos\theta\,\vec{e}_r - \sin\theta\,\vec{e}_\theta$, le vecteur rotation complet de la base mobile vaut :
+>   $$\vec{\omega} = \dot{\varphi}\hat{z} + \dot{\theta}\vec{e}_\varphi = \dot{\varphi}\cos\theta\,\vec{e}_r - \dot{\varphi}\sin\theta\,\vec{e}_\theta + \dot{\theta}\vec{e}_\varphi$$
+>   *Astuce méthodologique* : injecter les contraintes ($\theta = \theta_0 = \text{cste} \implies \dot{\theta} = 0$, $\dot{\varphi} = \omega = \text{cste}$) **avant** de dériver deux fois $\vec{OP} = r(t)\vec{e}_r$ par la règle de Leibniz !
+> - **Stabilité linéaire d'un point d'équilibre $r_{\text{eq}}$ d'une EDO $\ddot{u} + \kappa\,u = 0$ ($u = r - r_{\text{eq}}$)** :
+>   - Si $\kappa > 0$ (force de rappel vers $r_{\text{eq}}$) : $u(t) = A\cos(\sqrt{\kappa}\,t) + B\sin(\sqrt{\kappa}\,t) \implies$ **stable**.
+>   - Si $\kappa = -\lambda^2 < 0$ (force répulsive centrifuge) : $u(t) = C_1 e^{+\lambda t} + C_2 e^{-\lambda t} \implies$ **instable**.
 
 ---
 
@@ -178,6 +232,18 @@ tags:
 > 3. **Condition de non-glissement** :
 >    $$T \le \mu_s N \iff \frac{1}{3}mg\sin\alpha \le \mu_s mg\cos\alpha \iff \mu_s \ge \frac{1}{3}\tan 30^\circ = \frac{1}{3\sqrt{3}} \approx \mathbf{0.193}$$
 
+> [!abstract]- Théorie brute (Rappel de cours) — Dynamique du Corps Solide, Roulement Sans Glissement (RSG) & Steiner
+> - **Champ des vitesses d'un corps solide (Varignon) & Condition de RSG** :
+>   Pour deux points $A, B$ d'un même solide animé de $\vec{\omega}$ : $\vec{v}_B = \vec{v}_A + \vec{\omega} \wedge \vec{AB}$.
+>   Au point géométrique de contact $C$ avec un support fixe, le **Roulement Sans Glissement** s'écrit :
+>   $$\vec{v}_{C \in \text{solide}} = \vec{v}_G + \vec{\omega} \wedge \vec{GC} = \vec{0}$$
+> - **Lois fondamentales de la dynamique du solide** :
+>   $$M\vec{a}_G = \sum \vec{F}_{\text{ext}} \quad \text{(Centre de masse)}, \qquad \frac{d\vec{L}_G}{dt} = \vec{M}_G = \sum (\vec{GP}_i \wedge \vec{F}_i) \quad \text{(Moment cinétique en } G\text{)}$$
+>   Pour une rotation plane autour d'un axe principal passant par $G$ : $\vec{L}_G = I_G\vec{\omega}$.
+> - **Théorème de Steiner (axes parallèles)** : le moment d'inertie par rapport à un axe parallèle à celui passant par $G$ à la distance $d$ vaut **$I_C = I_G + Md^2$** *(disque/cylindre plein : $I_G = \frac{1}{2}mR^2$ ; cylindre creux : $mR^2$ ; sphère pleine : $\frac{2}{5}mR^2$)*.
+>   Pour un cylindre circulaire en RSG sur un plan fixe, $\frac{d\vec{L}_C}{dt} = \vec{M}_C$ s'applique directement au point de contact instantané $C$ ($I_C\dot{\vec{\omega}} = \vec{CM}_{\text{poids}}$), ce qui élimine d'un coup $\vec{N}$ et $\vec{T}$ !
+> - **Règle cruciale sur le frottement en RSG** : tant qu'il n'y a pas glissement, la force tangentielle $T$ est une **inconnue de liaison** ($T \neq \mu_s N$ en général !). On calcule $T$ et $N$ via la dynamique, puis on vérifie $|T| \le \mu_s N$.
+
 ---
 
 ### Exercice 7 — Gyroscope / Toupie en précession uniforme (S8 — Angles d'Euler) `[Niveau 3 : Défi EPFL]`
@@ -202,3 +268,14 @@ tags:
 >    Dans l'**approximation gyroscopique rapide** ($\omega_s \gg \Omega_p$), le terme quadratique est négligeable :
 >    $$\Omega_p \approx \mathbf{\frac{Mgl}{I_3 \omega_s}}$$
 >    *(Remarquablement indépendant de l'angle $\theta_0$ !)*
+
+> [!abstract]- Théorie brute (Rappel de cours) — Angles d'Euler ($3-1-3$) & Dynamique des Gyroscopes Symétriques
+> - **Définition des 3 rotations d'Euler ($\psi, \theta, \varphi$)** depuis le repère fixe $(O, \hat{x}_i)$ jusqu'au solide $(O, \hat{x}'''_i)$ :
+>   1. **Précession $\psi$** autour de $\hat{x}_3 = \hat{x}'_3$ : $(O, \hat{x}_i) \xrightarrow{R_3(\psi)} (O, \hat{x}'_i)$, vitesse $\dot{\psi}\hat{x}'_3$.
+>   2. **Nutation $\theta$** autour de la ligne des nœuds $\hat{x}'_1 = \hat{x}''_1$ : $(O, \hat{x}'_i) \xrightarrow{R_1(\theta)} (O, \hat{x}''_i)$, vitesse $\dot{\theta}\hat{x}''_1$.
+>   3. **Rotation propre $\varphi$** autour de l'axe de révolution $\hat{x}''_3 = \hat{x}'''_3$ : $(O, \hat{x}''_i) \xrightarrow{R_3(\varphi)} (O, \hat{x}'''_i)$, vitesse $\dot{\varphi}\hat{x}'''_3$.
+> - **Astuce du repère intermédiaire $(O, \hat{x}''_1, \hat{x}''_2, \hat{x}''_3)$ pour un solide à symétrie de révolution ($I_1 = I_2 = I$)** :
+>   Par symétrie autour de $\hat{x}''_3$, le tenseur d'inertie $\mathbf{I}_O = \operatorname{diag}(I, I, I_3)$ est **déjà diagonal et constant** dans la base $\hat{x}''_i$ (avant la rotation propre $\varphi$) ! Avec $\hat{x}_3 = \hat{x}'_3 = \sin\theta\,\hat{x}''_2 + \cos\theta\,\hat{x}''_3$, il faut bien distinguer :
+>   $$\vec{\omega}_{\text{solide}} = \dot{\psi}\hat{x}'_3 + \dot{\theta}\hat{x}''_1 + \dot{\varphi}\hat{x}''_3 = \begin{pmatrix} \dot{\theta} \\ \dot{\psi}\sin\theta \\ \dot{\psi}\cos\theta + \dot{\varphi} \end{pmatrix}_{\hat{x}''}, \qquad \vec{\omega}_{\text{repère }\hat{x}''} = \dot{\psi}\hat{x}'_3 + \dot{\theta}\hat{x}''_1 = \begin{pmatrix} \dot{\theta} \\ \dot{\psi}\sin\theta \\ \dot{\psi}\cos\theta \end{pmatrix}_{\hat{x}''} \; \text{(SANS }\dot{\varphi}\text{ !)}$$
+> - **Théorème du moment cinétique dérivé dans la base tournante $\hat{x}''_i$** (en un point fixe $O$, ou en $G$) :
+>   $$\vec{L}_O = \mathbf{I}_O\vec{\omega}_{\text{solide}}, \qquad \left.\frac{d\vec{L}_O}{dt}\right|_{\text{fixe}} = \left.\frac{d\vec{L}_O}{dt}\right|_{\hat{x}''} + \vec{\omega}_{\text{repère }\hat{x}''} \wedge \vec{L}_O = \vec{M}_O$$

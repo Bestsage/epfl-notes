@@ -60,6 +60,21 @@ tags:
 > $$\det(\vec{AB}, \vec{AC}, \vec{AD}) = \begin{vmatrix} -1 & -1 & -3 \\ -5 & 4 & -6 \\ 0 & 3 & 3 \end{vmatrix} = -3\begin{vmatrix} -1 & -3 \\ -5 & -6 \end{vmatrix} + 3\begin{vmatrix} -1 & -1 \\ -5 & 4 \end{vmatrix} = -3(-9) + 3(-9) = \mathbf{0}$$
 > Le volume est nul (on voit d'ailleurs que $\vec{AD} = 2\vec{AB} + \vec{AC}$) : les quatre points $A, B, C, D$ sont **coplanaires**.
 
+> [!abstract]- Théorie brute (Rappel de cours) — Calcul vectoriel 3D
+> Dans un repère orthonormé **direct** $(O, \hat{e}_1, \hat{e}_2, \hat{e}_3)$, soient $\vec{a} = (a_1, a_2, a_3)^T$, $\vec{b} = (b_1, b_2, b_3)^T$ et $\vec{c} = (c_1, c_2, c_3)^T$.
+> - **Vecteur entre deux points & relation de Chasles** : $\vec{AB} = \vec{OB} - \vec{OA}$, et $\vec{AC} = \vec{AB} + \vec{BC}$.
+> - **Produit scalaire, norme & angle géométrique $\alpha \in [0, \pi]$** :
+>   $$\vec{a} \cdot \vec{b} = a_1 b_1 + a_2 b_2 + a_3 b_3 = \|\vec{a}\|\,\|\vec{b}\|\cos\alpha, \qquad \|\vec{a}\| = \sqrt{\vec{a}\cdot\vec{a}} = \sqrt{a_1^2 + a_2^2 + a_3^2}$$
+>   $$\alpha = \arccos\!\left(\frac{\vec{a}\cdot\vec{b}}{\|\vec{a}\|\,\|\vec{b}\|}\right) \quad \text{(les deux vecteurs doivent partir du même sommet !)}$$
+> - **Vecteur unitaire & projection orthogonale de $\vec{u}$ sur $\vec{v} \neq \vec{0}$** :
+>   $$\hat{v} = \frac{\vec{v}}{\|\vec{v}\|}, \qquad \operatorname{proj}_{\vec{v}}(\vec{u}) = (\vec{u}\cdot\hat{v})\,\hat{v} = \frac{\vec{u}\cdot\vec{v}}{\|\vec{v}\|^2}\,\vec{v}$$
+> - **Produit vectoriel & aires** : vecteur orthogonal à $\vec{a}$ et $\vec{b}$ tel que $(\vec{a}, \vec{b}, \vec{a}\wedge\vec{b})$ soit direct :
+>   $$\vec{a} \wedge \vec{b} = \begin{vmatrix} \hat{e}_1 & \hat{e}_2 & \hat{e}_3 \\ a_1 & a_2 & a_3 \\ b_1 & b_2 & b_3 \end{vmatrix} = \begin{pmatrix} a_2 b_3 - a_3 b_2 \\ -(a_1 b_3 - a_3 b_1) \\ a_1 b_2 - a_2 b_1 \end{pmatrix}, \qquad \|\vec{a}\wedge\vec{b}\| = \|\vec{a}\|\,\|\vec{b}\|\,|\sin\alpha|$$
+>   *Propriétés* : antisymétrique ($\vec{b}\wedge\vec{a} = -\vec{a}\wedge\vec{b}$, $\vec{a}\wedge\vec{a} = \vec{0}$), bilinéaire. $\|\vec{a}\wedge\vec{b}\|$ est l'aire du parallélogramme engendré par $(\vec{a}, \vec{b})$, donc l'**aire d'un triangle** $OAB$ vaut $\mathcal{A}_{OAB} = \frac{1}{2}\|\vec{OA}\wedge\vec{OB}\|$.
+> - **Produit mixte, volume & coplanarité** :
+>   $$(\vec{a} \wedge \vec{b}) \cdot \vec{c} = \det(\vec{a}, \vec{b}, \vec{c}) = \begin{vmatrix} a_1 & b_1 & c_1 \\ a_2 & b_2 & c_2 \\ a_3 & b_3 & c_3 \end{vmatrix}$$
+>   Sa valeur absolue donne le volume du parallélépipède construit sur $(\vec{a}, \vec{b}, \vec{c})$. Quatre points $A, B, C, D$ sont **coplanaires** $\iff \det(\vec{AB}, \vec{AC}, \vec{AD}) = 0$.
+
 ---
 
 ### Exercice 2 — Repère mobile orthonormé direct & formule de Poisson `[Série 1 Ex 4]`
@@ -82,6 +97,19 @@ tags:
 >    - Pour l'orthogonalité : en utilisant l'antisymétrie du déterminant par échange de deux colonnes ($\det(\vec{\omega}, \hat{y}, \hat{x}) = -\det(\vec{\omega}, \hat{x}, \hat{y})$) :
 >      $$\dot{\hat{x}}\cdot\hat{y} + \hat{x}\cdot\dot{\hat{y}} = (\vec{\omega}\wedge\hat{x})\cdot\hat{y} + (\vec{\omega}\wedge\hat{y})\cdot\hat{x} = \det(\vec{\omega}, \hat{x}, \hat{y}) + \det(\vec{\omega}, \hat{y}, \hat{x}) = 0$$
 >      (et de même pour les paires $(\hat{x},\hat{z})$ et $(\hat{y},\hat{z})$). Par continuité du déterminant $\det(\hat{x}, \hat{y}, \hat{z}) = +1$, le repère reste orthonormé **direct** à tout instant.
+
+> [!abstract]- Théorie brute (Rappel de cours) — Trièdre mobile, règle de Leibniz & Formule de Poisson
+> - **Trièdre orthonormé direct $(O, \hat{e}_1, \hat{e}_2, \hat{e}_3)$** : caractérisé par les 6 relations algébriques $\hat{e}_i \cdot \hat{e}_j = \delta_{ij}$ ($1$ si $i=j$, $0$ si $i \neq j$) et l'orientation directe $\det(\hat{e}_1, \hat{e}_2, \hat{e}_3) = +1$ (soit $\hat{e}_1 \wedge \hat{e}_2 = \hat{e}_3$ par permutation circulaire).
+> - **Règle de Leibniz pour la dérivation des produits vectoriels / scalaires** :
+>   $$\frac{d}{dt}\big(\vec{u}(t) \cdot \vec{v}(t)\big) = \dot{\vec{u}}\cdot\vec{v} + \vec{u}\cdot\dot{\vec{v}}, \qquad \frac{d}{dt}\big(\vec{u}(t) \wedge \vec{v}(t)\big) = \dot{\vec{u}}\wedge\vec{v} + \vec{u}\wedge\dot{\vec{v}}$$
+>   *Conséquence fondamentale* : si $\|\vec{u}(t)\| = \text{cste}$, alors $\vec{u}\cdot\dot{\vec{u}} = 0$ ($\dot{\vec{u}}$ est toujours orthogonal à $\vec{u}$).
+> - **Propriétés du produit mixte (déterminant $3 \times 3$)** :
+>   - Invariance par permutation circulaire : $(\vec{a}\wedge\vec{b})\cdot\vec{c} = (\vec{b}\wedge\vec{c})\cdot\vec{a} = (\vec{c}\wedge\vec{a})\cdot\vec{b}$.
+>   - Antisymétrie : échanger deux vecteurs change le signe du déterminant ; si deux vecteurs sont égaux (ou colinéaires), le produit mixte est nul.
+> - **Théorème / Formules de Poisson** : pour tout repère orthonormé mobile $(\hat{e}_1(t), \hat{e}_2(t), \hat{e}_3(t))$, il existe un unique vecteur vitesse angulaire instantanée $\vec{\omega}(t)$ tel que :
+>   $$\frac{d\hat{e}_i}{dt} = \vec{\omega} \wedge \hat{e}_i \qquad (i = 1, 2, 3)$$
+>   Pour dériver un vecteur quelconque $\vec{u}(t) = \sum_{i=1}^3 u_i(t)\hat{e}_i(t)$ par rapport au référentiel fixe :
+>   $$\left.\frac{d\vec{u}}{dt}\right|_{\text{fixe}} = \sum_{i=1}^3 \dot{u}_i\hat{e}_i + \sum_{i=1}^3 u_i\frac{d\hat{e}_i}{dt} = \left.\frac{d\vec{u}}{dt}\right|_{\text{mobile}} + \vec{\omega} \wedge \vec{u}$$
 
 ---
 
@@ -111,6 +139,20 @@ tags:
 >
 > ![[phys101_sc1_roue_cycloide.png|500]]
 
+> [!abstract]- Théorie brute (Rappel de cours) — Cinématique paramétrique, Roulement & Développements limités
+> - **Décomposition vectorielle d'un point d'un solide en mouvement plan** :
+>   Pour suivre un point $P$ lié à un corps dont le centre (ou axe) $A$ se translate et qui tourne d'un angle $\varphi(t)$, on décompose toujours par Chasles depuis l'origine fixe $O$ :
+>   $$\vec{OP}(t) = \vec{OA}(t) + \vec{AP}(t)$$
+> - **Condition géométrique de Roulement Sans Glissement (RSG) d'une roue de rayon $R$ sur un axe fixe** :
+>   La longueur parcourue par l'axe $A$ parallèlement au sol est égale à la longueur d'arc déroulée sur la jante :
+>   $$\Delta x_A = R\,\Delta\varphi \implies \dot{x}_A = R\dot{\varphi}$$
+>   Au point géométrique $C$ actuellement en contact avec le sol fixe, la vitesse instantanée du point matériel de la roue est **nulle** ($\vec{v}_C = \vec{0}$).
+> - **Vecteur vitesse et tangente à une courbe paramétrée $\vec{OP}(\varphi) = (x(\varphi), y(\varphi))^T$** :
+>   $$\vec{v}_P(t) = \frac{d\vec{OP}}{dt} = \frac{d\vec{OP}}{d\varphi}\,\dot{\varphi} = \dot{\varphi}\begin{pmatrix} x'(\varphi) \\ y'(\varphi) \end{pmatrix}$$
+>   La direction tangente à la trajectoire est portée par $(x'(\varphi), y'(\varphi))^T$ (ou le premier terme non nul du développement limité si $x'(\varphi_0) = y'(\varphi_0) = 0$ en un point de rebroussement).
+> - **Développements limités trigonométriques autour de $\varphi = 0$ ($\varphi \ll 1$, en radians !)** :
+>   $$\sin\varphi = \varphi - \frac{\varphi^3}{6} + \mathcal{O}(\varphi^5), \qquad \cos\varphi = 1 - \frac{\varphi^2}{2} + \mathcal{O}(\varphi^4), \qquad 1 - \cos\varphi \simeq \frac{\varphi^2}{2}$$
+
 ---
 
 ### Exercice 4 — Cinématique du mécanisme Bielle–Manivelle–Piston `[Série 1 Ex 6]`
@@ -138,6 +180,18 @@ tags:
 > 2. **Vitesse du point $C$** :
 >    En dérivant par rapport au temps avec $\dot{x}_B = \left(-R\sin\theta - \dfrac{R^2\sin\theta\cos\theta}{\sqrt{L^2 - R^2\sin^2\theta}}\right)\dot{\theta}$ :
 >    $$\vec{v}_C(t) = \dot{\vec{OC}} = \dot{\theta}\mathbf{\begin{pmatrix} -R\sin\theta - \dfrac{d}{L}\,\dfrac{R^2\sin\theta\cos\theta}{\sqrt{L^2 - R^2\sin^2\theta}} \\[10pt] \left(1 - \dfrac{d}{L}\right)R\cos\theta \end{pmatrix}}$$
+
+> [!abstract]- Théorie brute (Rappel de cours) — Cinématique des mécanismes à contraintes géométriques
+> - **Méthode générale pour un mécanisme articulé (bielle, manivelle, coulisseau)** :
+>   1. Fixer un repère cartésien $(O, \hat{x}, \hat{y})$ lié au bâti immobile ($d\hat{x}/dt = d\hat{y}/dt = \vec{0}$).
+>   2. Exprimer les positions des articulations en fonction du (ou des) paramètre(s) de liberté $\theta(t)$ et des coordonnées inconnues (ex. $\vec{OA} = (R\cos\theta, R\sin\theta)^T$, $\vec{OB} = (x_B, 0)^T$).
+>   3. Traduire chaque barre rigide de longueur $L$ par la **contrainte de distance euclidienne** :
+>      $$\|\vec{AB}\|^2 = (\vec{OB} - \vec{OA})\cdot(\vec{OB} - \vec{OA}) = L^2$$
+>      qui fournit une équation du 2nd degré $a x_B^2 + b x_B + c = 0 \implies x_B = \dfrac{-b \pm \sqrt{b^2 - 4ac}}{2a}$ (choisir le signe physiquement conforme à la géométrie du montage).
+>   4. **Interpolation barycentrique d'un point $C$ aligné sur un segment rigide $[AB]$** (à distance $d$ de $A$, avec $\|\vec{AB}\| = L$) :
+>      $$\vec{AC} = \frac{d}{L}\vec{AB} \implies \vec{OC} = \vec{OA} + \frac{d}{L}(\vec{OB} - \vec{OA}) = \left(1 - \frac{d}{L}\right)\vec{OA} + \frac{d}{L}\vec{OB}$$
+> - **Dérivation temporelle par la règle de la chaîne (fonctions composées de $\theta(t)$)** :
+>   $$\frac{d}{dt}f\big(\theta(t)\big) = f'(\theta)\,\dot{\theta}, \qquad \frac{d}{dt}(\cos\theta) = -\dot{\theta}\sin\theta, \qquad \frac{d}{dt}(\sin\theta) = \dot{\theta}\cos\theta, \qquad \frac{d}{dt}\sqrt{\gamma(t)} = \frac{\dot{\gamma}(t)}{2\sqrt{\gamma(t)}}$$
 
 ---
 
@@ -169,6 +223,18 @@ tags:
 >    $$\Delta t = t_2 - t_1 = \frac{D}{v_0}\left(\frac{1}{\cos\theta_2} - \frac{1}{\cos\theta_1}\right) \approx 3.86 - 1.32 = \mathbf{2.54\text{ s}}$$
 >
 > ![[phys101_sc1_boules_neige.png|420]]
+
+> [!abstract]- Théorie brute (Rappel de cours) — Méthode en 7 étapes & Balistique dans le vide
+> - **Canevas universel en 7 étapes (Dr. Müllhaupt)** : (1) Référentiel galiléen & repère + schéma $\to$ (2) Coordonnées & contraintes $\to$ (3) Bilan des forces $\to$ (4) 2ᵉ loi de Newton $\sum\vec{F}_{\text{ext}} = m\vec{a}$ $\to$ (5) Projection & équations du mouvement (EDM) $\to$ (6) Intégration avec les conditions initiales $\to$ (7) Exploitation des équations horaires.
+> - **Balistique sans frottement dans un champ de pesanteur uniforme $\vec{g} = -g\hat{e}_y$** :
+>   Avec $(x(0), y(0)) = (x_0, y_0)$ et $\vec{v}(0) = (v_0\cos\theta, v_0\sin\theta)^T$ :
+>   $$\begin{cases} \ddot{x} = 0 \\ \ddot{y} = -g \end{cases} \implies \begin{cases} \dot{x}(t) = v_0\cos\theta \\ \dot{y}(t) = -gt + v_0\sin\theta \end{cases} \implies \begin{cases} x(t) = (v_0\cos\theta)\,t + x_0 \\ y(t) = -\frac{1}{2}gt^2 + (v_0\sin\theta)\,t + y_0 \end{cases}$$
+> - **Équation cartésienne de la parabole de tir** (en éliminant $t = \dfrac{x - x_0}{v_0\cos\theta}$ et utilisant $\dfrac{1}{\cos^2\theta} = 1 + \tan^2\theta$) :
+>   $$y(x) = y_0 + (x - x_0)\tan\theta - \frac{g(x - x_0)^2}{2v_0^2\cos^2\theta} = y_0 + (x - x_0)\tan\theta - \frac{g(x - x_0)^2}{2v_0^2}\big(1 + \tan^2\theta\big)$$
+>   C'est une équation du **2nd degré en $\tan\theta$** : toute cible située à l'intérieur de la parabole de sûreté est atteignable par **deux trajectoires** (tir tendu $\theta_1$ et tir en cloche $\theta_2$).
+> - **Cas d'un sol horizontal ($y_f = y_0 = 0$) & identités trigonométriques utiles** :
+>   $$2\sin\theta\cos\theta = \sin(2\theta) \implies D(\theta) = \frac{v_0^2}{g}\sin(2\theta) \le D_{\max} = \frac{v_0^2}{g} \quad \left(\text{atteint pour }\theta^* = \frac{\pi}{4}\right)$$
+>   Comme $\sin(\pi - 2\theta) = \sin(2\theta)$, les deux angles solutions sur sol plat sont complémentaires : $\theta_2 = \dfrac{\pi}{2} - \theta_1$.
 
 ---
 
@@ -207,6 +273,18 @@ tags:
 >    $$t_c = (4.804 - 0.4515) - 3.423 \approx \mathbf{0.93\text{ s}} \implies x_c = -\frac{1}{2}(5.2)(0.93)^2 + 24.98(0.93) - 15 \approx \mathbf{+6.0\text{ m}}$$
 >    **Conclusion sur les responsabilités** : Le passage piéton s'étend de $-2\text{ m}$ à $+2\text{ m}$. À $x_c \approx +6.0\text{ m}$, **le piéton traversait $4\text{ m}$ en dehors du passage piéton**, tandis que **le conducteur roulait à $90\text{ km/h}$** au lieu de $50\text{ km/h}$ (les torts sont partagés).
 
+> [!abstract]- Théorie brute (Rappel de cours) — Mouvements par morceaux, MRUA & Raccordement cinématique
+> - **Mouvement Rectiligne Uniformément Accéléré / Décéléré (MRUA, $\ddot{x} = a_0 = \text{cste}$)** :
+>   $$\dot{x}(t) = a_0(t - t_0) + v_0, \qquad x(t) = \frac{1}{2}a_0(t - t_0)^2 + v_0(t - t_0) + x_0$$
+>   *Relation indépendante du temps (Torricelli)* : en éliminant $(t - t_0) = \dfrac{v - v_0}{a_0}$, on obtient directement :
+>   $$v^2 - v_0^2 = 2 a_0 (x - x_0)$$
+>   (En particulier, pour un freinage jusqu'à l'arrêt $v = 0$ avec $a_0 = -a < 0$ sur une distance $L$ : $v_0 = \sqrt{2aL}$ et durée $t_f = \frac{v_0}{a} = \sqrt{\frac{2L}{a}}$.)
+> - **Raccordement de deux phases cinématiques à un instant inconnu $t_c$** :
+>   Lorsqu'un fragment se détache sans explosion d'un corps en mouvement à l'instant $t = t_c$, la **continuité de la position et de la vitesse** fournit les conditions initiales de la 2ᵉ phase (en posant le temps local $t' = t - t_c \ge 0$) :
+>   $$\vec{r}_2(t'=0) = \vec{r}_1(t_c), \qquad \vec{v}_2(t'=0) = \vec{v}_1(t_c)$$
+> - **Sélection physique des racines (Principe de causalité)** :
+>   Une équation algébrique issue de paraboles prolongées mathématiquement au-delà de leur domaine de validité (ex. après l'arrêt du véhicule $t > t_f$, où la formule $x(t) = -\frac{1}{2}at^2 + v_0 t - d$ ferait « reculer » la voiture !) produit souvent une racine parasite : il faut toujours vérifier que l'instant trouvé appartient à l'intervalle physique de validité $0 \le t_c \le t_f$.
+
 ---
 
 ### Exercice 7 — Nageur traversant une rivière à profil parabolique (2 méthodes) `[Série 2 Ex 4]`
@@ -231,3 +309,13 @@ tags:
 >    Comme $dy = u\,dt \iff dt = \dfrac{dy}{u}$, l'équation $dx = v(y)\,dt$ donne directement la trajectoire $x(y)$ :
 >    $$D = \int_0^D dx = \int_{-l}^{+l} \frac{v_0}{u}\left(1 - \frac{y^2}{l^2}\right)dy = \frac{v_0}{u}\left[y - \frac{y^3}{3l^2}\right]_{-l}^{+l} = \frac{v_0}{u}\left(2l - \frac{2l}{3}\right) = \mathbf{\frac{4}{3}\frac{v_0 l}{u}}$$
 >    *(Remarque physique : la vitesse moyenne d'un profil parabolique sur $[-l, l]$ vaut $\bar{v} = \frac{2}{3}v_0$, d'où $D = \bar{v}\,t_f = \frac{2}{3}v_0 \cdot \frac{2l}{u} = \frac{4}{3}\frac{v_0 l}{u}$.)*
+
+> [!abstract]- Théorie brute (Rappel de cours) — Composition des vitesses en translation & Intégration cinématique
+> - **Superposition des vitesses (entraînement par un fluide en écoulement)** :
+>   Si un fluide s'écoule à la vitesse $\vec{v}_{\text{fluide}}(x,y)$ par rapport à la berge fixe et qu'un mobile se déplace à la vitesse $\vec{v}_{\text{propre}}$ par rapport au fluide local, sa vitesse absolue par rapport à la berge est la somme vectorielle :
+>   $$\vec{v}_{\text{abs}} = \frac{d\vec{r}}{dt} = \vec{v}_{\text{fluide}}(x,y) + \vec{v}_{\text{propre}}$$
+> - **Deux méthodes d'intégration d'un système cinématique découplé $\dot{y} = g(y)$, $\dot{x} = f(y)$** :
+>   1. *Méthode horaire (paramètre temps $t$)* : intégrer d'abord $\dfrac{dy}{dt} = g(y)$ pour obtenir $y(t)$ et l'instant final $t_f$, puis substituer $y(t)$ dans $\dfrac{dx}{dt} = f(y(t))$ et intégrer par rapport au temps :
+>      $$x(t_f) - x(0) = \int_0^{t_f} f\big(y(t)\big)\,dt$$
+>   2. *Méthode géométrique par élimination différentielle de $dt$ (notation de Leibniz)* : exprimer $dt = \dfrac{dy}{g(y)}$ et l'injecter directement dans $dx = f(y)\,dt$ pour obtenir l'équation différentielle de la trajectoire $x(y)$ sans passer par le temps :
+>      $$\frac{dx}{dy} = \frac{\dot{x}}{\dot{y}} = \frac{f(y)}{g(y)} \implies x(y_f) - x(y_0) = \int_{y_0}^{y_f} \frac{f(y)}{g(y)}\,dy$$

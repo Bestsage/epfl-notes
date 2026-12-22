@@ -50,6 +50,16 @@ tags:
 >    $$mg \le \mu_s mR\omega^2 \iff \omega^2 \ge \frac{g}{\mu_s R} \implies \mathbf{\omega_{\min} = \sqrt{\frac{g}{\mu_s R}}}$$
 >    *(Remarque : $\omega_{\min}$ est indépendante de la masse $m$ du passager !)*
 
+> [!abstract]- Théorie brute (Rappel de cours) — Mouvement circulaire en repère cylindrique & Loi de Coulomb du frottement sec
+> - **Cinématique d'un point en rotation à rayon constant $\rho = R$ autour de $\hat{e}_z$** (formule de Poisson avec $\vec{\omega} = \dot{\theta}\hat{e}_z$) :
+>   $$\dot{\hat{e}}_\rho = \dot{\theta}\hat{e}_z \wedge \hat{e}_\rho = \dot{\theta}\hat{e}_\theta, \qquad \dot{\hat{e}}_\theta = \dot{\theta}\hat{e}_z \wedge \hat{e}_\theta = -\dot{\theta}\hat{e}_\rho, \qquad \dot{\hat{e}}_z = \vec{0}$$
+>   Pour $\rho = R = \text{cste}$ et $\dot{\theta} = \omega = \text{cste}$ : $\vec{v} = R\omega\hat{e}_\theta + \dot{z}\hat{e}_z$ et $\vec{a} = -R\omega^2\hat{e}_\rho + \ddot{z}\hat{e}_z$, où **$-R\omega^2\hat{e}_\rho$ est l'accélération centripète** dirigée vers l'axe de rotation (dans un référentiel galiléen, on n'ajoute *jamais* de « force centrifuge » au bilan des forces : $-mR\omega^2\hat{e}_\rho$ est le terme $m\vec{a}$ à droite de $\sum\vec{F}_{\text{ext}} = m\vec{a}$ !).
+> - **Lois de Coulomb du frottement sec au contact d'une paroi** (réaction décomposée en normale $\vec{N} \perp \text{paroi}$ et tangentielle $\vec{F}_f \parallel \text{paroi}$) :
+>   1. **Régime statique (absence de glissement, $\vec{v}_{\text{gliss}} = \vec{0}$)** : la direction et la norme $F_f = \|\vec{F}_f\|$ sont des **inconnues de liaison** déterminées par les équations d'équilibre, soumises à l'inégalité de non-glissement :
+>      $$\|\vec{F}_f\| \le \mu_s \|\vec{N}\|$$
+>      *(Erreur fatale à éviter : ne jamais écrire $F_f = \mu_s N$ d'office ! L'égalité $F_f = \mu_s N$ caractérise uniquement le **seuil limite** de décrochage, par ex. $\omega = \omega_{\min}$.)*
+>   2. **Régime cinétique (glissement effectif, $\vec{v}_{\text{gliss}} \neq \vec{0}$)** : $\vec{F}_f = -\mu_c \|\vec{N}\|\,\dfrac{\vec{v}_{\text{gliss}}}{\|\vec{v}_{\text{gliss}}\|}$ (avec en général $\mu_c \le \mu_s$).
+
 ---
 
 ### Exercice 2 — Vitesse & accélération en coordonnées polaires, cylindriques et sphériques `[Série 6 Ex 2 & Ex 3]`
@@ -83,6 +93,18 @@ tags:
 >    - *Accélération* : en dérivant $\vec{v}$ terme à terme et en substituant $(\dot{\hat{e}}_r, \dot{\hat{e}}_\theta, \dot{\hat{e}}_\varphi)$ :
 >      $$\vec{a} = \mathbf{\big(\ddot{r} - r\dot{\theta}^2 - r\dot{\varphi}^2\sin^2\theta\big)\hat{e}_r + \big(r\ddot{\theta} + 2\dot{r}\dot{\theta} - r\dot{\varphi}^2\sin\theta\cos\theta\big)\hat{e}_\theta + \big(r\ddot{\varphi}\sin\theta + 2\dot{r}\dot{\varphi}\sin\theta + 2r\dot{\theta}\dot{\varphi}\cos\theta\big)\hat{e}_\varphi}$$
 
+> [!abstract]- Théorie brute (Rappel de cours) — Recette universelle de Poisson pour tout repère curviligne tournant
+> Pour retrouver sans rien mémoriser par cœur la vitesse $\vec{v}$ et l'accélération $\vec{a}$ dans un repère mobile orthonormé direct $(\hat{e}_1, \hat{e}_2, \hat{e}_3)$ :
+> 1. **Identifier le vecteur rotation instantanée $\vec{\omega}$ de la base mobile par rapport au repère fixe** en additionnant les vitesses angulaires autour de chaque axe de rotation :
+>    - *Polaire / Cylindrique $(\rho, \varphi, z)$* : 1 seule rotation d'angle $\varphi$ autour de $\hat{e}_z \implies \vec{\omega} = \dot{\varphi}\hat{e}_z$.
+>    - *Sphérique $(r, \theta, \varphi)$* : rotation azimutale $\dot{\varphi}$ autour de $\hat{e}_z$ + rotation de colatitude $\dot{\theta}$ autour de $\hat{e}_\varphi$, puis projection de $\hat{e}_z = \cos\theta\,\hat{e}_r - \sin\theta\,\hat{e}_\theta$ dans la base sphérique :
+>      $$\vec{\omega} = \dot{\varphi}\hat{e}_z + \dot{\theta}\hat{e}_\varphi = \dot{\varphi}\cos\theta\,\hat{e}_r - \dot{\varphi}\sin\theta\,\hat{e}_\theta + \dot{\theta}\hat{e}_\varphi$$
+> 2. **Calculer les dérivées des vecteurs de base par les formules de Poisson** $\dot{\hat{e}}_i = \vec{\omega} \wedge \hat{e}_i$ en utilisant la table du trièdre direct ($\hat{e}_1 \wedge \hat{e}_2 = +\hat{e}_3$, $\hat{e}_2 \wedge \hat{e}_3 = +\hat{e}_1$, $\hat{e}_3 \wedge \hat{e}_1 = +\hat{e}_2$, et signe $-$ dans l'ordre inverse).
+> 3. **Écrire le vecteur position $\vec{r}$ le plus simplement possible** ($\vec{r} = \rho\hat{e}_\rho + z\hat{e}_z$ en cylindriques ; $\vec{r} = r\hat{e}_r$ en sphériques) et dériver deux fois avec la règle du produit (Leibniz) en remplaçant à chaque étape $\dot{\hat{e}}_i$ par son expression issue de Poisson.
+> - **Sens physique des termes d'accélération** :
+>   - Termes en $-\rho\dot{\varphi}^2$, $-r\dot{\theta}^2$, $-r\dot{\varphi}^2\sin^2\theta$, $-r\dot{\varphi}^2\sin\theta\cos\theta$ : **accélérations centripètes** (projections de $\vec{\omega}\wedge(\vec{\omega}\wedge\vec{r})$).
+>   - Termes croisés avec facteur $2$ ($2\dot{\rho}\dot{\varphi}$, $2\dot{r}\dot{\theta}$, $2\dot{r}\dot{\varphi}\sin\theta$, $2r\dot{\theta}\dot{\varphi}\cos\theta$) : termes cinématiques de type **Coriolis** (provenant de $2\dot{x}_i\dot{\hat{e}}_i$).
+
 ---
 
 ### Exercice 3 — Point matériel dans un tube incliné en rotation & forces de réaction `[Série 6 Ex 4]`
@@ -111,6 +133,15 @@ tags:
 >    - **Selon $\hat{e}_\varphi$ (réaction azimutale d'entraînement / Coriolis)** :
 >      $$\mathbf{N_\varphi = 2m\dot{r}\omega\sin\theta}$$
 >      *(Interprétation physique : dès que la bille avance dans le tube ($\dot{r} > 0$), son rayon de giration $r\sin\theta$ augmente ; la paroi latérale du tube doit la pousser dans le sens de la rotation avec la force $2m\dot{r}\omega\sin\theta$ pour maintenir $\dot{\varphi} = \omega$ !)*
+
+> [!abstract]- Théorie brute (Rappel de cours) — Mouvements guidés à 1 ddl en repère tournant & Forces de liaison 3D
+> - **Règle d'or de simplification cinématique** : lorsqu'un point matériel est guidé avec des contraintes cinématiques simples (ici $\theta = \text{cste} \implies \dot{\theta} = \ddot{\theta} = 0$, et $\dot{\varphi} = \omega = \text{cste} \implies \ddot{\varphi} = 0$), on injecte ces contraintes **dès le départ** dans $\vec{\omega}$ avant d'appliquer Poisson à $\vec{r} = r(t)\hat{e}_r$ :
+>   $$\vec{\omega} = \omega\hat{e}_z = \omega\cos\theta\,\hat{e}_r - \omega\sin\theta\,\hat{e}_\theta \implies \begin{cases} \vec{v} = \dot{r}\hat{e}_r + r(\vec{\omega}\wedge\hat{e}_r) = \dot{r}\hat{e}_r + r\omega\sin\theta\,\hat{e}_\varphi \\ \vec{a} = \ddot{r}\hat{e}_r + 2\dot{r}(\vec{\omega}\wedge\hat{e}_r) + r\omega\sin\theta(\vec{\omega}\wedge\hat{e}_\varphi) \end{cases}$$
+> - **Structure vectorielle de la force de réaction d'une liaison glissière / courbe lisse en 3D** :
+>   Un guide 1D sans frottement (tube ou tige rectiligne dirigé selon $\hat{e}_r$) laisse libre la translation selon $\hat{e}_r$ ($N_r = 0$) mais bloque les **deux** directions transverses orthogonales au guide : il faut toujours introduire **deux composantes de réaction indépendantes** $\vec{N} = N_\theta\hat{e}_\theta + N_\varphi\hat{e}_\varphi$.
+> - **Découplage des 3 projections de $m\vec{a} = \vec{F}_{\text{données}} + \vec{N}$** :
+>   - La projection sur la direction libre ($\hat{e}_r$, où $N_r = 0$) donne directement l'**équation différentielle du mouvement (EDM)** pour l'unique degré de liberté $r(t)$.
+>   - Les deux projections orthogonales ($\hat{e}_\theta$ et $\hat{e}_\varphi$) fournissent algébriquement les **forces de contrainte** $N_\theta(r)$ et $N_\varphi(\dot{r})$ une fois $r(t)$ et $\dot{r}(t)$ connus.
 
 ---
 
@@ -143,6 +174,20 @@ tags:
 >      $$-mR\dot{\varphi}^2 = mg\sin\alpha\cos\varphi - T \implies \mathbf{T = mR\left(\dot{\varphi}^2 + \frac{g}{R}\sin\alpha\cos\varphi\right)}$$
 >    - **Selon $\hat{e}_z$ (réaction normale du plan)** :
 >      $$0 = -mg\cos\alpha + N \implies \mathbf{N = mg\cos\alpha}$$
+
+> [!abstract]- Théorie brute (Rappel de cours) — Choix d'un repère cylindrique adapté à un plan incliné & Doubles projections
+> - **Principe d'alignement du repère avec la géométrie des liaisons** :
+>   Lorsqu'un mouvement circulaire de rayon $R$ a lieu dans un plan incliné d'un angle $\alpha$ par rapport à l'horizontale, il ne faut **surtout pas** garder $\hat{e}_z$ vertical ! On construit d'abord un trièdre cartésien fixe $(O, \hat{e}_x, \hat{e}_y, \hat{e}_z)$ adapté au plan :
+>   - $\hat{e}_z$ : normal au plan du mouvement (ici $z = 0 \implies \dot{z} = \ddot{z} = 0$) ;
+>   - $\hat{e}_x$ : ligne de plus grande pente descendante dans le plan ;
+>   - $\hat{e}_y = \hat{e}_z \wedge \hat{e}_x$ : horizontale contenue dans le plan (pour garantir un trièdre **direct** !).
+> - **Projection en deux étapes d'un vecteur fixe (comme $m\vec{g}$) dans une base polaire/cylindrique tournante** :
+>   1. *Étape 1 (dans le trièdre fixe du plan)* : décomposer $\vec{P} = m\vec{g}$ selon la pente $\hat{e}_x$ et la normale $\hat{e}_z$ :
+>      $$\vec{P} = mg\sin\alpha\,\hat{e}_x - mg\cos\alpha\,\hat{e}_z$$
+>   2. *Étape 2 (rotation plane d'angle $\varphi$ autour de $\hat{e}_z$)* : exprimer $\hat{e}_x$ et $\hat{e}_y$ dans la base tournante $(\hat{e}_\rho, \hat{e}_\varphi)$ via la matrice de rotation transposée :
+>      $$\begin{cases} \hat{e}_\rho = \cos\varphi\,\hat{e}_x + \sin\varphi\,\hat{e}_y \\ \hat{e}_\varphi = -\sin\varphi\,\hat{e}_x + \cos\varphi\,\hat{e}_y \end{cases} \iff \begin{cases} \hat{e}_x = \cos\varphi\,\hat{e}_\rho - \sin\varphi\,\hat{e}_\varphi \\ \hat{e}_y = \sin\varphi\,\hat{e}_\rho + \cos\varphi\,\hat{e}_\varphi \end{cases}$$
+> - **Bilan des degrés de liberté et liaisons (3 équations scalaires en 3D)** :
+>   Un point matériel en 3D ($3$ coordonnées) soumis à $2$ contraintes géométriques ($z = 0$ sur le plan, $\rho = R$ par le fil) possède $3 - 2 = 1$ degré de liberté ($\varphi$) et subit $2$ scalaires de liaison inconnus ($N$ selon $\hat{e}_z$, $T$ selon $-\hat{e}_\rho$, avec condition de fil tendu $T \ge 0$).
 
 ---
 
@@ -182,3 +227,16 @@ tags:
 >    $$\mathbf{\omega_{\max} = \sqrt{\frac{g}{R}} = \omega_{\min}}$$
 >
 > ![[phys101_potentiel_stabilite_anneau.png]]
+
+> [!abstract]- Théorie brute (Rappel de cours) — Dynamique sur un cercle tournant, Potentiel effectif & Bifurcation
+> - **Cinématique sphérique sur une sphère / un anneau de rayon fixe $R$ tournant à $\dot{\varphi} = \omega = \text{cste}$** :
+>   Attention à la convention de l'angle $\theta$ sur le schéma ! Que $\theta$ soit mesuré depuis le haut ($\hat{e}_z$) ou depuis le bas ($-\hat{e}_z$), vérifie toujours que $(\hat{e}_r, \hat{e}_\theta, \hat{e}_\varphi)$ est **direct** ($\hat{e}_r \wedge \hat{e}_\theta = \hat{e}_\varphi$) et projette l'axe de rotation $\vec{\omega}_{\text{anneau}}$ sur $(\hat{e}_r, \hat{e}_\theta)$ :
+>   $$\vec{\omega}_{\text{rep}} = \omega(\cos\theta\,\hat{e}_r - \sin\theta\,\hat{e}_\theta) + \dot{\theta}\hat{e}_\varphi \implies \vec{a} = -R\big(\dot{\theta}^2 + \omega^2\sin^2\theta\big)\hat{e}_r + R\big(\ddot{\theta} - \omega^2\sin\theta\cos\theta\big)\hat{e}_\theta + 2R\omega\dot{\theta}\cos\theta\,\hat{e}_\varphi$$
+> - **Réaction d'un anneau lisse en 3D** : la bille étant libre uniquement selon la tangente $\hat{e}_\theta$ à l'anneau, la réaction normale au fil circulaire possède **deux** composantes : $\vec{N} = N_r\hat{e}_r + N_\varphi\hat{e}_\varphi$ ($N_\theta = 0$). La projection sur $\hat{e}_\theta$ élimine donc totalement $\vec{N}$ et fournit l'EDM.
+> - **Lien avec le potentiel effectif $V_{\text{eff}}(\theta)$ & étude des équilibres / bifurcations** :
+>   L'EDM $mR^2\ddot{\theta} + mR\sin\theta(g - R\omega^2\cos\theta) = 0$ s'écrit $mR^2\ddot{\theta} = -\dfrac{dV_{\text{eff}}}{d\theta}$ avec le **potentiel effectif** (gravité + potentiel centrifuge $-\frac{1}{2}m\omega^2\rho^2$ où $\rho = R\sin\theta$) :
+>   $$V_{\text{eff}}(\theta) = -mgR\cos\theta - \frac{1}{2}m\omega^2 R^2\sin^2\theta$$
+>   - *Équilibres relatifs* ($\dot{\theta} = \ddot{\theta} = 0 \iff V'_{\text{eff}}(\theta_0) = 0$) : $\sin\theta_0 = 0$ ou $\cos\theta_0 = \dfrac{g}{R\omega^2}$ (qui n'admet de solution réelle que si $\left|\dfrac{g}{R\omega^2}\right| \le 1 \iff \omega \ge \omega_c = \sqrt{\dfrac{g}{R}}$).
+>   - *Linéarisation & critère de stabilité d'une EDO $\ddot{u} + \kappa\,u = 0$ autour de $\theta_0$* ($u = \theta - \theta_0 \ll 1$) :
+>     - Si **$\kappa > 0$** ($V''_{\text{eff}}(\theta_0) > 0$) : solutions bornées oscillantes en $\cos(\sqrt{\kappa}\,t), \sin(\sqrt{\kappa}\,t) \implies$ **équilibre STABLE** de pulsation $\omega_0 = \sqrt{\kappa}$.
+>     - Si **$\kappa < 0$** ($V''_{\text{eff}}(\theta_0) < 0$) : solutions exponentielles divergentes en $e^{+\sqrt{-\kappa}\,t} \implies$ **équilibre INSTABLE**.

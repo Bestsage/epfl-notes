@@ -29,7 +29,9 @@
       "environmentVariables": "",
       "installationMethodsByHost": {},
       "modelAliases": {},
-      "preferredReasoningByModel": {},
+      "preferredReasoningByModel": {
+        "claude-opus-5-5": "medium"
+      },
       "visibleModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -43,7 +45,7 @@
       "wslDistroOverridesByHost": {},
       "selectedModelsByHost": {
         "device-47a4de7a72bb685815bd39b4771b013b8c245c2e38bacdb160bd19db915acf2e": {
-          "defaultModelId": null,
+          "defaultModelId": "gemini-4-neon",
           "models": [
             {
               "displayName": "Gemini Neon",
@@ -62,7 +64,7 @@
                   "value": "high"
                 },
                 {
-                  "label": "xHigh",
+                  "label": "Extra",
                   "value": "xhigh"
                 }
               ]
@@ -102,7 +104,7 @@
                   "value": "high"
                 },
                 {
-                  "label": "xHigh",
+                  "label": "Extra",
                   "value": "xhigh"
                 }
               ]
@@ -124,7 +126,7 @@
                   "value": "high"
                 },
                 {
-                  "label": "xHigh",
+                  "label": "Extra",
                   "value": "xhigh"
                 }
               ]
@@ -176,7 +178,7 @@
               ]
             }
           ],
-          "refreshedAt": 1797927547594
+          "refreshedAt": 1797929965651
         }
       }
     },
@@ -268,7 +270,10 @@
     }
   },
   "settingsProvider": "antigravity",
-  "lastSelectedChatModel": null,
+  "lastSelectedChatModel": {
+    "providerId": "antigravity",
+    "model": "antigravity/gemini-helium"
+  },
   "inlineEditModel": null,
   "savedProviderModel": {
     "claude": "haiku"

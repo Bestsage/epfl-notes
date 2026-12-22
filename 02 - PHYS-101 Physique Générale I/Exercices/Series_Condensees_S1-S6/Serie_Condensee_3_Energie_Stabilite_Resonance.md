@@ -52,6 +52,21 @@ tags:
 >    $$-mgR\cos\theta_m = T_f - mgH \implies \mathbf{T_f = mg\big(H - R\cos\theta_m\big)}$$
 >    *(Remarque clé : $T_f$ — et donc la norme $v_f = \sqrt{2g(H - R\cos\theta_m)}$ de la vitesse d'impact — est **totalement indépendante de l'angle de lâcher $\theta_0$** ! Seul l'angle d'incidence de la vitesse à l'impact dépend de $\theta_0$.)*
 
+> [!abstract]- Théorie brute (Rappel de cours) — Travail, Liaisons Parfaites & Conservation de l'Énergie Mécanique
+> - **Travail élémentaire et puissance d'une force $\vec{F}$** :
+>   $$\delta W = \vec{F}\cdot d\vec{r} = (\vec{F}\cdot\vec{v})\,dt, \qquad W_{A\to B}(\vec{F}) = \int_A^B \vec{F}\cdot d\vec{r}, \qquad \mathcal{P}(t) = \frac{\delta W}{dt} = \vec{F}\cdot\vec{v}$$
+> - **Théorème de l'énergie cinétique** ($T \equiv E_c = \frac{1}{2}m\vec{v}^2$) :
+>   $$\Delta T = T_B - T_A = \sum_{\text{toutes forces}} W_{A\to B}(\vec{F})$$
+> - **Liaison parfaite (sans frottement, fixe)** : la force de liaison ($\vec{T}$ d'un fil inextensible ou $\vec{N}$ d'un support lisse) est en tout point orthogonale à la vitesse ($\vec{T}\cdot\vec{v} = 0$), donc **son travail est nul** ($W_{\text{liaison}} = 0$).
+> - **Forces conservatives & Énergie potentielle $V$** :
+>   Une force $\vec{F}$ est conservative si son travail entre $A$ et $B$ est **indépendant du chemin suivi** :
+>   $$\vec{F} = -\vec{\nabla}V \iff \vec{\nabla}\wedge\vec{F} = \vec{0} \implies W_{A\to B}(\vec{F}) = V(A) - V(B) = -\Delta V$$
+>   *Potentiels usuels* (définis à une constante additive près $\iff$ choix d'une origine de référence où $V = 0$) :
+>   - Pesanteur uniforme ($\vec{g} = -g\hat{e}_z$, axe $\hat{e}_z$ vertical ascendant) : $V_g(z) = +mgz + \text{cste}$.
+>   - Ressort linéaire de longueur $l$ et longueur à vide $l_0$ : $V_{\text{el}}(l) = \frac{1}{2}k(l - l_0)^2$.
+> - **Conservation de l'énergie mécanique $E = T + V$** :
+>   En présence uniquement de forces conservatives et de liaisons parfaites (aucune dissipation), $E = T + V = \text{cste}$ tout au long du mouvement : $T_A + V_A = T_B + V_B$.
+
 ---
 
 ### Exercice 2 — Potentiel, Bifurcation de Stabilité & Petites Oscillations : Pendule à ressorts `[Série 4 Ex 3]`
@@ -95,6 +110,22 @@ tags:
 >    Pour $|\theta| \ll 1$ ($\sin\theta \simeq \theta$, $\cos\theta \simeq 1$) :
 >    $$\ddot{\theta} + \big(\omega_g^2 + \omega_k^2\big)\theta = 0 \implies \mathbf{\omega = \sqrt{\omega_g^2 + \omega_k^2} = \sqrt{\frac{g}{l} + \frac{2k}{m}}}$$
 
+> [!abstract]- Théorie brute (Rappel de cours) — Potentiel $V(q)$, Équilibres, Stabilité & Petites Oscillations
+> Pour un système conservatif à **1 degré de liberté** $q$ (longueur $x$ avec $T = \frac{1}{2}m\dot{x}^2$, ou angle $\theta$ avec $T = \frac{1}{2}ml^2\dot{\theta}^2$), d'énergie potentielle totale $V(q) = \sum V_i(q)$ :
+> - **1. Positions d'équilibre $q_0$** : ce sont les points stationnaires (extrema/cols) du potentiel, où la force généralisée généralisée $-V'(q)$ s'annule :
+>   $$\left.\frac{dV}{dq}\right|_{q = q_0} = 0$$
+> - **2. Critère de stabilité locale (signe de la courbure $V''(q_0)$)** :
+>   Par développement de Taylor à l'ordre 2 autour de $q_0$ : $V(q) \simeq V(q_0) + \frac{1}{2}V''(q_0)(q - q_0)^2$ :
+>   - Si **$V''(q_0) > 0$** : minimum local strict de $V$ (puits de potentiel) $\implies$ **équilibre STABLE**.
+>   - Si **$V''(q_0) < 0$** : maximum local strict de $V$ (sommet de potentiel) $\implies$ **équilibre INSTABLE**.
+>   - Si **$V''(q_0) = 0$** : cas critique (**bifurcation** lorsque dépend d'un paramètre) — pousser le développement aux ordres supérieurs.
+> - **3. Obtention de l'équation du mouvement par dérivation de l'énergie $E = T + V = \text{cste}$** :
+>   $$\frac{dE}{dt} = \frac{d}{dt}\left(\frac{1}{2}I_{\text{eff}}\dot{q}^2 + V(q)\right) = \dot{q}\left(I_{\text{eff}}\ddot{q} + \frac{dV}{dq}\right) = 0 \implies I_{\text{eff}}\ddot{q} + \frac{dV}{dq}(q) = 0$$
+>   (avec $I_{\text{eff}} = m$ si $q = x$, ou $I_{\text{eff}} = ml^2$ si $q = \theta$).
+> - **4. Pulsation $\omega$ des petites oscillations autour d'un équilibre stable $q_0$ ($u = q - q_0 \ll 1$)** :
+>   En linéarisant $V'(q_0 + u) \simeq V''(q_0)\,u$ (ou via $\sin u \simeq u$, $\cos u \simeq 1$), l'EDO devient $I_{\text{eff}}\ddot{u} + V''(q_0)u = 0$, d'où directement :
+>   $$\omega = \sqrt{\frac{V''(x_0)}{m}} \quad (\text{translation } x) \qquad \text{ou} \qquad \omega = \sqrt{\frac{V''(\theta_0)}{ml^2}} \quad (\text{rotation } \theta)$$
+
 ---
 
 ### Exercice 3 — Toboggan circulaire, liaison parfaite & discrétisation énergétique `[Série 4 Ex 4 condensé]`
@@ -130,6 +161,18 @@ tags:
 >      $$t_1 = \frac{3.4785}{9.81 \times 2.4187}\,(6.890 - 0) \approx \mathbf{1.010\text{ s}}$$
 >    - **Segment 2** ($C_1 \to B$ : $\Delta x_1 = 2.5$, $|\Delta y_1| = 0.5813$, $L_1 \approx 2.5667\text{ m}$, $v_2 = \sqrt{2 \times 9.81 \times 3} \approx 7.672\text{ m/s}$) :
 >      $$\Delta t_1 = \frac{2.5667}{9.81 \times 0.5813}\,(7.672 - 6.890) \approx 0.352\text{ s} \implies t_2 = t_1 + \Delta t_1 \approx \mathbf{1.363\text{ s}}$$
+
+> [!abstract]- Théorie brute (Rappel de cours) — Contraintes holonômes implicites, Tangente & Raccord énergétique
+> - **Contrainte géométrique implicite $f(x, y) = 0$ & vecteur normal / tangent** :
+>   Si un point matériel est astreint à suivre une courbe $f(x, y) = 0$ (ex. le cercle $(x - x_R)^2 + (y - y_R)^2 - R^2 = 0$), tout déplacement élémentaire $d\vec{r} = (dx, dy)^T$ compatible avec la liaison vérifie la différentielle totale :
+>   $$df = \frac{\partial f}{\partial x}dx + \frac{\partial f}{\partial y}dy = \vec{\nabla}f \cdot d\vec{r} = 0$$
+>   Le gradient $\vec{\nabla}f$ est donc **normal** à la courbe en tout point, et une tangente horizontale ($dy = 0$ pour $dx \neq 0$) impose $\frac{\partial f}{\partial x} = 0$ (avec $\frac{\partial f}{\partial y} \neq 0$).
+> - **Élimination d'une force de liaison parfaite $\vec{T}$ par orthogonalité** :
+>   Lorsque la liaison est sans frottement, la réaction $\vec{T}$ est colinéaire à $\vec{\nabla}f$, c'est-à-dire orthogonale au déplacement tangent $\Delta\vec{r}$ :
+>   $$\vec{T}\cdot\Delta\vec{r} = 0 \implies (m\vec{a} - m\vec{g})\cdot\Delta\vec{r} = 0$$
+>   Sur un segment rectiligne incliné de vecteur directeur $\hat{u} = \frac{\Delta\vec{r}}{\|\Delta\vec{r}\|}$, l'accélération est simplement la projection de $\vec{g}$ sur le segment : $\vec{a} = (\vec{g}\cdot\hat{u})\hat{u}$.
+> - **Couplage Énergie + Newton pour calculer un temps de parcours** :
+>   La conservation de l'énergie mécanique $E = \frac{1}{2}mv^2 + mgy = \text{cste}$ donne instantanément la norme de la vitesse $v(y) = \sqrt{v_0^2 + 2g(y_0 - y)}$ en fonction de la hauteur seule (indépendamment de la forme de la piste lisse !), mais ne contient pas explicitement le temps. Sur tout tronçon à accélération constante $\vec{a}$, le temps de parcours s'en déduit sans équation quadratique via $\Delta t = \dfrac{v_{\text{sortie}} - v_{\text{entrée}}}{a_{\text{tangentiel}}}$.
 
 ---
 
@@ -169,6 +212,20 @@ tags:
 >      3. *Haute vitesse ($v \gg v_r$, $\omega \to \infty$)* : $u_0 \to 0^-$ (en opposition de phase) — **régime de confort optimal** : par inertie, la caisse $M$ n'a plus le temps de suivre les ondulations rapides et reste quasi immobile à l'horizontale tandis que la suspension absorbe les bosses !
 >
 > ![[phys101_sc3_champ_bosses_corrige.png|700]]
+
+> [!abstract]- Théorie brute (Rappel de cours) — Oscillateur Harmonique Forcé Non Amorti & Excitation par la Base
+> - **Conversion d'un profil spatial périodique en excitation temporelle** :
+>   Une ondulation spatiale sinusoïdale de période spatiale (longueur d'onde) $L$ et de hauteur crête-à-creux $H$ a pour amplitude $H/2$ : $h(x) = \frac{H}{2}\sin\!\left(\frac{2\pi x}{L}\right)$. Parcourue à vitesse horizontale constante $x = vt$, elle impose au point d'attache inférieur du ressort le déplacement harmonique $h(t) = \frac{H}{2}\sin(\omega t)$ de pulsation **$\omega = \dfrac{2\pi v}{L}$**.
+> - **Mise en équation d'un oscillateur excité par son support mobile $h(t)$** :
+>   Pour une masse $M$ à la cote $z(t)$ reliée au support mobile $h(t)$ par un ressort $(k, l_0)$ :
+>   $$M\ddot{z} = -Mg - k\big(z - h(t) - l_0\big) \xrightarrow{u = z - l_0 + \frac{Mg}{k}} \ddot{u} + \omega_0^2 u = \omega_0^2 h(t) \quad \left(\omega_0 = \sqrt{\frac{k}{M}}\right)$$
+> - **Structure de la solution de $\ddot{u} + \omega_0^2 u = F_0\sin(\omega t)$ (cas non amorti $b = 0$, $\omega \neq \omega_0$)** :
+>   $$u(t) = \underbrace{C_1\cos(\omega_0 t) + C_2\sin(\omega_0 t)}_{u_h(t)\text{ : mode propre libre}} + \underbrace{u_0\sin(\omega t)}_{u_p(t)\text{ : réponse forcée}}, \qquad \text{avec } u_0(\omega) = \frac{F_0}{\omega_0^2 - \omega^2}$$
+>   *(Sans amortissement, $u_h(t)$ ne s'éteint jamais : il n'est nul que pour les conditions initiales exactes $u(0) = u_p(0)$ et $\dot{u}(0) = \dot{u}_p(0)$ ; si $\omega \approx \omega_0$ avec $u(0)=\dot{u}(0)=0$, la superposition produit des **battements** ; à $\omega = \omega_0$, **résonance** : $|u_0| \to \infty$ et la solution exacte croît linéairement en $t\cos(\omega_0 t)$.)*
+> - **Comportement fréquentiel universel** :
+>   - *Quasi-statique ($\omega \ll \omega_0$)* : la masse suit le support en phase ($u_0 \to h_{\max}$).
+>   - *Résonance ($\omega = \omega_r = \omega_0$)* : divergence de l'amplitude.
+>   - *Isolation vibratoire haute fréquence ($\omega \gg \omega_0$)* : $u_0 \to 0$ en opposition de phase ($u_0 < 0$) — l'inertie filtre les vibrations rapides.
 
 ---
 
@@ -222,3 +279,19 @@ tags:
 > ![[phys101_sc3_piston_bielle_transitoire.png|600]]
 >
 > ![[phys101_oscillateur_amorti_resonance.png]]
+
+> [!abstract]- Théorie brute (Rappel de cours) — Oscillateur Amorti Forcé, Méthode Matricielle $2\times 2$ & Résonance
+> L'équation canonique normalisée d'un oscillateur de masse $m$, raideur $k$ et frottement visqueux $\vec{F}_f = -b\vec{v}$ soumis à une excitation harmonique à la pulsation $\omega$ s'écrit (avec $\omega_0 = \sqrt{\frac{k}{m}}$ et $\gamma = \frac{b}{2m}$) :
+> $$\ddot{x} + \frac{b}{m}\dot{x} + \frac{k}{m}x = F_0\sin(\omega t) + F_1\cos(\omega t) \iff \ddot{x} + 2\gamma\dot{x} + \omega_0^2 x = F_0\sin(\omega t) + F_1\cos(\omega t)$$
+> *(Attention : toujours **diviser l'EDO par $m$** avant de lire $F_0$ et $F_1$ !)*
+> - **1. Solution homogène $x_h(t)$ (régime transitoire libre)** — cas sous-critique $\gamma < \omega_0$ ($\frac{b}{2m} < \sqrt{\frac{k}{m}}$) :
+>   $$x_h(t) = e^{-\gamma t}\Big[A\cos(\Omega t) + B\sin(\Omega t)\Big], \qquad \Omega = \sqrt{\omega_0^2 - \gamma^2} = \sqrt{\frac{k}{m} - \frac{b^2}{4m^2}}$$
+>   - Temps de relaxation énergétique : $\tau = \dfrac{1}{2\gamma} = \dfrac{m}{b}$ ; facteur de qualité : $Q = \Omega\tau$.
+>   - Temps d'établissement à une fraction $p \in (0,1)$ du régime permanent (ex. $p = 0.90$) : l'enveloppe résiduelle vaut $e^{-\gamma t_p} = 1 - p \implies t_p = -\dfrac{\ln(1 - p)}{\gamma} = -\dfrac{2m}{b}\ln(1 - p)$.
+> - **2. Solution particulière stationnaire $x_p(t) = \alpha\sin(\omega t) + \beta\cos(\omega t)$ (Méthode matricielle $2\times 2$ de Müllhaupt)** :
+>   En substituant $x_p, \dot{x}_p, \ddot{x}_p$ et en annulant séparément les facteurs devant $\sin(\omega t)$ (ligne 1) et $\cos(\omega t)$ (ligne 2) :
+>   $$\begin{pmatrix} \omega_0^2 - \omega^2 & -2\gamma\omega \\ 2\gamma\omega & \omega_0^2 - \omega^2 \end{pmatrix}\begin{pmatrix} \alpha \\ \beta \end{pmatrix} = \begin{pmatrix} F_0 \\ F_1 \end{pmatrix} \implies \begin{pmatrix} \alpha \\ \beta \end{pmatrix} = \frac{1}{(\omega_0^2 - \omega^2)^2 + (2\gamma\omega)^2}\begin{pmatrix} \omega_0^2 - \omega^2 & 2\gamma\omega \\ -2\gamma\omega & \omega_0^2 - \omega^2 \end{pmatrix}\begin{pmatrix} F_0 \\ F_1 \end{pmatrix}$$
+> - **3. Amplitude stationnaire $\hat{\alpha}(\omega)$ & Pulsation de résonance d'amplitude $\omega_r$** :
+>   $$\hat{\alpha}(\omega) = \sqrt{\alpha^2 + \beta^2} = \frac{\sqrt{F_0^2 + F_1^2}}{\sqrt{(\omega_0^2 - \omega^2)^2 + (2\gamma\omega)^2}}$$
+>   Le minimum de $D(\nu) = (\omega_0^2 - \nu)^2 + 4\gamma^2\nu$ par rapport à $\nu = \omega^2$ ($D'(\nu_r) = 0$) donne la **pulsation de résonance** (qui existe ssi $\omega_0^2 > 2\gamma^2$) :
+>   $$\omega_r = \sqrt{\omega_0^2 - 2\gamma^2} = \sqrt{\frac{k}{m} - \frac{b^2}{2m^2}} < \Omega < \omega_0$$

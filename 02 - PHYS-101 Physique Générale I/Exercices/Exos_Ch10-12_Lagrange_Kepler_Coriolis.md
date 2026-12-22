@@ -61,6 +61,17 @@ tags:
 >    $$l\ddot{\theta}\left(1 - \frac{m}{M+m}\right) + g\theta = 0 \iff \frac{M}{M+m}l\ddot{\theta} + g\theta = 0 \implies \omega = \sqrt{\frac{(M + m)g}{Ml}}$$
 >    *(Check limite : si $M \to \infty$, le chariot est fixe et $\omega \to \sqrt{g/l}$ !)*
 
+> [!abstract]- Théorie brute (Rappel de cours) — Formalisme de Lagrange & Variables Cycliques (Ch. X)
+> - **Degrés de liberté & Coordonnées généralisées $(q_1, \dots, q_n)$** :
+>   $n = (\text{coordonnées cartésiennes}) - (\text{contraintes holonômes indépendantes})$. Les $q_i$ paramètrent librement toute configuration permise sans faire intervenir les forces de liaison parfaites.
+> - **Lagrangien & Équations d'Euler-Lagrange (système conservatif à liaisons parfaites)** :
+>   $$L(q_1, \dots, q_n, \dot{q}_1, \dots, \dot{q}_n) = T - V \implies \frac{d}{dt}\left(\frac{\partial L}{\partial \dot{q}_i}\right) - \frac{\partial L}{\partial q_i} = 0 \qquad (i = 1, \dots, n)$$
+>   - *Attention* : dans $\frac{\partial L}{\partial q_i}$ et $\frac{\partial L}{\partial \dot{q}_i}$, on traite les $q_k$ et les $\dot{q}_k$ comme des variables indépendantes ; dans $\frac{d}{dt}(\dots)$, on dérive **toutes** les fonctions du temps ($q_k(t)$ et $\dot{q}_k(t)$) via Leibniz et la règle de la chaîne !
+>   - Pour obtenir $T$ d'une masse attachée à un support lui-même mobile, toujours partir de ses coordonnées cartésiennes **absolues** $(x_m, z_m)$ dans un repère galiléen, dériver $\dot{x}_m, \dot{z}_m$, puis former $v_m^2 = \dot{x}_m^2 + \dot{z}_m^2$ (ne pas oublier le double produit croisé !).
+> - **Variable cyclique (ou ignorable) & Moment conjugué conservé** :
+>   Si $L$ ne dépend pas explicitement d'une coordonnée $q_k$ ($\dfrac{\partial L}{\partial q_k} = 0$), alors $q_k$ est dite **cyclique** et son moment conjugué est une **intégrale première (constante du mouvement)** :
+>   $$p_k = \frac{\partial L}{\partial \dot{q}_k} = \text{cste}$$
+
 ---
 
 ### Exercice 2 — Corps solide par Lagrange : Cylindre plein dans un berceau circulaire `[Niveau 2 : Série / Examen]`
@@ -84,6 +95,13 @@ tags:
 >    $$\frac{d}{dt}\left(\frac{3}{2}M(R-r)^2\dot{\theta}\right) + Mg(R-r)\sin\theta = 0 \implies \ddot{\theta} + \frac{2g}{3(R - r)}\sin\theta = 0$$
 >    Pour $\theta \ll 1$, $\omega = \sqrt{\dfrac{2g}{3(R - r)}}$ et la période vaut :
 >    $$T = 2\pi\sqrt{\frac{3(R - r)}{2g}}$$
+
+> [!abstract]- Théorie brute (Rappel de cours) — Énergie Cinétique d'un Corps Solide & RSG dans Lagrange (Ch. X)
+> - **Théorème de Koenig pour l'énergie cinétique $T$ d'un corps solide de masse $M$** :
+>   $$T = \underbrace{\frac{1}{2}M\vec{v}_G^2}_{\text{Translation de } G} + \underbrace{\frac{1}{2}\vec{\omega}\cdot(\mathbf{I}_G\vec{\omega})}_{\text{Rotation propre autour de } G} \quad \xrightarrow{\text{mouvement plan}} \quad T = \frac{1}{2}M v_G^2 + \frac{1}{2}I_G\dot{\varphi}^2$$
+>   *(Attention : $\dot{\varphi}$ est la vitesse angulaire **absolue** du solide par rapport au référentiel galiléen ! Si le solide possède un point fixe $O$, on peut aussi écrire directement $T = \frac{1}{2}I_O\dot{\theta}^2$ avec $I_O = I_G + Md^2$.)*
+> - **Contrainte holonôme de Roulement Sans Glissement (RSG) en mouvement plan** :
+>   Le frottement statique de RSG ne travaille pas ($\vec{T}\cdot\vec{v}_C = 0$, liaison parfaite !) : le formalisme de Lagrange s'applique donc directement ! En exprimant $\vec{v}_C = \vec{v}_G + \vec{\omega}\wedge\vec{GC} = \vec{0}$, on relie la vitesse de rotation propre $\dot{\varphi}$ à la coordonnée de position $\dot{\theta}$ **avant** d'écrire $L$ pour ne garder qu'un seul degré de liberté indépendant (ne jamais injecter une contrainte *après* avoir dérivé si elle réduit le nombre de ddl !).
 
 ---
 
@@ -112,6 +130,15 @@ tags:
 >    - Puisque $\delta X$ et $\delta s$ sont indépendants et arbitraires, chaque crochet est nul :
 >      $$\begin{cases} (M + m)\ddot{X} + m\ddot{s}\cos\alpha = 0 \\ \ddot{X}\cos\alpha + \ddot{s} = g\sin\alpha \end{cases}$$
 >    *(En éliminant $\ddot{X}$, on trouve même $\ddot{s} = \dfrac{(M+m)g\sin\alpha}{M + m\sin^2\alpha}$, qui tend bien vers $g\sin\alpha$ quand $M \to \infty$ !)*
+
+> [!abstract]- Théorie brute (Rappel de cours) — Déplacements Virtuels & Principe de d'Alembert (Ch. XI)
+> - **Déplacement virtuel $\delta\vec{r}_\alpha$** : variation infinitésimale géométrique des positions permise par les contraintes **à temps figé** ($\delta t = 0$). Si $\vec{r}_\alpha = \vec{r}_\alpha(q_1, \dots, q_n, t)$, alors par différentiation à $t$ fixé :
+>   $$\delta\vec{r}_\alpha = \sum_{j=1}^n \frac{\partial\vec{r}_\alpha}{\partial q_j}\,\delta q_j$$
+> - **Liaisons parfaites & Principe des travaux virtuels dynamiques (d'Alembert)** :
+>   On décompose les forces sur chaque particule $\alpha$ en forces données (actives) $\vec{F}_\alpha$ et forces de liaison $\vec{T}_\alpha$. Les liaisons sont **parfaites** si leur travail virtuel total est nul pour tout déplacement virtuel compatible : $\sum_\alpha \vec{T}_\alpha \cdot \delta\vec{r}_\alpha = 0$. En projetant $m_\alpha\vec{a}_\alpha - \vec{F}_\alpha = \vec{T}_\alpha$ sur $\delta\vec{r}_\alpha$, toutes les forces de liaison disparaissent :
+>   $$\sum_\alpha \big(m_\alpha\vec{a}_\alpha - \vec{F}_\alpha\big)\cdot\delta\vec{r}_\alpha = 0 \qquad \text{(Principe de d'Alembert)}$$
+> - **Extraction des équations du mouvement** :
+>   En substituant les accélérations $\vec{a}_\alpha(q, \dot{q}, \ddot{q})$ et les déplacements virtuels $\delta\vec{r}_\alpha$ exprimés en fonction des variations indépendantes $(\delta q_1, \dots, \delta q_n)$, on obtient une forme linéaire $\sum_{j=1}^n \mathcal{E}_j(q, \dot{q}, \ddot{q})\,\delta q_j = 0$. Comme les coordonnées généralisées $q_j$ sont **indépendantes**, les $\delta q_j$ sont arbitraires, ce qui implique $\mathcal{E}_j = 0$ pour chaque $j = 1, \dots, n$ (équivalent exact des équations d'Euler-Lagrange !).
 
 ---
 
@@ -142,6 +169,19 @@ tags:
 >    $$v_{\text{lib}} = \sqrt{\frac{2 GM_T}{\rho_p}} = \sqrt{\frac{2 \times 3.986\times 10^{14}}{7\times 10^6}} \approx 10\,672\text{ m/s}$$
 >    Il suffit donc d'un supplément de vitesse $\Delta v = v_{\text{lib}} - v_p \approx \mathbf{792\text{ m/s}}$ !
 
+> [!abstract]- Théorie brute (Rappel de cours) — Coniques, Champ Newtonien en $1/\rho^2$ & Lois de Kepler (Ch. XII)
+> Pour un point matériel soumis à l'accélération centrale gravitationnelle $\vec{a} = -\chi\dfrac{\vec{r}}{\rho^3}$ ($\rho = \|\vec{r}\|$, $\chi = GM > 0$) :
+> - **1. Mouvement plan & Loi des aires (2ᵉ loi de Kepler)** :
+>   $\vec{M}_O = \vec{0} \implies \vec{L}_O = m(\vec{r}\wedge\vec{v}) = \text{cste}$ (mouvement plan). La **constante des aires** $C = \rho^2\dot{\phi} = \text{cste}$ relie la vitesse aréolaire $\dot{A}_O = \frac{1}{2}|C|$ à la période sur une ellipse d'aire $S = \pi ab$ : $|C|T = 2\pi ab$. Aux apsides (périgée / apogée, où $\dot{\rho} = 0$ et $\vec{v} \perp \vec{r}$) : $C = \rho_p v_p = \rho_a v_a$.
+> - **2. Équation polaire des coniques (1ʳᵉ loi de Kepler)** :
+>   $$\frac{p}{\rho(\phi)} = 1 + e\cos\phi, \qquad p = \frac{C^2}{\chi} \quad (\text{paramètre / semi-latus rectum})$$
+>   - **Ellipse ($0 \le e < 1$)** : trajectoire bornée fermée entre le **périgée** ($\phi = 0$, $\rho_p = \dfrac{p}{1+e} = a(1-e)$) et l'**apogée** ($\phi = \pi$, $\rho_a = \dfrac{p}{1-e} = a(1+e)$), avec :
+>     $$a = \frac{\rho_p + \rho_a}{2} = \frac{p}{1 - e^2}, \qquad b = a\sqrt{1 - e^2} = \frac{p}{\sqrt{1 - e^2}}, \qquad e = \frac{\rho_a - \rho_p}{\rho_a + \rho_p}$$
+> - **3. Énergie mécanique spécifique $K = E/m$ & Classification des orbites** :
+>   $$K = \frac{1}{2}v^2 - \frac{\chi}{\rho} = \frac{\chi}{2p}(e^2 - 1) = \text{cste} \implies \begin{cases} K = -\dfrac{\chi}{2a} < 0 & \text{Ellipse / Cercle }(e < 1) \implies v = \sqrt{\chi\!\left(\dfrac{2}{\rho} - \dfrac{1}{a}\right)} \\[6pt] K = 0 & \text{Parabole de libération }(e = 1) \implies v_{\text{lib}}(\rho) = \sqrt{\dfrac{2\chi}{\rho}} \\[4pt] K = +\dfrac{\chi}{2a} > 0 & \text{Hyperbole }(e > 1) \end{cases}$$
+> - **4. Troisième loi de Kepler (orbites elliptiques / circulaires)** :
+>   $$T = 2\pi\sqrt{\frac{a^3}{\chi}} \iff \frac{T^2}{a^3} = \frac{4\pi^2}{GM}$$
+
 ---
 
 ### Exercice 5 — Application de la Formule de Binet `[Niveau 2 : Série / Examen]`
@@ -158,6 +198,18 @@ En utilisant la **formule de Binet**, déterminer l'expression de la force centr
 > $$a_\rho = -\frac{C^2}{\rho^2}\big[u''(\phi) + u(\phi)\big] = -\frac{C^2}{\rho^2}(k^2 + 1)u(\phi) = -\frac{C^2(1 + k^2)}{\rho^3}$$
 > La force centrale est donc attractive et inversement proportionnelle au **cube** de la distance :
 > $$\vec{F}(\rho) = m a_\rho\,\vec{e}_\rho = \mathbf{-\frac{m C^2(1 + k^2)}{\rho^3}\,\vec{e}_\rho}$$
+
+> [!abstract]- Théorie brute (Rappel de cours) — Mouvements à Force Centrale & Formule de Binet (Ch. XII)
+> - **Propriétés générales de tout champ central $\vec{F}(\vec{r}) = F(\rho)\,\vec{e}_\rho$** :
+>   En coordonnées polaires $(\rho, \phi)$ dans le plan invariant orthogonal à $\vec{L}_O = \text{cste}$ :
+>   $$\begin{cases} a_\rho = \ddot{\rho} - \rho\dot{\phi}^2 = \dfrac{F(\rho)}{m} \\ a_\phi = \rho\ddot{\phi} + 2\dot{\rho}\dot{\phi} = \dfrac{1}{\rho}\dfrac{d}{dt}(\rho^2\dot{\phi}) = 0 \implies C = \rho^2\dot{\phi} = \text{cste} \end{cases}$$
+> - **Changement de variable de Binet $u(\phi) = \dfrac{1}{\rho(\phi)}$ (élimination du temps $t$ au profit de l'angle $\phi$)** :
+>   Avec $\dot{\phi} = \dfrac{C}{\rho^2} = C u^2$ et la règle de la chaîne $\dfrac{d}{dt} = \dot{\phi}\dfrac{d}{d\phi} = C u^2\dfrac{d}{d\phi}$ :
+>   $$\dot{\rho} = \frac{d}{dt}\left(\frac{1}{u}\right) = -\frac{1}{u^2}\left(C u^2\frac{du}{d\phi}\right) = -C\frac{du}{d\phi} \implies \ddot{\rho} = -C^2 u^2\frac{d^2 u}{d\phi^2}$$
+>   En injectant $\ddot{\rho}$ et $\rho\dot{\phi}^2 = \frac{1}{u}(C^2 u^4) = C^2 u^3$ dans $a_\rho = \ddot{\rho} - \rho\dot{\phi}^2$, on obtient la **Formule de Binet** :
+>   $$a_\rho = -\frac{C^2}{\rho^2}\left[\frac{d^2}{d\phi^2}\left(\frac{1}{\rho}\right) + \frac{1}{\rho}\right] = -C^2 u^2\big(u''(\phi) + u(\phi)\big)$$
+>   - *Usage inverse* : connaissant la courbe $\rho(\phi)$, on calcule $u'' + u$ pour trouver la loi de force $F(\rho) = m a_\rho$.
+>   - *Usage direct* : connaissant $F(\rho)$ (ex. $-\frac{m\chi}{\rho^2} = -m\chi u^2$), on résout l'EDO linéaire $u''(\phi) + u(\phi) = \frac{\chi}{C^2}$ !
 
 ---
 
@@ -181,6 +233,17 @@ En utilisant la **formule de Binet**, déterminer l'expression de la force centr
 >    - D'après $\vec{r}_1 - \vec{r}_G = -\dfrac{m_2}{M}\vec{r}$ et $\vec{r}_2 - \vec{r}_G = +\dfrac{m_1}{M}\vec{r}$, on obtient $R_1 = \dfrac{m_2}{m_1 + m_2}d$ et $R_2 = \dfrac{m_1}{m_1 + m_2}d$ *(l'étoile la plus lourde est la plus proche de $G$)*.
 >    - Vitesse relative circulaire : $\frac{v^2}{d} = \frac{G(m_1+m_2)}{d^2} \implies v^2 = \frac{GM}{d}$.
 >    - Énergie relative : $E_r = \frac{1}{2}\mu v^2 - \frac{G m_1 m_2}{d} = \frac{1}{2}\frac{m_1 m_2}{M}\frac{GM}{d} - \frac{G m_1 m_2}{d} = \mathbf{-\frac{G m_1 m_2}{2d}}$.
+
+> [!abstract]- Théorie brute (Rappel de cours) — Problème Gravitationnel à Deux Corps Isolés (Ch. XII)
+> Soient deux corps isolés de masses $m_1, m_2$ en interaction gravitationnelle mutuelle $\vec{F}_{1\to 2} = -\dfrac{G m_1 m_2}{\|\vec{r}\|^3}\vec{r} = -\vec{F}_{2\to 1}$, où $\vec{r} = \vec{r}_2 - \vec{r}_1$ :
+> - **1. Changement de coordonnées vers $\{G, \text{relatif}\}$** ($M = m_1 + m_2$, masse réduite $\mu = \dfrac{m_1 m_2}{m_1 + m_2}$) :
+>   $$\vec{r}_G = \frac{m_1\vec{r}_1 + m_2\vec{r}_2}{M}, \quad \vec{r} = \vec{r}_2 - \vec{r}_1 \iff \begin{cases} \vec{r}_1 = \vec{r}_G - \dfrac{m_2}{M}\vec{r} \\[6pt] \vec{r}_2 = \vec{r}_G + \dfrac{m_1}{M}\vec{r} \end{cases}$$
+>   *(Dans le référentiel barycentrique où $\vec{r}_G = \vec{0}$, les deux astres sont toujours diamétralement opposés par rapport à $G$, sur des coniques homothétiques de rapports $\frac{m_2}{M}$ et $\frac{m_1}{M}$ !)*
+> - **2. Découplage exact des équations du mouvement et de l'énergie** :
+>   $$M\ddot{\vec{r}}_G = \vec{0} \quad (\vec{v}_G = \text{cste}), \qquad \mu\ddot{\vec{r}} = \vec{F}_{1\to 2} = -\frac{G m_1 m_2}{r^3}\vec{r} \iff \ddot{\vec{r}} = -\underbrace{G(m_1 + m_2)}_{\chi_{\text{eff}}}\frac{\vec{r}}{r^3}$$
+>   Le mouvement relatif $\vec{r}(t)$ est identique à un problème de Kepler à 1 centre fixe avec $\chi = G(m_1 + m_2)$ (et non $Gm_1$ seul !), d'où la **3ᵉ loi de Kepler généralisée** $T = 2\pi\sqrt{\dfrac{a^3}{G(m_1 + m_2)}}$.
+>   L'énergie cinétique et le moment cinétique se séparent exactement :
+>   $$T_{\text{tot}} = \frac{1}{2}M\vec{v}_G^2 + \frac{1}{2}\mu\vec{v}^2, \qquad E_{\text{rel}} = \frac{1}{2}\mu v^2 - \frac{G m_1 m_2}{r} = \mu K = -\frac{G m_1 m_2}{2a}$$
 
 ---
 
@@ -208,3 +271,17 @@ En utilisant la **formule de Binet**, déterminer l'expression de la force centr
 > 2. **Période du pendule de Foucault à l'EPFL** :
 >    La rotation angulaire vaut $\Delta\theta = \omega t \sin\phi = 2\pi \implies T_F = \dfrac{2\pi}{\omega\sin\phi} = \dfrac{T_{\text{sid}}}{\sin\phi}$ :
 >    $$T_F = \frac{23.934}{\sin(46.5^\circ)} \approx \mathbf{33.0\text{ heures}}$$
+
+> [!abstract]- Théorie brute (Rappel de cours) — Dynamique Terrestre, Force de Coriolis & Pendule de Foucault (Ch. XII)
+> - **Équation fondamentale dans le référentiel terrestre tournant à $\vec{\omega}$** ($\omega = \frac{2\pi}{T_{\text{sid}}} \approx 7.292 \times 10^{-5}\text{ rad/s}$) :
+>   En absorbant l'accélération centrifuge terrestre $-\vec{\omega}\wedge(\vec{\omega}\wedge\vec{R}_T)$ dans le champ de pesanteur effectif local $\vec{g}$ (verticale du fil à plomb) et en négligeant $\mathcal{O}(\omega^2)$ sur le petit déplacement relatif $\vec{r}$ :
+>   $$m\vec{a}_r = m\vec{g} + \vec{F}_{\text{ext}} \underbrace{- 2m\,\vec{\omega} \wedge \vec{v}_r}_{\text{Force inertielle de Coriolis}}$$
+> - **Repère local géographique standard de Müllhaupt à la latitude nord $\phi$** :
+>   - $\hat{e}_x$ vers le **Sud**, $\hat{e}_y$ vers l'**Est**, $\hat{e}_z$ vers le **Zénith** (vertical ascendant : $\vec{g} = -g\hat{e}_z$ ; trièdre direct $\hat{e}_x \wedge \hat{e}_y = \hat{e}_z$).
+>   - Le vecteur rotation terrestre (dirigé vers le Nord céleste, faisant l'angle $\phi$ avec l'horizontale Nord $-\hat{e}_x$) s'écrit :
+>     $$\vec{\omega} = \begin{pmatrix} -\omega\cos\phi \\ 0 \\ +\omega\sin\phi \end{pmatrix} \implies -2\vec{\omega}\wedge\vec{v}_r = \begin{pmatrix} 2\omega\dot{y}\sin\phi \\ -2\omega\dot{z}\cos\phi - 2\omega\dot{x}\sin\phi \\ 2\omega\dot{y}\cos\phi \end{pmatrix}$$
+>   - Pour une chute libre ($\vec{F}_{\text{ext}} = \vec{0}$) :
+>     $$\begin{cases} \ddot{x} = 2\dot{y}\omega\sin\phi \\ \ddot{y} = -2\dot{z}\omega\cos\phi - 2\dot{x}\omega\sin\phi \\ \ddot{z} = 2\dot{y}\omega\cos\phi - g \end{cases}$$
+> - **Méthode de perturbation au 1ᵉʳ ordre en $\omega$** (car $\omega t \ll 1$) :
+>   Résoudre d'abord le mouvement à l'**ordre $0$** en posant $\omega = 0$ ($\dot{x}_0, \dot{y}_0, \dot{z}_0$), puis injecter ces vitesses d'ordre $0$ dans les termes en $\omega$ du membre de droite et intégrer deux fois avec les conditions initiales !
+> - **Pendule de Foucault** : la composante verticale $+\omega\sin\phi\,\hat{e}_z$ de la rotation terrestre fait tourner le plan d'oscillation dans le sens horaire (hémisphère Nord) à la vitesse angulaire $-\omega\sin\phi$, soit un angle $\Delta\theta = \omega t\sin\phi$ et une période complète $T_F = \dfrac{2\pi}{\omega|\sin\phi|} = \dfrac{T_{\text{sid}}}{|\sin\phi|}$.

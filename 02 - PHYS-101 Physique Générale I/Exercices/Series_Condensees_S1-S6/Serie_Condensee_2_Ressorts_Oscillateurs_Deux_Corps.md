@@ -60,6 +60,19 @@ tags:
 >    La gravité $g$ et l'inclinaison $\alpha$ décalent uniquement le point d'équilibre $\bar{x}$, mais **ne modifient pas la période** d'un ressort linéaire.
 >    *(Pont avec `Série 4 Ex 2` : pour une masse suspendue verticalement à un plafond de hauteur $H$, $\alpha = \pi/2$ donne $\bar{x} = L + mg/k$ depuis le plafond, soit une altitude $z_0 = H - L - mg/k$ depuis le sol, qu'on retrouve aussi en minimisant $V(z) = mgz + \frac{1}{2}k(H - z - L)^2$.)*
 
+> [!abstract]- Théorie brute (Rappel de cours) — Loi de Hooke, Oscillateur Harmonique Libre & Décalage d'équilibre
+> - **Loi de Hooke (ressort linéaire de raideur $k$ [N/m] et longueur à vide $l_0$ [m])** :
+>   - *En 1D* (ressort fixé en $O$, extrémité en $x > 0$ selon $\hat{x}$) : $\vec{F}_{\text{el}} = -k(x - l_0)\hat{x}$.
+>   - *Forme vectorielle générale 3D (Müllhaupt)* : force exercée par l'attache $P_1$ sur $P_2$ :
+>     $$\vec{F}_{1\to 2} = -k\big(\vec{P_1 P_2} - l_0\widehat{P_1 P_2}\big) = -k\left(1 - \frac{l_0}{\|\vec{P_1 P_2}\|}\right)\vec{P_1 P_2}$$
+> - **Liaison unilatérale / bilatérale sans frottement (plan incliné lisse)** : la force de contrainte $\vec{T}$ (ou $\vec{N}$) est purement **orthogonale** à la surface de glissement ($\vec{T} \perp \hat{x}$). Aligner un axe du repère le long de la trajectoire découple immédiatement l'équation du mouvement de l'inconnue de liaison $T$.
+> - **Méthode du changement de variable autour de l'équilibre $\bar{x}$** (EDO avec second membre constant $\ddot{x} + \omega_0^2 x = C$) :
+>   1. Trouver la **position d'équilibre statique** $\bar{x}$ en imposant $\dot{x} = 0$ et $\ddot{x} = 0$ (d'où $\omega_0^2 \bar{x} = C$).
+>   2. Poser l'**écart à l'équilibre** $e(t) = x(t) - \bar{x}$ (alors $\dot{e} = \dot{x}$ et $\ddot{e} = \ddot{x}$). L'équation se ramène à l'oscillateur harmonique homogène :
+>      $$\ddot{e} + \omega_0^2 e = 0, \qquad \text{avec } \omega_0 = \sqrt{\frac{k}{m}}\text{ [rad/s]}, \quad f = \frac{\omega_0}{2\pi}\text{ [Hz]}, \quad T_{\text{osc}} = \frac{2\pi}{\omega_0} = 2\pi\sqrt{\frac{m}{k}}\text{ [s]}$$
+>   3. **Solution générale en fonction des conditions initiales** :
+>      $$e(t) = A\cos(\omega_0 t) + B\sin(\omega_0 t) = e(0)\cos(\omega_0 t) + \frac{\dot{e}(0)}{\omega_0}\sin(\omega_0 t), \qquad x(t) = \bar{x} + e(t)$$
+
 ---
 
 ### Exercice 2 — Accéléromètre à deux ressorts dans un sous-marin `[Série 3 Ex 2]`
@@ -93,6 +106,16 @@ tags:
 >      $$a = -10\sin(5^\circ) + 0.6946 = -0.8716 + 0.6946 \approx \mathbf{-0.177\text{ m/s}^2}, \qquad \vec{a} = a\begin{pmatrix} \cos 5^\circ \\ \sin 5^\circ \end{pmatrix} \approx \begin{pmatrix} -0.176 \\ -0.015 \end{pmatrix}\text{ m/s}^2$$
 >    - **Cas 3 ($\theta = -5^\circ$, assiette à cabrer)** :
 >      $$a = -10\sin(-5^\circ) + 0.6946 = +0.8716 + 0.6946 \approx \mathbf{+1.566\text{ m/s}^2}, \qquad \vec{a} = a\begin{pmatrix} \cos(-5^\circ) \\ \sin(-5^\circ) \end{pmatrix} \approx \begin{pmatrix} 1.560 \\ -0.136 \end{pmatrix}\text{ m/s}^2$$
+
+> [!abstract]- Théorie brute (Rappel de cours) — Ressorts en opposition, Projection sur base inclinée & Accélérométrie
+> - **Association de deux ressorts en parallèle / en opposition** :
+>   Lorsqu'une masse $m$ coulisse sur un axe de vecteur unitaire $\hat{u}$ entre deux ressorts de raideurs $k_1, k_2$ attachés à un bâti rigide et qu'on mesure le déplacement $\delta$ **depuis la position d'équilibre sans gravité** $P_0$, les tensions initiales de précontrainte s'annulent mutuellement et les forces de rappel s'additionnent :
+>   $$\vec{F}_{\text{el}} = -(k_1 + k_2)\delta\,\hat{u} \quad \text{(pour deux ressorts identiques } k_1 = k_2 = k : \; \vec{F}_{\text{el}} = -2k\delta\,\hat{u}\text{, indépendant de } l_0\text{)}$$
+> - **Choix de la base de projection pour un système incliné d'un angle $\theta$** :
+>   Plutôt que de résoudre un système couplé en $(x, y)$, on définit dans le référentiel galiléen la base orthonormée tournée $(\hat{u}, \hat{n})$ avec $\hat{u} = (\cos\theta, \sin\theta)^T$ (axe du mouvement) et $\hat{n} = (-\sin\theta, \cos\theta)^T$ (normale). Pour tout vecteur vertical $\vec{P} = -mg\hat{y}$ :
+>   $$\vec{P} = (\vec{P}\cdot\hat{u})\hat{u} + (\vec{P}\cdot\hat{n})\hat{n} = -mg\sin\theta\,\hat{u} - mg\cos\theta\,\hat{n}$$
+> - **Principe physique d'un accéléromètre mécanique** :
+>   En régime permanent d'accélération constante $\vec{a}$ du véhicule, la masselotte est immobile par rapport au boîtier ($\ddot{\delta} = 0$) : elle subit la **même accélération galiléenne $\vec{a}$** que le véhicule. La 2ᵉ loi de Newton dans le référentiel galiléen ($m\vec{g} + \vec{T} - 2k\delta\hat{u} = m\vec{a}$) montre qu'un accéléromètre mesure toujours la combinaison $a + g\sin\theta$ (**principe d'équivalence** : sans connaître l'inclinaison $\theta$, un capteur inertiel ne peut pas distinguer une accélération linéaire d'une composante de la gravité !).
 
 ---
 
@@ -138,6 +161,20 @@ tags:
 >    À $t = 1\text{ s}$ *(attention : calculatrice en **radians**)* :
 >    $$x(1) = 0.9 + 0.03\cos(10\sqrt{2}) \approx 0.9 + 0.03 \times (-0.0049) \approx \mathbf{0.89985\text{ m}}$$
 
+> [!abstract]- Théorie brute (Rappel de cours) — Cordes sans masse, Poulies idéales & Contraintes de Palan
+> - **Tension uniforme dans un fil idéal & nœuds sans masse** :
+>   Pour un élément de corde ou une poulie de **masse et d'inertie nulles** ($m_c = 0, I_p = 0$), la 2ᵉ loi de Newton $\sum\vec{F} = m_c\vec{a} = \vec{0}$ impose que la résultante des forces sur tout tronçon de corde (ou sur tout nœud d'attache sans masse $A$) soit **nulle à chaque instant** — même lorsque le système accélère !
+>   - *Conséquence 1* : la norme $T = \|\vec{T}\|$ de la tension est constante tout le long d'une même corde passant sur des poulies sans inertie ni frottement.
+>   - *Conséquence 2* : si une corde est reliée en un point sans masse $A$ à un ressort exerçant $F_r$, alors $T = F_r$ à tout instant.
+>   - *Conséquence 3* : une poulie mobile soutenue par $n$ brins parallèles subit une force de traction totale $n T$.
+> - **Contrainte géométrique d'une corde inextensible de longueur $L$** :
+>   On exprime la somme des longueurs de tous les brins rectilignes en fonction des coordonnées de position (en négligeant ou en incluant dans $L$ les demi-circonférences constantes $\pi R$ d'enroulement) :
+>   $$\sum_{\text{brins}} \ell_i(t) = L = \text{cste} \implies \text{par exemple } 2x_P(t) + x_A(t) = L \implies \dot{x}_A = -2\dot{x}_P, \quad \ddot{x}_A = -2\ddot{x}_P$$
+> - **Raideur apparente d'un palan à facteur $n$** :
+>   Si un déplacement $\Delta x$ de la masse entraîne un allongement $n\,\Delta x$ du ressort ($F_r = k(n\,\Delta x)$) et que $n$ brins tirent sur la masse ($F_{\text{tot}} = n F_r = n^2 k\,\Delta x$), la raideur effective vaut **$k_{\text{eff}} = n^2 k$** (ici $n = 2 \implies k_{\text{eff}} = 4k$ et $\omega = \sqrt{4k/M} = 2\sqrt{k/M}$).
+> - **Résolution d'une EDO linéaire à coefficients constants $M\ddot{x} + k_{\text{eff}} x = F_{\text{cste}}$** :
+>   $x(t) = x_p + x_h(t)$, où la solution particulière constante est l'équilibre $x_p = \bar{x} = \dfrac{F_{\text{cste}}}{k_{\text{eff}}}$ et la solution homogène est $x_h(t) = C_1\cos(\omega t) + C_2\sin(\omega t)$ avec $\omega = \sqrt{k_{\text{eff}}/M}$.
+
 ---
 
 ### Exercice 4 — Deux points matériels reliés par un ressort & rupture en vol `[Série 3 Ex 4]`
@@ -176,3 +213,17 @@ tags:
 >    - Comme $\dot{z}(\bar{t}) = 0$, les deux masses ont **exactement la même vitesse** $\dot{y}_1(\bar{t}) = \dot{y}_2(\bar{t}) = \dot{y}_G(\bar{t})$ au moment où le ressort casse ! Après rupture ($t \ge \bar{t}$), elles tombent en chute libre à la même vitesse, donc leur écart reste figé à $y_1(t) - y_2(t) = 2l_0 = 1.0\text{ m}$ pour tout $t \ge \bar{t}$, tandis que $y_G(t) = -5t^2 + 3t$ poursuit sa parabole !
 >    - À $t = 20\text{ s}$, $y_G(20) = -5(20)^2 + 3(20) = -1940.0\text{ m}$. Avec $\frac{3y_1 + y_2}{4} = y_G$ et $y_1 - y_2 = 1\text{ m}$ ($y_1 = y_G + \frac{m_2}{m_1+m_2}\cdot 1 = y_G + 0.25$ et $y_2 = y_G - 0.75$) :
 >      $$y_1(20\text{ s}) = \mathbf{-1939.75\text{ m}}, \qquad y_2(20\text{ s}) = \mathbf{-1940.75\text{ m}}$$
+
+> [!abstract]- Théorie brute (Rappel de cours) — Problème à Deux Corps, Centre de Masse & Masse Réduite
+> Soient deux points matériels $P_1(m_1)$ et $P_2(m_2)$ en interaction mutuelle ($\vec{F}_{1\to 2} = -\vec{F}_{2\to 1}$, 3ᵉ loi de Newton) et soumis à des forces extérieures $\vec{F}_{\text{ext},1}$ et $\vec{F}_{\text{ext},2}$ :
+> $$\begin{cases} m_1\ddot{\vec{r}}_1 = \vec{F}_{\text{ext},1} + \vec{F}_{2\to 1} \\ m_2\ddot{\vec{r}}_2 = \vec{F}_{\text{ext},2} + \vec{F}_{1\to 2} \end{cases}$$
+> - **1. Coordonnée du Centre de Masse $G$ & Théorème du Centre de Masse** :
+>   En posant $M = m_1 + m_2$ et $\vec{r}_G = \vec{OG} = \dfrac{m_1\vec{r}_1 + m_2\vec{r}_2}{m_1 + m_2}$, la somme des deux équations élimine toutes les forces internes :
+>   $$M\ddot{\vec{r}}_G = \vec{F}_{\text{ext},1} + \vec{F}_{\text{ext},2} \quad \left(\text{sous pesanteur seule } \vec{F}_{\text{ext},i} = m_i\vec{g} \implies \ddot{\vec{r}}_G = \vec{g}\text{, chute libre parabolique !}\right)$$
+> - **2. Coordonnée relative $\vec{r} = \vec{r}_1 - \vec{r}_2$ & Masse Réduite $\mu$** :
+>   En divisant chaque équation par sa masse respective puis en les soustrayant, on introduit la **masse réduite** :
+>   $$\mu = \frac{m_1 m_2}{m_1 + m_2} \iff \frac{1}{\mu} = \frac{1}{m_1} + \frac{1}{m_2} \quad (\text{toujours } \mu < \min(m_1, m_2))$$
+>   $$\mu\ddot{\vec{r}} = \vec{F}_{2\to 1} + \mu\left(\frac{\vec{F}_{\text{ext},1}}{m_1} - \frac{\vec{F}_{\text{ext},2}}{m_2}\right)$$
+>   Dans un champ de gravité uniforme ($\vec{F}_{\text{ext},i}/m_i = \vec{g}$), **la gravité disparaît exactement de l'équation relative** : $\mu\ddot{\vec{r}} = \vec{F}_{2\to 1}$ ! Pour un ressort de raideur $k$ et longueur à vide $l_0$, la distance relative oscille donc comme une masse unique $\mu$ attachée à un ressort $k$, de pulsation $\omega = \sqrt{k/\mu}$.
+> - **3. Reconstruction des positions individuelles $(\vec{r}_1, \vec{r}_2)$ à partir de $(\vec{r}_G, \vec{r} = \vec{r}_1 - \vec{r}_2)$** :
+>   $$\vec{r}_1 = \vec{r}_G + \frac{m_2}{m_1 + m_2}\vec{r}, \qquad \vec{r}_2 = \vec{r}_G - \frac{m_1}{m_1 + m_2}\vec{r}$$
