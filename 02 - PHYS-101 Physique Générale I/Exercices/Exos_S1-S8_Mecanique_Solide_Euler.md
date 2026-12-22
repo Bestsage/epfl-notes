@@ -18,7 +18,7 @@ tags:
 ---
 
 > [!note] Navigation
-> [[00|Accueil]] · [[_MOC - Physique Générale I|MOC PHYS-101]] · [[Guide_Revision_S1-S8|Guide S1–S8]] · [[Formulaire_Physique_I|Formulaire]] · [[Exos_Ch10-12_Lagrange_Kepler_Coriolis|Exos Ch. X–XII]]
+> [[README|Accueil]] · [[_MOC - Physique Générale I|MOC PHYS-101]] · [[Guide_Revision_S1-S8|Guide S1–S8]] · [[Formulaire_Physique_I|Formulaire]] · [[Exos_Ch10-12_Lagrange_Kepler_Coriolis|Exos Ch. X–XII]]
 
 # Exercices Corrigés — PHYS-101 (Semaines 1 à 8)
 

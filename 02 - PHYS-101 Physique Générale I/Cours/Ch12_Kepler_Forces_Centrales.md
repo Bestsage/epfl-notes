@@ -17,7 +17,7 @@ tags:
 ---
 
 > [!note] Navigation
-> [[00|Accueil]] · [[_MOC - Physique Générale I|MOC PHYS-101]] · [[Ch11_Lagrange_II|Précédent : Ch. XI Lagrange II]] · [[Resume_Ch12_Kepler|Version résumée]] · [[Formulaire_Physique_I|Formulaire]] · [[Exos_Ch10-12_Lagrange_Kepler_Coriolis|Exercices Ch. X–XII]]
+> [[README|Accueil]] · [[_MOC - Physique Générale I|MOC PHYS-101]] · [[Ch11_Lagrange_II|Précédent : Ch. XI Lagrange II]] · [[Resume_Ch12_Kepler|Version résumée]] · [[Formulaire_Physique_I|Formulaire]] · [[Exos_Ch10-12_Lagrange_Kepler_Coriolis|Exercices Ch. X–XII]]
 
 # XII. Kepler
 

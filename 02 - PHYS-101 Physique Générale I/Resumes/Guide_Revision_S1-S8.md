@@ -18,7 +18,7 @@ tags:
 ---
 
 > [!note] Navigation
-> [[00|Accueil]] · [[_MOC - Physique Générale I|MOC PHYS-101]] · [[Ch10_Lagrange_I|Suite : Ch. X Lagrange I]] · [[Formulaire_Physique_I|Formulaire]] · [[Exos_S1-S8_Mecanique_Solide_Euler|Exercices S1–S8]]
+> [[README|Accueil]] · [[_MOC - Physique Générale I|MOC PHYS-101]] · [[Ch10_Lagrange_I|Suite : Ch. X Lagrange I]] · [[Formulaire_Physique_I|Formulaire]] · [[Exos_S1-S8_Mecanique_Solide_Euler|Exercices S1–S8]]
 
 # Guide de Survie & Condensé : Physique Générale I (Semaines 1 à 8)
 

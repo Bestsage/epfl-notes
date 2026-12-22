@@ -17,7 +17,7 @@ tags:
 ---
 
 > [!note] Navigation
-> [[00|Accueil]] · [[_MOC - MSE-101 Matériaux|MOC MSE-101]] · [[Resume_Complet_S1-S8|Cours complet S1–S8]] · [[Fiche_Memo_Ordres_Grandeur_et_Pieges|Fiche Mémo]] · [[Exos_Partie_I_Structure_Cristallo_Polymeres|Exos Partie I]]
+> [[README|Accueil]] · [[_MOC - MSE-101 Matériaux|MOC MSE-101]] · [[Resume_Complet_S1-S8|Cours complet S1–S8]] · [[Fiche_Memo_Ordres_Grandeur_et_Pieges|Fiche Mémo]] · [[Exos_Partie_I_Structure_Cristallo_Polymeres|Exos Partie I]]
 
 # Exercices Corrigés — MSE-101 Parties II & III (Semaines 5 à 8)
 

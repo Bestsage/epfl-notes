@@ -14,7 +14,7 @@ tags:
 ---
 
 > [!note] Navigation
-> [[00|Accueil]] · [[_MOC - Physique Générale I|MOC PHYS-101]] · [[Guide_Revision_S1-S8|Guide S1–S8]] · [[Ch10_Lagrange_I|Lagrange I]] · [[Ch11_Lagrange_II|Lagrange II]] · [[Ch12_Kepler_Forces_Centrales|Kepler]] · [[Exos_S1-S8_Mecanique_Solide_Euler|Exos S1–S8]] · [[Exos_Ch10-12_Lagrange_Kepler_Coriolis|Exos Ch. X–XII]]
+> [[README|Accueil]] · [[_MOC - Physique Générale I|MOC PHYS-101]] · [[Guide_Revision_S1-S8|Guide S1–S8]] · [[Ch10_Lagrange_I|Lagrange I]] · [[Ch11_Lagrange_II|Lagrange II]] · [[Ch12_Kepler_Forces_Centrales|Kepler]] · [[Exos_S1-S8_Mecanique_Solide_Euler|Exos S1–S8]] · [[Exos_Ch10-12_Lagrange_Kepler_Coriolis|Exos Ch. X–XII]]
 
 # Formulaire Complet — PHYS-101 Physique Générale I (S1–S12)
 

@@ -15,7 +15,7 @@ tags:
 ---
 
 > [!note] Navigation
-> [[00|Accueil]] · [[_MOC - Physique Générale I|MOC PHYS-101]] · [[Guide_Revision_S1-S8|S1–S8]] · [[Ch11_Lagrange_II|Suivant : Ch. XI Lagrange II]] · [[Formulaire_Physique_I|Formulaire]] · [[Exos_Ch10-12_Lagrange_Kepler_Coriolis|Exercices Ch. X–XII]]
+> [[README|Accueil]] · [[_MOC - Physique Générale I|MOC PHYS-101]] · [[Guide_Revision_S1-S8|S1–S8]] · [[Ch11_Lagrange_II|Suivant : Ch. XI Lagrange II]] · [[Formulaire_Physique_I|Formulaire]] · [[Exos_Ch10-12_Lagrange_Kepler_Coriolis|Exercices Ch. X–XII]]
 
 # X. Lagrange I : Formalisme Lagrangien
 

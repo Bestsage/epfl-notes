@@ -18,7 +18,7 @@ tags:
 ---
 
 > [!note] Navigation
-> [[00|Accueil]] · [[_MOC - Physique Générale I|MOC PHYS-101]] · [[Ch10_Lagrange_I|Lagrange I]] · [[Ch11_Lagrange_II|Lagrange II]] · [[Ch12_Kepler_Forces_Centrales|Kepler]] · [[Formulaire_Physique_I|Formulaire]] · [[Exos_S1-S8_Mecanique_Solide_Euler|Exos S1–S8]]
+> [[README|Accueil]] · [[_MOC - Physique Générale I|MOC PHYS-101]] · [[Ch10_Lagrange_I|Lagrange I]] · [[Ch11_Lagrange_II|Lagrange II]] · [[Ch12_Kepler_Forces_Centrales|Kepler]] · [[Formulaire_Physique_I|Formulaire]] · [[Exos_S1-S8_Mecanique_Solide_Euler|Exos S1–S8]]
 
 # Exercices Corrigés — PHYS-101 (Chapitres X à XII)
 

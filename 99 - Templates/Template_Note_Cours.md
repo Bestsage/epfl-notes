@@ -13,7 +13,7 @@ tags:
 ---
 
 > [!note] Navigation
-> [[00|Accueil]] · [[_MOC - ...|MOC]] · [[Formulaire_...|Formulaire]] · [[Exos_...|Exercices]]
+> [[README|Accueil]] · [[_MOC - ...|MOC]] · [[Formulaire_...|Formulaire]] · [[Exos_...|Exercices]]
 
 # {{title}}
 

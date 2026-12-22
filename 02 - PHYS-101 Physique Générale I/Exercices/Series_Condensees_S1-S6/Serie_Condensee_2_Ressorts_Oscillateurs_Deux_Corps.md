@@ -17,7 +17,7 @@ tags:
 ---
 
 > [!note] Navigation
-> [[00|Accueil]] · [[_MOC - Physique Générale I|MOC PHYS-101]] · [[Guide_Revision_S1-S8|Guide S1–S8]] · [[Serie_Condensee_1_Vecteurs_Cinematique_Balistique|← Série Condensée 1]] · [[Serie_Condensee_3_Energie_Stabilite_Resonance|Série Condensée 3 →]]
+> [[README|Accueil]] · [[_MOC - Physique Générale I|MOC PHYS-101]] · [[Guide_Revision_S1-S8|Guide S1–S8]] · [[Serie_Condensee_1_Vecteurs_Cinematique_Balistique|← Série Condensée 1]] · [[Serie_Condensee_3_Energie_Stabilite_Resonance|Série Condensée 3 →]]
 
 # Série Condensée 2 — Ressorts, Oscillateurs Libres & Problème à Deux Corps
 

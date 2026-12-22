@@ -17,7 +17,7 @@ tags:
 ---
 
 > [!note] Navigation
-> [[00|Accueil]] · [[_MOC - Algèbre Linéaire|MOC MATH-111]] · [[Synthese_Theorie_S1-S6|Cours S1–S6]] · [[Resume_Examens_S1-S10|Résumé Examens]] · [[Formulaire_Algebre_Lineaire|Formulaire]] · [[Exos_S7-S12_Bases_Diag_Orthogonalite_SVD|Exos S7–S12]]
+> [[README|Accueil]] · [[_MOC - Algèbre Linéaire|MOC MATH-111]] · [[Synthese_Theorie_S1-S6|Cours S1–S6]] · [[Resume_Examens_S1-S10|Résumé Examens]] · [[Formulaire_Algebre_Lineaire|Formulaire]] · [[Exos_S7-S12_Bases_Diag_Orthogonalite_SVD|Exos S7–S12]]
 
 # Exercices Corrigés — MATH-111 (Semaines 1 à 6)
 

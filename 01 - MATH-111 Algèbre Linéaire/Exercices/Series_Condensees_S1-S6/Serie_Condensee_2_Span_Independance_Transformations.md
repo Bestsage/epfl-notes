@@ -16,7 +16,7 @@ tags:
 ---
 
 > [!note] Navigation
-> [[00|Accueil]] · [[_MOC - Algèbre Linéaire|MOC MATH-111]] · [[Serie_Condensee_1_Systemes_Gauss|← Série Condensée 1]] · [[Serie_Condensee_3_Matrices_Inverses|Série Condensée 3 →]]
+> [[README|Accueil]] · [[_MOC - Algèbre Linéaire|MOC MATH-111]] · [[Serie_Condensee_1_Systemes_Gauss|← Série Condensée 1]] · [[Serie_Condensee_3_Matrices_Inverses|Série Condensée 3 →]]
 
 # Série Condensée 2 — Span, Indépendance Linéaire & Transformations Linéaires
 

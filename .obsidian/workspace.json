@@ -11,10 +11,14 @@
             "id": "ab953e2613a6ec3b",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "README.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "README"
             }
           }
         ]
@@ -223,7 +227,7 @@
       "realclaudian:Open Claudian": false
     }
   },
-  "active": "8e496aab05dab754",
+  "active": "b99cde275f4ab584",
   "lastOpenFiles": [
     "03 - MSE-101 Matériaux/PDF_cour/Cours 1.1-2026.pdf",
     "02 - PHYS-101 Physique Générale I/Exercices/Series_Condensees_S1-S6/Serie_Condensee_1_Vecteurs_Cinematique_Balistique.md",
@@ -255,7 +259,7 @@
     "99 - Templates/Template_Serie_Exercices.md",
     "99 - Templates/Template_Note_Cours.md",
     "99 - Templates/Template_Fiche_Revision.md",
-    "00.md",
+    "README.md",
     "01 - MATH-111 Algèbre Linéaire/Exercices/Series_Condensees_S1-S6/Serie_Condensee_4_Determinants_Espaces_Vectoriels.md",
     "03 - MSE-101 Matériaux/PDF_cour/formulaire 2026_MSE 101a.pdf",
     "03 - MSE-101 Matériaux/PDF_cour/Fiche potentiel de Lennard Jones 2.pdf",

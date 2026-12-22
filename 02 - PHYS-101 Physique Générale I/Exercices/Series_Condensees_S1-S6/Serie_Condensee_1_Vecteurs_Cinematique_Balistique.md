@@ -17,7 +17,7 @@ tags:
 ---
 
 > [!note] Navigation
-> [[00|Accueil]] · [[_MOC - Physique Générale I|MOC PHYS-101]] · [[Guide_Revision_S1-S8|Guide S1–S8]] · [[Formulaire_Physique_I|Formulaire]] · [[Serie_Condensee_2_Ressorts_Oscillateurs_Deux_Corps|Série Condensée 2 →]]
+> [[README|Accueil]] · [[_MOC - Physique Générale I|MOC PHYS-101]] · [[Guide_Revision_S1-S8|Guide S1–S8]] · [[Formulaire_Physique_I|Formulaire]] · [[Serie_Condensee_2_Ressorts_Oscillateurs_Deux_Corps|Série Condensée 2 →]]
 
 # Série Condensée 1 — Vecteurs, Cinématique & Balistique
 

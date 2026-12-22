@@ -14,7 +14,7 @@ tags:
 ---
 
 > [!note] Navigation
-> [[00|Accueil EPFL BA1]] · [[_MOC - Physique Générale I|PHYS-101]] · [[_MOC - MSE-101 Matériaux|MSE-101]]
+> [[README|Accueil EPFL BA1]] · [[_MOC - Physique Générale I|PHYS-101]] · [[_MOC - MSE-101 Matériaux|MSE-101]]
 
 # MATH-111 — Algèbre Linéaire (Dr. Aline Zanardini)
 

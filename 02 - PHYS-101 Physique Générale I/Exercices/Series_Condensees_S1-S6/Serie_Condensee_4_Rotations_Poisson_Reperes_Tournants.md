@@ -17,7 +17,7 @@ tags:
 ---
 
 > [!note] Navigation
-> [[00|Accueil]] · [[_MOC - Physique Générale I|MOC PHYS-101]] · [[Guide_Revision_S1-S8|Guide S1–S8]] · [[Serie_Condensee_3_Energie_Stabilite_Resonance|← Série Condensée 3]] · [[Exos_S1-S8_Mecanique_Solide_Euler|Exos S1–S8 (Solide & Euler) →]]
+> [[README|Accueil]] · [[_MOC - Physique Générale I|MOC PHYS-101]] · [[Guide_Revision_S1-S8|Guide S1–S8]] · [[Serie_Condensee_3_Energie_Stabilite_Resonance|← Série Condensée 3]] · [[Exos_S1-S8_Mecanique_Solide_Euler|Exos S1–S8 (Solide & Euler) →]]
 
 # Série Condensée 4 — Rotations, Formules de Poisson & Repères Tournants
 

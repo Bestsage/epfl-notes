@@ -14,7 +14,7 @@ tags:
 ---
 
 > [!note] Navigation
-> [[00|Accueil]] · [[_MOC - MSE-101 Matériaux|MOC MSE-101]] · [[Resume_Complet_S1-S8|Cours complet S1–S8]] · [[Exos_Partie_I_Structure_Cristallo_Polymeres|Exos Partie I]] · [[Exos_Parties_II-III_Mecanique_Rupture_Fatigue_Thermo|Exos Parties II–III]]
+> [[README|Accueil]] · [[_MOC - MSE-101 Matériaux|MOC MSE-101]] · [[Resume_Complet_S1-S8|Cours complet S1–S8]] · [[Exos_Partie_I_Structure_Cristallo_Polymeres|Exos Partie I]] · [[Exos_Parties_II-III_Mecanique_Rupture_Fatigue_Thermo|Exos Parties II–III]]
 
 # Fiche Mémo MSE-101 : Conversions, Comparatifs & Pièges d'Examen
 

@@ -17,7 +17,7 @@ tags:
 ---
 
 > [!note] Navigation
-> [[00|Accueil]] · [[_MOC - Physique Générale I|MOC PHYS-101]] · [[Guide_Revision_S1-S8|Guide S1–S8]] · [[Serie_Condensee_2_Ressorts_Oscillateurs_Deux_Corps|← Série Condensée 2]] · [[Serie_Condensee_4_Rotations_Poisson_Reperes_Tournants|Série Condensée 4 →]]
+> [[README|Accueil]] · [[_MOC - Physique Générale I|MOC PHYS-101]] · [[Guide_Revision_S1-S8|Guide S1–S8]] · [[Serie_Condensee_2_Ressorts_Oscillateurs_Deux_Corps|← Série Condensée 2]] · [[Serie_Condensee_4_Rotations_Poisson_Reperes_Tournants|Série Condensée 4 →]]
 
 # Série Condensée 3 — Énergie, Stabilité & Résonance Forcée
 

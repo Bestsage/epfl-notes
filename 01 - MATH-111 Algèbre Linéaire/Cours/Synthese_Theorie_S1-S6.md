@@ -17,7 +17,7 @@ tags:
 ---
 
 > [!note] Navigation
-> [[00|Accueil]] · [[_MOC - Algèbre Linéaire|MOC MATH-111]] · [[Cours_Complet_S7-S12|Suite : Semaines 7 à 12]] · [[Formulaire_Algebre_Lineaire|Formulaire]] · [[Exos_S1-S6_Systemes_Determinants_Espaces|Exercices S1–S6]]
+> [[README|Accueil]] · [[_MOC - Algèbre Linéaire|MOC MATH-111]] · [[Cours_Complet_S7-S12|Suite : Semaines 7 à 12]] · [[Formulaire_Algebre_Lineaire|Formulaire]] · [[Exos_S1-S6_Systemes_Determinants_Espaces|Exercices S1–S6]]
 
 # Algèbre Linéaire — Compilation de la Théorie (Semaines 1 à 6)
 

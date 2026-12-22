@@ -16,7 +16,7 @@ tags:
 ---
 
 > [!note] Navigation
-> [[00|Accueil]] · [[_MOC - Physique Générale I|MOC PHYS-101]] · [[Ch10_Lagrange_I|Précédent : Ch. X Lagrange I]] · [[Ch12_Kepler_Forces_Centrales|Suivant : Ch. XII Kepler]] · [[Formulaire_Physique_I|Formulaire]] · [[Exos_Ch10-12_Lagrange_Kepler_Coriolis|Exercices Ch. X–XII]]
+> [[README|Accueil]] · [[_MOC - Physique Générale I|MOC PHYS-101]] · [[Ch10_Lagrange_I|Précédent : Ch. X Lagrange I]] · [[Ch12_Kepler_Forces_Centrales|Suivant : Ch. XII Kepler]] · [[Formulaire_Physique_I|Formulaire]] · [[Exos_Ch10-12_Lagrange_Kepler_Coriolis|Exercices Ch. X–XII]]
 
 # XI. Lagrange II : Liaisons, d'Alembert et Équations de Lagrange
 

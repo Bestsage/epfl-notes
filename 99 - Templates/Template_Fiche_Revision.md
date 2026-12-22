@@ -13,7 +13,7 @@ tags:
 ---
 
 > [!note] Navigation
-> [[00|Accueil]] · [[_MOC - ...|MOC]] · [[Cours_...|Cours complet]] · [[Exos_...|Exercices]]
+> [[README|Accueil]] · [[_MOC - ...|MOC]] · [[Cours_...|Cours complet]] · [[Exos_...|Exercices]]
 
 # {{title}}
 

@@ -14,7 +14,7 @@ tags:
 ---
 
 > [!note] Navigation
-> [[00|Accueil EPFL BA1]] · [[_MOC - Algèbre Linéaire|MATH-111]] · [[_MOC - MSE-101 Matériaux|MSE-101]]
+> [[README|Accueil EPFL BA1]] · [[_MOC - Algèbre Linéaire|MATH-111]] · [[_MOC - MSE-101 Matériaux|MSE-101]]
 
 # PHYS-101 — Physique Générale I : Mécanique (Dr. Ph. Müllhaupt)
 

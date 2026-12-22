@@ -16,7 +16,7 @@ tags:
 ---
 
 > [!note] Navigation
-> [[00|Accueil]] · [[_MOC - Algèbre Linéaire|MOC MATH-111]] · [[Serie_Condensee_2_Span_Independance_Transformations|← Série Condensée 2]] · [[Serie_Condensee_4_Determinants_Espaces_Vectoriels|Série Condensée 4 →]]
+> [[README|Accueil]] · [[_MOC - Algèbre Linéaire|MOC MATH-111]] · [[Serie_Condensee_2_Span_Independance_Transformations|← Série Condensée 2]] · [[Serie_Condensee_4_Determinants_Espaces_Vectoriels|Série Condensée 4 →]]
 
 # Série Condensée 3 — Produit Matriciel, Inverse & Matrices Élémentaires
 

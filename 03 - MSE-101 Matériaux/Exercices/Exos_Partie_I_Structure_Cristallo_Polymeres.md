@@ -17,7 +17,7 @@ tags:
 ---
 
 > [!note] Navigation
-> [[00|Accueil]] · [[_MOC - MSE-101 Matériaux|MOC MSE-101]] · [[Resume_Complet_S1-S8|Cours complet S1–S8]] · [[Fiche_Memo_Ordres_Grandeur_et_Pieges|Fiche Mémo]] · [[Exos_Parties_II-III_Mecanique_Rupture_Fatigue_Thermo|Exos Parties II–III]]
+> [[README|Accueil]] · [[_MOC - MSE-101 Matériaux|MOC MSE-101]] · [[Resume_Complet_S1-S8|Cours complet S1–S8]] · [[Fiche_Memo_Ordres_Grandeur_et_Pieges|Fiche Mémo]] · [[Exos_Parties_II-III_Mecanique_Rupture_Fatigue_Thermo|Exos Parties II–III]]
 
 # Exercices Corrigés — MSE-101 Partie I (Semaines 1 à 4)
 

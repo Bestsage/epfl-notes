@@ -18,7 +18,7 @@ tags:
 ---
 
 > [!note] Navigation
-> [[00|Accueil]] · [[_MOC - Algèbre Linéaire|MOC MATH-111]] · [[Cours_Complet_S7-S12|Cours détaillé S7–S12]] · [[Resume_Condense_S7-S12|Résumé condensé]] · [[Formulaire_Algebre_Lineaire|Formulaire]] · [[Exos_S7-S12_Bases_Diag_Orthogonalite_SVD|Exercices S7–S12]]
+> [[README|Accueil]] · [[_MOC - Algèbre Linéaire|MOC MATH-111]] · [[Cours_Complet_S7-S12|Cours détaillé S7–S12]] · [[Resume_Condense_S7-S12|Résumé condensé]] · [[Formulaire_Algebre_Lineaire|Formulaire]] · [[Exos_S7-S12_Bases_Diag_Orthogonalite_SVD|Exercices S7–S12]]
 
 # Kit de survie : Homeworks 7 à 12
 

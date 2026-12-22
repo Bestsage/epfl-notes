@@ -16,7 +16,7 @@ tags:
 ---
 
 > [!note] Navigation
-> [[00|Accueil]] · [[_MOC - Algèbre Linéaire|MOC MATH-111]] · [[Serie_Condensee_3_Matrices_Inverses|← Série Condensée 3]] · [[Exos_S7-S12_Bases_Diag_Orthogonalite_SVD|Exos S7–S12 →]]
+> [[README|Accueil]] · [[_MOC - Algèbre Linéaire|MOC MATH-111]] · [[Serie_Condensee_3_Matrices_Inverses|← Série Condensée 3]] · [[Exos_S7-S12_Bases_Diag_Orthogonalite_SVD|Exos S7–S12 →]]
 
 # Série Condensée 4 — Déterminants, Espaces Vectoriels, Noyau & Image
 

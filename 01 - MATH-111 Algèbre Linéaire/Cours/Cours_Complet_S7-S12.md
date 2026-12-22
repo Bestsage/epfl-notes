@@ -18,7 +18,7 @@ tags:
 ---
 
 > [!note] Navigation
-> [[00|Accueil]] · [[_MOC - Algèbre Linéaire|MOC MATH-111]] · [[Synthese_Theorie_S1-S6|Précédent : S1–S6]] · [[Resume_Condense_S7-S12|Version condensée]] · [[Kit_Survie_HW7-12|Kit de survie HW 7–12]] · [[Exos_S7-S12_Bases_Diag_Orthogonalite_SVD|Exercices S7–S12]]
+> [[README|Accueil]] · [[_MOC - Algèbre Linéaire|MOC MATH-111]] · [[Synthese_Theorie_S1-S6|Précédent : S1–S6]] · [[Resume_Condense_S7-S12|Version condensée]] · [[Kit_Survie_HW7-12|Kit de survie HW 7–12]] · [[Exos_S7-S12_Bases_Diag_Orthogonalite_SVD|Exercices S7–S12]]
 
 # Guide de Rattrapage : Algèbre Linéaire (Semaines 7 à 12)
 

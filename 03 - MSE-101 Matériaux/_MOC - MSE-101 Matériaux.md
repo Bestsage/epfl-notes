@@ -14,7 +14,7 @@ tags:
 ---
 
 > [!note] Navigation
-> [[00|Accueil EPFL BA1]] · [[_MOC - Algèbre Linéaire|MATH-111]] · [[_MOC - Physique Générale I|PHYS-101]]
+> [[README|Accueil EPFL BA1]] · [[_MOC - Algèbre Linéaire|MATH-111]] · [[_MOC - Physique Générale I|PHYS-101]]
 
 # MSE-101 — Matériaux : De la chimie aux propriétés (Prof. Véronique Michaud)
 

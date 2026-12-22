@@ -13,7 +13,7 @@ tags:
 ---
 
 > [!note] Navigation
-> [[00|Accueil]] · [[_MOC - ...|MOC]] · [[Cours_...|Cours]] · [[Formulaire_...|Formulaire]]
+> [[README|Accueil]] · [[_MOC - ...|MOC]] · [[Cours_...|Cours]] · [[Formulaire_...|Formulaire]]
 
 # {{title}}
 

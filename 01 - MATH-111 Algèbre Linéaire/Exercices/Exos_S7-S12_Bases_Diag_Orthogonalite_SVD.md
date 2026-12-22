@@ -18,7 +18,7 @@ tags:
 ---
 
 > [!note] Navigation
-> [[00|Accueil]] · [[_MOC - Algèbre Linéaire|MOC MATH-111]] · [[Cours_Complet_S7-S12|Cours S7–S12]] · [[Kit_Survie_HW7-12|Kit de survie HW 7–12]] · [[Formulaire_Algebre_Lineaire|Formulaire]] · [[Exos_S1-S6_Systemes_Determinants_Espaces|Exos S1–S6]]
+> [[README|Accueil]] · [[_MOC - Algèbre Linéaire|MOC MATH-111]] · [[Cours_Complet_S7-S12|Cours S7–S12]] · [[Kit_Survie_HW7-12|Kit de survie HW 7–12]] · [[Formulaire_Algebre_Lineaire|Formulaire]] · [[Exos_S1-S6_Systemes_Determinants_Espaces|Exos S1–S6]]
 
 # Exercices Corrigés — MATH-111 (Semaines 7 à 12)
 

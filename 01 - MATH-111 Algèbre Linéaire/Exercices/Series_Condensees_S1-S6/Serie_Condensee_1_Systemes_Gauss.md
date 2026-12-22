@@ -16,7 +16,7 @@ tags:
 ---
 
 > [!note] Navigation
-> [[00|Accueil]] · [[_MOC - Algèbre Linéaire|MOC MATH-111]] · [[Synthese_Theorie_S1-S6|Cours S1–S6]] · [[Serie_Condensee_2_Span_Independance_Transformations|Série Condensée 2 →]]
+> [[README|Accueil]] · [[_MOC - Algèbre Linéaire|MOC MATH-111]] · [[Synthese_Theorie_S1-S6|Cours S1–S6]] · [[Serie_Condensee_2_Span_Independance_Transformations|Série Condensée 2 →]]
 
 # Série Condensée 1 — Systèmes Linéaires, Gauss-Jordan & Combinaisons Linéaires
 

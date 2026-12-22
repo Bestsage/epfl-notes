@@ -18,7 +18,7 @@ tags:
 ---
 
 > [!note] Navigation
-> [[00|Accueil]] · [[_MOC - MSE-101 Matériaux|MOC MSE-101]] · [[Fiche_Memo_Ordres_Grandeur_et_Pieges|Fiche Mémo & Pièges]] · [[Exos_Partie_I_Structure_Cristallo_Polymeres|Exos Partie I]] · [[Exos_Parties_II-III_Mecanique_Rupture_Fatigue_Thermo|Exos Parties II–III]]
+> [[README|Accueil]] · [[_MOC - MSE-101 Matériaux|MOC MSE-101]] · [[Fiche_Memo_Ordres_Grandeur_et_Pieges|Fiche Mémo & Pièges]] · [[Exos_Partie_I_Structure_Cristallo_Polymeres|Exos Partie I]] · [[Exos_Parties_II-III_Mecanique_Rupture_Fatigue_Thermo|Exos Parties II–III]]
 
 # MSE 101 : Matériaux — De la chimie aux propriétés (Semaines 1 à 8)
 
