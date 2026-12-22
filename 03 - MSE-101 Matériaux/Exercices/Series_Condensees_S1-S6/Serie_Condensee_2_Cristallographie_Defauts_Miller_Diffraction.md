@@ -232,33 +232,33 @@ tags:
 
 ---
 
-### Exercice 5 — Vrai / Faux : Cristallin, Amorphe & Semi-cristallin `[Série 4 Ex 1]`
+### Exercice 5 — Vrai / Faux : Viscosité, Cristallin vs Amorphe, Réseaux de Bravais & Diffraction `[Série 4 Ex 1]`
 - [ ] Indiquer si chaque affirmation est **Vraie** ou **Fausse** et justifier brièvement :
-  a) Les matériaux solides sont classés en deux grandes catégories structurales : cristallins (ordre à longue portée) et amorphes (ordre à courte portée uniquement).
-  b) Un alliage est un matériau métallique obtenu en combinant au moins deux éléments chimiques (dont au moins un métal majoritaire).
-  c) Dans un réseau cubique, les paramètres de maille vérifient $a = b = c$, mais les angles $\alpha, \beta, \gamma$ entre les vecteurs de base sont quelconques.
-  d) Une maille élémentaire est dite **primitive** lorsqu'elle ne contient qu'**un seul nœud** de réseau en propre ($8 \times 1/8 = 1$).
-  e) Un polymère peut être préparé à l'état **$100\%$ cristallin** à l'échelle macroscopique si on le refroidit suffisamment lentement.
-  f) Pour obtenir un **verre** (état amorphe, métallique ou de silice) à partir de la phase liquide, il faut refroidir suffisamment vite pour empêcher la cristallisation.
+  a) La viscosité $\eta$ d'un liquide cisaillé entre deux plaques de surface $S$ distantes de $d$ à la vitesse $v$ vaut le rapport entre la contrainte de cisaillement $F/S$ et le gradient de vitesse $v/d$.
+  b) En général (sauf exceptions comme l'eau $\text{H}_2\text{O}$ ou le silicium $\text{Si}$), la masse volumique augmente lors du passage gaz $\to$ liquide $\to$ solide.
+  c) En refroidissant suffisamment rapidement un liquide, on peut le « figer » dans une structure amorphe métastable (y compris pour des alliages métalliques : verres métalliques).
+  d) Comme on peut choisir le motif à volonté, il existe une infinité de réseaux de Bravais en 3D.
+  e) Dans une structure **cubique**, toutes les droites contenues dans un plan $(hkl)$ sont perpendiculaires à la direction $[hkl]$.
+  f) Tous les solides possèdent un arrangement régulier périodique d'atomes à longue distance.
+  g) Pour caractériser un cristal par diffraction, la longueur d'onde $\lambda$ des rayons X doit être de l'ordre de la distance interatomique ($\sim 0.1\text{ nm} = 1\text{ Å}$).
+  h) Une poudre polycristalline donne sur un écran plan une figure de diffraction formée de points isolés distincts.
 
 > [!tip]- Indice
-> Pour c), pense au rhomboèdre ($a=b=c$ mais $\alpha \neq 90^\circ$) vs le cube ! Pour e), pense à l'enchevêtrement des longues chaînes macromoléculaires (plat de spaghettis) !
+> Distingue bien le **réseau de Bravais** (purement géométrique : seuls 14 existent en 3D !) du **motif** chimique, et rappelle-toi la différence entre la figure de diffraction d'un monocristal (taches ponctuelles) et d'une poudre (cônes $\to$ anneaux concentriques) !
 
 > [!success]- Correction détaillée — Exercice 5
-> - **a) VRAI.** Un cristal possède une périodicité de translation à longue distance (réseau 3D), tandis qu'un amorphe (verre, polymère atactique) n'a qu'un ordre local des premiers voisins (comme un liquide figé).
-> - **b) VRAI.** Exemples : aciers ($\text{Fe} + \text{C}$, interstitiel), laitons ($\text{Cu} + \text{Zn}$, substitutionnel), Duralumin ($\text{Al} + \text{Cu}$, précipités).
-> - **c) FAUX.** Le système **cubique** impose à la fois **$a = b = c$ ET $\alpha = \beta = \gamma = 90^\circ$** ! (Si $a=b=c$ avec $\alpha=\beta=\gamma \neq 90^\circ$, c'est un réseau *rhomboédrique / trigonal*.)
-> - **d) VRAI.** La maille Cubique Simple est primitive ($1$ nœud/maille), tandis que les mailles conventionnelles CC ($2$ nœuds) et CFC ($4$ nœuds) sont des **mailles multiples** choisies pour préserver la symétrie cubique.
-> - **e) FAUX.** En raison de la longueur, des extrémités, des ramification et des enchevêtrements topologiques des macromolécules, un polymère massif n'est **jamais $100\%$ cristallin** : il est au mieux **semi-cristallin** (lamelles cristallines repliées baignant dans une phase amorphe résiduelle, taux de cristallinité typique $30\%$ à $80\text{–}90\%$).
-> - **f) VRAI.** La cristallisation nécessite de la diffusion atomique pour ordonner les atomes : une trempe suffisamment rapide fige le désordre liquide en dessous de la température de transition vitreuse $T_g$ (facile pour $\text{SiO}_2$ visqueux, ultra-rapide $> 10^6\text{ K/s}$ requise pour un verre métallique).
+> - **a) VRAI.** Loi de Newton de la viscosité dynamique : $\tau = \dfrac{F}{S} = \eta\,\dfrac{v}{d} \implies \eta = \dfrac{F/S}{v/d}$ en $[\text{Pa}\cdot\text{s}]$.
+> - **b) VRAI.** L'empilement cristallin ordonné est généralement plus compact que le liquide désordonné (exceptions notables à liaisons directionnelles tétraédriques ouvertes : l'eau/glace et le silicium se dilatent en solidifiant !).
+> - **c) VRAI.** Une trempe suffisamment rapide bloque la diffusion atomique et fige le liquide surfondu en un verre amorphe hors équilibre (état métastable d'énergie supérieure au cristal).
+> - **d) FAUX.** Le motif n'a rien à voir avec la classification géométrique des réseaux de points invariants par translation : en 3D, la symétrie n'autorise qu'**exactement 14 réseaux de Bravais** (répartis dans les 7 systèmes cristallins) !
+> - **e) VRAI.** Dans le système cubique (et uniquement de façon générale en cubique !), le vecteur $[hkl]$ est la **normale** au plan $(hkl)$, donc il est orthogonal à toute droite incluse dans $(hkl)$.
+> - **f) FAUX.** Seuls les solides **cristallins** possèdent un ordre à longue distance ; les solides **amorphes** (verres, polymères amorphes) n'ont qu'un ordre local à courte distance.
+> - **g) VRAI.** La loi de Bragg $\lambda = 2 d_{hkl}\sin\theta$ impose $\lambda \le 2 d_{hkl}$, soit $\lambda \sim 1\text{ Å} = 10^{-10}\text{ m}$.
+> - **h) FAUX.** Un monocristal donne des taches ponctuelles, tandis qu'une **poudre polycristalline** (toutes orientations présentes) engendre des **cônes de diffraction** qui forment des **cercles (anneaux) concentriques** sur l'écran !
 
-> [!abstract]- Théorie brute (Rappel de cours) — Les 7 Systèmes Cristallins, État Amorphe & Taux de Cristallinité
-> - **Les 7 systèmes cristallins (et 14 réseaux de Bravais 3D)** définis par $(a, b, c, \alpha, \beta, \gamma)$ :
->   - *Cubique* : $a = b = c$, $\alpha = \beta = \gamma = 90^\circ$ (3 réseaux de Bravais : P/CS, I/CC, F/CFC).
->   - *Quadratique (tétragonal)* : $a = b \neq c$, $\alpha = \beta = \gamma = 90^\circ$ (ex. martensite des aciers trempés !).
->   - *Orthorhombique* : $a \neq b \neq c$, $\alpha = \beta = \gamma = 90^\circ$.
->   - *Hexagonal* : $a = b \neq c$, $\alpha = \beta = 90^\circ$, $\gamma = 120^\circ$ ($V_{\text{prisme}} = \frac{\sqrt{3}}{2}a^2 c$, maille triple $3\times$ ce volume).
->   - *(+ Rhomboédrique, Monoclinique, Triclinique).*
-> - **Transition liquide $\longrightarrow$ Cristal vs Verre (Amorphe)** :
->   - **Cristallisation à $T_f$** (équilibre thermodynamique, refroidissement lent) : saut discontinu (1ᵉʳ ordre) du volume spécifique $V$ et de l'enthalpie ($\Delta H_{\text{fus}}$) vers l'état ordonné d'énergie minimale.
->   - **Vitrification à $T_g < T_f$** (état hors équilibre métastable, refroidissement rapide / forte viscosité) : changement continu de pente (sans chaleur latente !) du liquide surfondu en solide amorphe rigide (verre).
+> [!abstract]- Théorie brute (Rappel de cours) — Viscosité, Les 14 Réseaux de Bravais & État Amorphe vs Cristallin
+> - **Viscosité dynamique d'un fluide newtonien** : $\tau = \dfrac{F}{S} = \eta\,\dot{\gamma} = \eta\,\dfrac{dv}{dy}$ en $[\text{Pa}\cdot\text{s}]$. Lors du refroidissement d'un liquide formateur de verre sans cristallisation, $\eta(T)$ augmente de plusieurs ordres de grandeur jusqu'à figer la structure à la **transition vitreuse $T_g$** ($\eta \sim 10^{12}\text{ Pa}\cdot\text{s}$).
+> - **Les 7 systèmes cristallins et 14 réseaux de Bravais 3D** :
+>   - *Cubique* ($a = b = c,\; \alpha = \beta = \gamma = 90^\circ$) : $3$ réseaux de Bravais (**CS/P**, **CC/I**, **CFC/F**).
+>   - *Quadratique, Orthorhombique, Hexagonal ($a = b \neq c,\; \alpha = \beta = 90^\circ,\; \gamma = 120^\circ$), Rhomboédrique, Monoclinique, Triclinique* : totalisent exactement **14 réseaux de Bravais** en 3D (et 5 en 2D).
+> - **Thermodynamique Cristal vs Verre (Amorphe)** : le cristal est l'état d'**équilibre stable** (minimum global d'énergie libre, ordre à longue portée, fusion franche à $T_f$) ; le verre est un état **métastable** hors équilibre (ordre à courte portée seulement, ramollissement continu autour de $T_g < T_f$).

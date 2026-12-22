@@ -58,11 +58,13 @@ flowchart TD
 | :---: | :--- | :--- |
 | **S1–S8** | [[Fiche_Memo_Ordres_Grandeur_et_Pieges]] | Conversions d'unités piégeuses ($HV \leftrightarrow \text{MPa}$, $K_{Ic}$), tableaux comparatifs express (CC/CFC/HC, 4 durcissements, TP/TD/Élastomères, indices de choix LBB) et pièges conceptuels classiques |
 
-### Exercices Corrigés
-| Portée | Note | Contenu |
+### Exercices Corrigés — Séries Condensées (Séries 1–6 → 4 séries complètes)
+| Série | Note | Couverture (Séries originales + Schémas & Théorie brute) |
 | :---: | :--- | :--- |
-| **Partie I (S1–S4)** | [[Exos_Partie_I_Structure_Cristallo_Polymeres]] | 7 exercices corrigés (Potentiel de Mie $r_0$ & $E_L$, Masse volumique & changement de volume $\text{Fe}_\alpha \leftrightarrow \text{Fe}_\gamma$, Maille HC, Sites interstitiels & Hume-Rothery, Céramique $\text{MgO}/\text{NaCl}$ & rapport $r_C/r_A$, Polymères $DP/\bar{M}_n/\bar{M}_w/I_p$, Questions conceptuelles) |
-| **Parties II–III (S5–S8)** | [[Exos_Parties_II-III_Mecanique_Rupture_Fatigue_Thermo]] | 8 exercices corrigés (Traction nominale vs vraie & Hollomon/Considère, Hooke 3D & $E, G, K, \nu$, Loi de Schmid, Hall-Petch & Dureté Vickers, Mécanique de la rupture $K_{Ic}$ & zone plastique $r_p$, Fatigue Goodman + Miner + intégration loi de Paris, Dimensionnement réservoir LBB, Thermodynamique 1ᵉʳ principe & loi de Hess) |
+| **1** | [[Serie_Condensee_1_Thermochimie_Atomistique_Liaisons]] | Bilan énergétique & $\text{CO}_2$ de l'Aluminium (primaire vs recyclage), De Broglie & Heisenberg, configurations électroniques & cases quantiques, hybridation $sp^3/sp^2/sp$, Diamant vs Graphite, énergies de liaison & potentiel de Lennard-Jones *(Séries 1, 2 & 3)* |
+| **2** | [[Serie_Condensee_2_Cristallographie_Defauts_Miller_Diffraction]] | Réseaux 2D/3D, motifs ($\text{Fe}, \text{CsCl}, \text{NaCl}$) & défauts ponctuels, indices de Miller $[uvw]$ et $(hkl)$, densité & compacité $74\%$ du Nickel CFC, diffraction des rayons X (Bragg & spectre du Cuivre) *(Série 4)* |
+| **3** | [[Serie_Condensee_3_Allotropie_Interstices_Ceramiques_Polymeres_Ashby]] | Allotropie du Fer ($\text{Fe}_\alpha \leftrightarrow \text{Fe}_\gamma$) & sites interstitiels du carbone, pérovskite $\text{BaTiO}_3$ & coupes planes, sélection sur carte d'Ashby ($E/\rho$), polycondensation du PET & module de Young théorique via Lennard-Jones *(Série 5)* |
+| **4** | [[Serie_Condensee_4_Elasticite_Traction_Dislocations_Durcissement]] | Essai de traction élasto-plastique complet (énergies, décharge, Poisson), Al pur vs Duralumin & les 4 durcissements, glissement de dislocations coin, micrographie HRTEM d'or, loi de Taylor & dimensionnement de câbles en nylon *(Série 6)* |
 
 ### Visualisations (Python)
 - [[mse101_potentiel_interatomique.png|Potentiel interatomique U(r), force F(r) & dilatation thermique]]
