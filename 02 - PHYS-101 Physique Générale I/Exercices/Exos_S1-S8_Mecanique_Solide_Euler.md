@@ -230,7 +230,7 @@ tags:
 >    - $\vec{T}$ et $\vec{N}$ ont un moment nul en $C$, seul le poids crée un moment $M_C = Rmg\sin\alpha$ :
 >      $$\frac{3}{2}mR^2\ddot{\theta} = Rmg\sin\alpha \implies a_G = R\ddot{\theta} = \frac{2}{3}g\sin\alpha$$
 > 3. **Condition de non-glissement** :
->    $$T \le \mu_s N \iff \frac{1}{3}mg\sin\alpha \le \mu_s mg\cos\alpha \iff \mu_s \ge \frac{1}{3}\tan 30^\circ = \frac{1}{3\sqrt{3}} \approx \mathbf{0.193}$$
+>    $$T \le \mu_s N \iff \frac{1}{3}mg\sin\alpha \le \mu_s mg\cos\alpha \iff \mu_s \ge \frac{1}{3}\tan 30^\circ = \frac{1}{3\sqrt{3}} \approx \mathbf{0.192}$$
 
 > [!abstract]- Théorie brute (Rappel de cours) — Dynamique du Corps Solide, Roulement Sans Glissement (RSG) & Steiner
 > - **Champ des vitesses d'un corps solide (Varignon) & Condition de RSG** :

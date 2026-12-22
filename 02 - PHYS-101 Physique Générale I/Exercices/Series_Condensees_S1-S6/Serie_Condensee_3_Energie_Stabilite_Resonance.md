@@ -112,7 +112,7 @@ tags:
 
 > [!abstract]- Théorie brute (Rappel de cours) — Potentiel $V(q)$, Équilibres, Stabilité & Petites Oscillations
 > Pour un système conservatif à **1 degré de liberté** $q$ (longueur $x$ avec $T = \frac{1}{2}m\dot{x}^2$, ou angle $\theta$ avec $T = \frac{1}{2}ml^2\dot{\theta}^2$), d'énergie potentielle totale $V(q) = \sum V_i(q)$ :
-> - **1. Positions d'équilibre $q_0$** : ce sont les points stationnaires (extrema/cols) du potentiel, où la force généralisée généralisée $-V'(q)$ s'annule :
+> - **1. Positions d'équilibre $q_0$** : ce sont les points stationnaires (extrema/cols) du potentiel, où la force généralisée $-V'(q)$ s'annule :
 >   $$\left.\frac{dV}{dq}\right|_{q = q_0} = 0$$
 > - **2. Critère de stabilité locale (signe de la courbure $V''(q_0)$)** :
 >   Par développement de Taylor à l'ordre 2 autour de $q_0$ : $V(q) \simeq V(q_0) + \frac{1}{2}V''(q_0)(q - q_0)^2$ :

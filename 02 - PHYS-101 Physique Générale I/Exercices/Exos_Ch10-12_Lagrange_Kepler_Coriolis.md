@@ -106,7 +106,7 @@ tags:
 ---
 
 ### Exercice 3 — Principe de d'Alembert : Bloc glissant sur un coin mobile (Ch. XI) `[Niveau 3 : Défi EPFL]`
-- [ ] Un bloc de masse $m$ glisse sans frottement sur la face inclinée d'angle $\alpha$ d'un coin de masse $M$, qui lui-même glisse sans frottement sur un sol horizontal. On note $X$ l'abscisse horizontale du coin (vers la droite) et $s$ la distance parcourue par le bloc le long de la pente descendante (vers la gauche/bas, faisant un angle $\alpha$ avec l'horizontale).
+- [ ] Un bloc de masse $m$ glisse sans frottement sur la face inclinée d'angle $\alpha$ d'un coin de masse $M$, qui lui-même glisse sans frottement sur un sol horizontal. On note $X$ l'abscisse horizontale du coin (vers la droite) et $s$ la distance parcourue par le bloc le long de la pente descendante (vers la droite/bas, faisant un angle $\alpha$ avec l'horizontale).
 1. Exprimer les coordonnées cartésiennes $(x_m, z_m)$ du bloc en fonction de $(X, s)$, puis les déplacements virtuels $(\delta x_m, \delta z_m)$ en fonction de $(\delta X, \delta s)$.
 2. Appliquer directement le **principe de d'Alembert** :
    $$(M\ddot{X}\,\delta X + m\ddot{x}_m\,\delta x_m + m\ddot{z}_m\,\delta z_m) = \vec{F}_{\text{données}} \cdot \delta\vec{r}$$

@@ -193,6 +193,7 @@ tags:
 >    $$\begin{cases} m_1\ddot{\vec{r}}_1 = m_1\vec{g} + \vec{F}_{2\to 1} \\ m_2\ddot{\vec{r}}_2 = m_2\vec{g} + \vec{F}_{1\to 2} \end{cases}$$
 >    - *Mouvement purement horizontal impossible* : même si $y_1(0) = y_2(0) = 0$ et $\dot{y}_1(0) = \dot{y}_2(0) = 0$, on a $\ddot{y}_1(0) = \ddot{y}_2(0) = -g \neq 0$, donc les deux masses tombent immédiatement sous l'effet de la gravité.
 >    - *Mouvement purement vertical possible* : si **$x_1(0) = x_2(0)$ et $\dot{x}_1(0) = \dot{x}_2(0) = 0$**, alors la composante horizontale de la force du ressort est nulle, d'où $\ddot{x}_1 = \ddot{x}_2 = 0$ et $x_1(t) = x_2(t) = x_1(0)$ à tout instant $t \ge 0$.
+>    - *Mouvement **relatif** horizontal possible* : si **$y_1(0) = y_2(0)$ et $\dot{y}_1(0) = \dot{y}_2(0)$**, les deux masses tombent ensemble ($y_1(t) = y_2(t)$), le ressort reste horizontal et $z = x_1 - x_2$ vérifie $\mu\ddot{z} = -k\big(z - l_0\operatorname{sgn}(z)\big)$ : même pulsation $\sqrt{k/\mu}$ qu'en vertical.
 >
 > b) **Mouvement du centre de masse $G$** :
 >    En sommant les deux équations de Newton ($\vec{F}_{1\to 2} + \vec{F}_{2\to 1} = \vec{0}$) avec $\vec{OG} = \dfrac{m_1\vec{OP}_1 + m_2\vec{OP}_2}{m_1 + m_2}$ :

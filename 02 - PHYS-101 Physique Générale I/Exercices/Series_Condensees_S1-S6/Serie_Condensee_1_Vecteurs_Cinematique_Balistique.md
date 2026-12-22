@@ -56,7 +56,7 @@ tags:
 > **Partie B :**
 > On forme les trois vecteurs issus de $A$ :
 > $$\vec{AB} = \begin{pmatrix} -1 \\ -5 \\ 0 \end{pmatrix}, \qquad \vec{AC} = \begin{pmatrix} -1 \\ 4 \\ 3 \end{pmatrix}, \qquad \vec{AD} = \begin{pmatrix} -3 \\ -6 \\ 3 \end{pmatrix}$$
-> Le volume signé du parallélépipède construit sur ces trois vecteurs est donné par leur déterminant (développé selon la 3ᵉ colonne) :
+> Le volume signé du parallélépipède construit sur ces trois vecteurs est donné par leur déterminant (développé selon la 3ᵉ ligne) :
 > $$\det(\vec{AB}, \vec{AC}, \vec{AD}) = \begin{vmatrix} -1 & -1 & -3 \\ -5 & 4 & -6 \\ 0 & 3 & 3 \end{vmatrix} = -3\begin{vmatrix} -1 & -3 \\ -5 & -6 \end{vmatrix} + 3\begin{vmatrix} -1 & -1 \\ -5 & 4 \end{vmatrix} = -3(-9) + 3(-9) = \mathbf{0}$$
 > Le volume est nul (on voit d'ailleurs que $\vec{AD} = 2\vec{AB} + \vec{AC}$) : les quatre points $A, B, C, D$ sont **coplanaires**.
 

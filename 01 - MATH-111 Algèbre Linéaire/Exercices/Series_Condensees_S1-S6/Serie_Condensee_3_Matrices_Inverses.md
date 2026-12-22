@@ -144,20 +144,20 @@ $$F_1 = \begin{pmatrix} 1 & 0 & 0 \\ 0 & 1 & 0 \\ 0 & k & 1 \end{pmatrix}, \quad
 - [ ] Pour chaque point, cocher l'unique affirmation **vraie** :
 
   **a)** Toutes les matrices sont de taille $n \times n$.
-  - [x] Si $A$ ou $B$ n'est pas inversible, alors $AB$ n'est pas inversible.
+  - [ ] Si $A$ ou $B$ n'est pas inversible, alors $AB$ n'est pas inversible.
   - [ ] Il existe $A$ inversible et $B$ non inversible telles que $AB$ soit inversible.
   - [ ] Si $A, B$ sont inversibles, alors $A + B$ est inversible.
   - [ ] Si $A, B$ sont inversibles, alors $(AB)^{-1} = A^{-1}B^{-1}$.
 
   **b)** Soient $A \in \mathbb{M}_{m\times n}$ et $B \in \mathbb{M}_{n\times p}$.
   - [ ] $(AB)^T = A^T B^T$.
-  - [x] $(A^{-1})^T = (A^T)^{-1}$ si $A$ est inversible.
+  - [ ] $(A^{-1})^T = (A^T)^{-1}$ si $A$ est inversible.
   - [ ] Si $m = n$ et $A = A^T$, alors $A$ est diagonale.
   - [ ] Si $m = n = p$, $A = A^T$ et $B = B^T$, alors $(AB)^T = AB$.
 
   **c)** Matrices $2 \times 2$ qui commutent :
   - [ ] $C$ vérifie $AC = CA$ pour toute $A$ ssi $C$ est diagonale.
-  - [x] $C$ vérifie $AC = CA$ pour toute $A$ ssi $C$ est une matrice scalaire ($C = \lambda I$, $\lambda \in \mathbb{R}$).
+  - [ ] $C$ vérifie $AC = CA$ pour toute $A$ ssi $C$ est une matrice scalaire ($C = \lambda I$, $\lambda \in \mathbb{R}$).
   - [ ] Si $AC = CA$, alors $A$ est diagonale ou $C$ est diagonale.
   - [ ] Si $AC = CA$, alors $A$ est scalaire ou $C$ est scalaire.
 
@@ -165,7 +165,7 @@ $$F_1 = \begin{pmatrix} 1 & 0 & 0 \\ 0 & 1 & 0 \\ 0 & k & 1 \end{pmatrix}, \quad
   - [ ] $BA$ est une matrice $n \times n$.
   - [ ] $A^T$ est une matrice $m \times n$.
   - [ ] $A$ représente une transformation linéaire $\mathbb{R}^m \to \mathbb{R}^n$.
-  - [x] $(AB)^T$ est une matrice $p \times m$.
+  - [ ] $(AB)^T$ est une matrice $p \times m$.
 
   **e)** Soient $A, B, C \in \mathbb{M}_{n\times n}$.
   - [ ] Si $AC = BC$, alors $A = B$.
@@ -175,7 +175,7 @@ $$F_1 = \begin{pmatrix} 1 & 0 & 0 \\ 0 & 1 & 0 \\ 0 & k & 1 \end{pmatrix}, \quad
 
   **f)** Soit $A$ une matrice carrée et $a \in \mathbb{R}$.
   - [ ] $A + I$ est inversible.
-  - [x] $(A - I)(A + I) = A^2 - I$.
+  - [ ] $(A - I)(A + I) = A^2 - I$.
   - [ ] $(A + I)(A + I) = A^2 + I$.
   - [ ] $(aA)^2 = a(A^2)$.
 

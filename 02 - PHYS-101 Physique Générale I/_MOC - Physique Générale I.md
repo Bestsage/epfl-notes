@@ -45,6 +45,7 @@ flowchart TD
 | **S1–S8** | [[Guide_Revision_S1-S8]] | Théorie + pratique des 8 premières semaines (7 étapes, vecteurs, balistique, pendule 3 méthodes, énergie/stabilité, résonance, Poisson, RSG, tenseur d'inertie, angles d'Euler & gyroscopes) |
 | **Ch. X (S10)** | [[Ch10_Lagrange_I]] | Formalisme Lagrangien $L = T - V$, énergie cinétique du solide (en $G$, en $A$, point fixe $O$), méthode en 9 étapes, exemple barre + anneau, variables cycliques |
 | **Ch. XI (S11)** | [[Ch11_Lagrange_II]] | Contraintes holonômes, déplacements virtuels $\delta\vec{r}$, liaisons parfaites, principe de d'Alembert, déduction des équations d'Euler-Lagrange, glissière hémisphérique |
+| **Ch. XIII–XIV** | [[cours_physique_i_frottement_statique]] | Frottement visqueux et sec, liaisons, torseurs, statique, travaux virtuels |
 | **Ch. XII (S12)** | [[Ch12_Kepler_Forces_Centrales]] | Coniques, mouvement central, loi des aires, formule de Binet, force en $1/\rho^2$, 1ʳᵉ/2ᵉ/3ᵉ lois de Kepler, problème à 2 corps, dynamique terrestre, Coriolis & pendule de Foucault |
 
 ### Résumés & Formulaire

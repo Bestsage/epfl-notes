@@ -143,7 +143,7 @@ tags:
 >
 > c) **Analyse des 4 diagrammes en cases quantiques** :
 >    - **a) PERMISE (état fondamental de l'Azote $\text{N}$, $Z = 7$)** : $1s^2\,2s^2\,2p^3$ avec les 3 électrons $2p$ dans 3 cases séparées et de spins parallèles (respecte Aufbau, Pauli et Hund).
->    - **b) NON PERMISE** : viole la **règle de Hund** dans $3p$ (ou $2p/3p$ : dans $2p$ la case centrale a un spin inversé? Non : regarde b) $3p$ non, en b) $1s^2 2s^2 2p^6 3s^2 3p^3$? Non, il y a $\uparrow\downarrow$ puis $\uparrow$ dans $3p$ au lieu de 3 électrons non appariés dans les 3 cases $3p$ ! Viole Hund !).
+>    - **b) NON PERMISE** : viole la **règle de Hund**. La sous-couche $3p$ contient $3$ électrons, qui devraient occuper les $3$ cases avec des spins parallèles ; ici on a $\uparrow\downarrow$, $\uparrow$ et une case vide.
 >    - **c) NON PERMISE (interdite absolument)** : la case centrale de $2p$ contient **deux électrons de même spin $\uparrow\uparrow$**, ce qui viole le **principe d'exclusion de Pauli** !
 >    - **d) NON PERMISE à l'état fondamental** : l'orbitale $2s$ ne contient qu'un seul électron alors que $2p$ (plus haute en énergie) en contient $5$ (ce serait un **état excité** du Carbone/Azote/Oxygène, pas l'état fondamental).
 >

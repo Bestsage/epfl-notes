@@ -1,0 +1,9 @@
+# Python
+__pycache__/
+*.pyc
+
+# Etat local (Obsidian, assistants)
+.obsidian/workspace.json
+.claudian/
+.copilot/
+.claude/

@@ -330,10 +330,10 @@ $$-mg (L \cos\theta \, \delta\theta) - F_2 (-L \sin\theta \, \delta\theta) = 0 \
 #### 2. Comment déterminer les forces de liaison $\vec{T}_1$ et $\vec{T}_2$ ?
 Si on veut *quand même* connaître les forces de liaison, on **supprime virtuellement les liaisons** (les déplacements $\delta x_1, \delta y_1, \delta x_2, \delta y_2$ deviennent tous indépendants) et on traite $\vec{T}_1$ et $\vec{T}_2$ comme des forces appliquées :
 
-$$\delta W = T_{1x} \delta x_1 + (-mg + T_{1y}) \delta y_1 + (F_2 + T_{2x}) \delta x_2 + (-mg + T_{2y}) \delta y_2 = 0$$
+$$\delta W = T_{1x} \delta x_1 + (-mg + T_{1y}) \delta y_1 + (-F_2 + T_{2x}) \delta x_2 + (-mg + T_{2y}) \delta y_2 = 0$$
 
 Comme chaque déplacement est indépendant, chaque coefficient est nul :
-$$T_{1x} = 0, \qquad T_{1y} = mg, \qquad T_{2x} = -F_2 = -\frac{mg}{\tan\theta}, \qquad T_{2y} = mg$$
+$$T_{1x} = 0, \qquad T_{1y} = mg, \qquad T_{2x} = F_2 = \frac{mg}{\tan\theta}, \qquad T_{2y} = mg$$
 
 *(Note : dans la méthode classique des torseurs, on aurait dû décomposer a priori chaque force de liaison en une composante le long de la tige $\vec{T}_i^t$ et une composante perpendiculaire à la paroi $\vec{T}_i^p$, avec $\vec{T}_i = \vec{T}_i^t + \vec{T}_i^p$.)*
 

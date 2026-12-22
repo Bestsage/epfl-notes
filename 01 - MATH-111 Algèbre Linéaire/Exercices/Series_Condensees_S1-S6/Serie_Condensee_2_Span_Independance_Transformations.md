@@ -165,10 +165,10 @@ $$B = \begin{pmatrix} 1 & 1 & 1 & 1 \\ 2 & 2 & 3 & 4 \\ 2 & 2 & 2 & 2 \\ 0 & 0 &
 
 ### Exercice 9 — QCM style Examen `[HW3 Ex 7 & 8]`
 - [ ] **QCM 1** `[HW3 Ex 7]` — Soient $\mathbf{v}_1 = \begin{pmatrix} 1 \\ 3 \\ -2 \end{pmatrix}$, $\mathbf{v}_2 = \begin{pmatrix} -2 \\ -6 \\ 4 \end{pmatrix}$, $\mathbf{v}_3 = \begin{pmatrix} 1 \\ 2 \\ h \end{pmatrix}$. Laquelle (ou lesquelles) des affirmations suivantes est vraie ?
-  - [x] $\{\mathbf{v}_1, \mathbf{v}_2, \mathbf{v}_3\}$ est linéairement indépendant pour $h = -2$.
+  - [ ] $\{\mathbf{v}_1, \mathbf{v}_2, \mathbf{v}_3\}$ est linéairement indépendant pour $h = -2$.
   - [ ] $\mathbf{v}_2$ dépend linéairement de $\mathbf{v}_1$ et $\mathbf{v}_3$ pour $h \neq 2$.
-  - [x] $\{\mathbf{v}_1, \mathbf{v}_2, \mathbf{v}_3\}$ est linéairement indépendant pour $h \neq -2$.
-  - [x] $\mathbf{v}_3$ dépend linéairement de $\mathbf{v}_1$ et $\mathbf{v}_2$ pour $h = 2$.
+  - [ ] $\{\mathbf{v}_1, \mathbf{v}_2, \mathbf{v}_3\}$ est linéairement indépendant pour $h \neq -2$.
+  - [ ] $\mathbf{v}_3$ dépend linéairement de $\mathbf{v}_1$ et $\mathbf{v}_2$ pour $h = 2$.
 
 - [ ] **QCM 2** `[HW3 Ex 8]` :
   a) Combien de colonnes de pivots une matrice $7 \times 5$ doit-elle avoir pour que ses colonnes soient linéairement indépendantes ?

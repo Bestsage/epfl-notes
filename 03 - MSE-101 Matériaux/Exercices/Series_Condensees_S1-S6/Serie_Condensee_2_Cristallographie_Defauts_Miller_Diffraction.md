@@ -44,11 +44,11 @@ tags:
 
 > [!success]- Correction détaillée — Exercice 1
 > a) & b) **Réseau 2D, motif & défauts ponctuels** :
-> - **Motif** : groupe formé d'**$1$ grand atome ovale turquoise + $2$ petits atomes noirs**. En translatant ce motif selon deux vecteurs orthogonaux de longueurs différentes ($\vec{a} \perp \vec{b}$, $\|\vec{a}\| \neq \|\vec{b}\|$), on pave tout le cristal : c'est un **réseau rectangulaire**.
+> - **Motif** : **$1$ ellipse horizontale + $1$ rond moyen + $1$ ellipse verticale + $2$ petits points noirs**. En translatant ce motif selon deux vecteurs orthogonaux de longueurs différentes ($\vec{a} \perp \vec{b}$, $\|\vec{a}\| \neq \|\vec{b}\|$), on pave tout le cristal : c'est un **réseau rectangulaire**.
 > - **Les 3 défauts ponctuels** repérés sur le schéma corrigé ci-dessous :
->   1. **Lacune** (en haut) : absence d'un petit atome noir sur un site normalement occupé.
->   2. **Interstitiel** (au milieu à gauche) : petit atome noir supplémentaire inséré dans un espace vide entre les sites normaux.
->   3. **Atome substitutionnel** (en bas à gauche, en rose) : atome étranger remplaçant un grand atome du cristal hôte sur son site régulier.
+>   1. **Lacune** (en haut) : un **rond moyen** manque sur son site normal.
+>   2. **Interstitiel** (en haut à gauche) : un **rond moyen** supplémentaire, sous celui du site normal.
+>   3. **Atome substitutionnel** (en bas à gauche, en rose sur le corrigé) : un atome étranger remplace une ellipse horizontale sur son site.
 >
 > ![[mse101_sc2_reseau2d_corrige.png|420]]
 >
@@ -83,7 +83,7 @@ tags:
 
 ### Exercice 2 — Indices de Miller des directions $[uvw]$ et des plans $(hkl)$ `[Série 4 Ex 3]`
 - [ ] Dans une maille cubique d'axes $(\vec{a}, \vec{b}, \vec{c})$ (avec $\vec{a}$ vers l'avant, $\vec{b}$ vers la droite, $\vec{c}$ vers le haut) :
-  a) Dessiner les directions cristallographiques **$[101]$**, **$[1\bar{1}0]$** et **$[11\bar{2}]$**, ainsi que les plans **$(100)$**, **$(10\bar{1})$** et **$(11\bar{1})$**.
+  a) Dessiner les directions cristallographiques **$[101]$**, **$[1\bar{1}0]$** et **$[1\bar{1}2]$**, ainsi que les plans **$(100)$**, **$(10\bar{1})$** et **$(11\bar{1})$**.
   b) Déterminer les indices de Miller des trois directions notées **1**, **2** et **3** dans le cube ci-dessous. Calculer l'angle entre les directions **1** et **3**, et déterminer à quel plan $(hkl)$ appartiennent simultanément les directions **1** et **3**.
 
 ![[mse101_sc2_miller_directions_enonce.png|240]]
@@ -97,8 +97,8 @@ tags:
 > - **Plan $(hkl)$** : si le plan passe par l'origine $(0,0,0)$, **décale d'abord l'origine** sur un autre sommet du cube ! Puis lis les intersections $(x_0, y_0, z_0)$ avec les 3 axes ($\infty$ si parallèle à un axe), prends les **inverses** $(1/x_0, 1/y_0, 1/z_0)$ et réduis au plus petit dénominateur entier commun !
 
 > [!success]- Correction détaillée — Exercice 2
-> a) **Tracé des directions $[101], [1\bar{1}0], [11\bar{2}]$ et des plans $(100), (10\bar{1}), (11\bar{1})$** :
->    - Pour $[1\bar{1}0]$ : décaler le départ en $(0, 1, 0)$ pour arriver en $(1, 0, 0)$ en restant dans le cube ; pour $[11\bar{2}]$ : partir du sommet haut $(0, 0, 1)$ vers $(\frac{1}{2}, \frac{1}{2}, 0)$ au centre de la face inférieure ($\Delta = (\frac{1}{2}, \frac{1}{2}, -1) \propto [11\bar{2}]$).
+> a) **Tracé des directions $[101], [1\bar{1}0], [1\bar{1}2]$ et des plans $(100), (10\bar{1}), (11\bar{1})$** :
+>    - Pour $[1\bar{1}0]$ : décaler le départ en $(0, 1, 0)$ pour arriver en $(1, 0, 0)$ en restant dans le cube ; pour $[1\bar{1}2]$ : partir de $(0, 1, 0)$ vers $(\frac{1}{2}, \frac{1}{2}, 1)$ au centre de la face supérieure ($\Delta = (\frac{1}{2}, -\frac{1}{2}, 1) \propto [1\bar{1}2]$).
 >    - Pour $(100)$ : intersections $(1, \infty, \infty)$ (face avant). Pour $(10\bar{1})$ : en plaçant l'origine au sommet haut-arrière-gauche $(0,0,1)$, intersections $(1, \infty, -1)$. Pour $(11\bar{1})$ : origine en $(0,0,1)$, intersections $(1, 1, -1)$.
 >
 > ![[mse101_sc2_miller_dessin_corrige.png|500]]
@@ -106,13 +106,13 @@ tags:
 > b) **Lecture des directions 1, 2 et 3, angle et plan les contenant** :
 >    - **Direction 1** : part de $(0, 0, 1)$ et arrive au centre de la face du bas $(\frac{1}{2}, \frac{1}{2}, 0) \implies \vec{d}_1 = (\frac{1}{2}, \frac{1}{2}, -1) \longrightarrow \mathbf{[11\bar{2}]}$.
 >    - **Direction 2** : part de $(0, 0, 0)$ vers le sommet opposé $(1, 1, 1) \longrightarrow \mathbf{[111]}$.
->    - **Direction 3** : part de $(0, 1, 0)$ vers $(1, 0, 0) \implies \vec{d}_3 = (1, -1, 0) \longrightarrow \mathbf{[1\bar{1}0]}$.
+>    - **Direction 3** : part de $a = (1, 0, 0)$ vers $b = (0, 1, 0) \implies \vec{d}_3 = (-1, 1, 0) \longrightarrow \mathbf{[\bar{1}10]}$.
 >    - *Angle entre 1 et 3* : dans le système cubique (base orthogonale de même norme $a$), le produit scalaire vaut :
->      $$\vec{u}_1 \cdot \vec{u}_3 = 1(1) + 1(-1) + (-2)(0) = 0 \implies \text{les directions 1 et 3 sont \textbf{perpendiculaires} } (\mathbf{90^\circ}) !$$
->    - *Plan contenant 1 et 3* : sa normale est donnée par le produit vectoriel $(1, 1, -2) \wedge (1, -1, 0) = (-2, -2, -2) \propto (1, 1, 1)$ (on vérifie : $1(1) + 1(1) + 1(-2) = 0$ et $1(1) + 1(-1) + 1(0) = 0$). Elles appartiennent au **plan $(111)$**.
+>      $$\vec{u}_1 \cdot \vec{u}_3 = 1(-1) + 1(1) + (-2)(0) = 0 \implies \text{les directions 1 et 3 sont \textbf{perpendiculaires} } (\mathbf{90^\circ}) !$$
+>    - *Plan contenant 1 et 3* : sa normale est donnée par le produit vectoriel $(1, 1, -2) \wedge (-1, 1, 0) = (2, 2, 2) \propto (1, 1, 1)$ (on vérifie : $1(1) + 1(1) + 1(-2) = 0$ et $1(-1) + 1(1) + 1(0) = 0$). Elles appartiennent au **plan $(111)$**.
 >
 > c) **Indices de Miller des deux plans rouges** :
->    - **Cube de gauche** : le plan coupe l'axe $\vec{a}$ en $1$, l'axe $\vec{b}$ en $1$? Non : il passe par le sommet haut-arrière-gauche? Regardons ses 3 sommets : $(1, 0, \frac{1}{2})$? Non : $(1, 0, 0)$? Non : prenons l'origine au sommet haut-arrière-gauche $(0, 0, 1)$ ! Dans ce nouveau repère, le plan coupe $\vec{a}$ en $+1$, $\vec{b}$ en $+1$ et $\vec{c}$ à mi-hauteur en $-\frac{1}{2}$. Les inverses valent $\left(\frac{1}{1}, \frac{1}{1}, \frac{1}{-1/2}\right) = (1, 1, -2) \longrightarrow \mathbf{(11\bar{2})}$.
+>    - **Cube de gauche** : le plan passe par les sommets et mi-arêtes $(0,0,0)$, $(1, 0, \frac{1}{2})$ et $(0, 1, \frac{1}{2})$. Comme il passe par l'origine, on la décale en $(0,0,1)$ : il coupe alors $\vec{a}$ en $2$, $\vec{b}$ en $2$ et $\vec{c}$ en $-1$. Les inverses valent $(\frac{1}{2}, \frac{1}{2}, -1) \longrightarrow \mathbf{(11\bar{2})}$.
 >    - **Cube de droite** : le plan est vertical (parallèle à $\vec{c} \implies z_0 = \infty$) et coupe $\vec{a}$ en $1$ et $\vec{b}$ en $1$. Les inverses valent $\left(\frac{1}{1}, \frac{1}{1}, \frac{1}{\infty}\right) = (1, 1, 0) \longrightarrow \mathbf{(110)}$.
 >
 > ![[mse101_sc2_miller_plans_corrige.png|440]]

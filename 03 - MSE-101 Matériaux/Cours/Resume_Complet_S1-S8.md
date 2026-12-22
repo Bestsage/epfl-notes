@@ -18,7 +18,7 @@ tags:
 ---
 
 > [!note] Navigation
-> [[README|Accueil]] · [[_MOC - MSE-101 Matériaux|MOC MSE-101]] · [[Fiche_Memo_Ordres_Grandeur_et_Pieges|Fiche Mémo & Pièges]] · [[Exos_Partie_I_Structure_Cristallo_Polymeres|Exos Partie I]] · [[Exos_Parties_II-III_Mecanique_Rupture_Fatigue_Thermo|Exos Parties II–III]]
+> [[README|Accueil]] · [[_MOC - MSE-101 Matériaux|MOC MSE-101]] · [[Fiche_Memo_Ordres_Grandeur_et_Pieges|Fiche Mémo & Pièges]] · [[Serie_Condensee_1_Thermochimie_Atomistique_Liaisons|Séries condensées]]
 
 # MSE 101 : Matériaux — De la chimie aux propriétés (Semaines 1 à 8)
 
@@ -597,5 +597,3 @@ Une réaction chimique consiste à **rompre des liaisons** dans les réactifs (�
 
 ## Pour aller plus loin
 - **Fiche express examens** : [[Fiche_Memo_Ordres_Grandeur_et_Pieges|Fiche Mémo — Ordres de grandeur, Conversions & Pièges MSE-101]]
-- **Entraînement Partie I** : [[Exos_Partie_I_Structure_Cristallo_Polymeres|Exercices corrigés — Potentiels, Cristallographie, Céramiques & Polymères]]
-- **Entraînement Parties II & III** : [[Exos_Parties_II-III_Mecanique_Rupture_Fatigue_Thermo|Exercices corrigés — Élasticité, Plasticité, Rupture, Fatigue, LBB & Thermodynamique]]

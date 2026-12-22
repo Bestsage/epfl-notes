@@ -37,7 +37,7 @@ tags:
 
 > [!tip]- Indice
 > - En **CFC**, coupe la maille par le plan médian $(020)$ (à mi-hauteur) : les 4 atomes des faces forment un carré de côté $\frac{a_{\text{CFC}}}{\sqrt{2}} = 2r_{\text{CFC}}$ et l'arête $a_{\text{CFC}}$ contient $2r_{\text{CFC}} + 2r_i$ !
-> - En **CC**, place l'interstice en $(0, \frac{1}{2}, \frac{1}{4})$ sur une face $(100)$ : sa distance au centre d'arête voisin $(0, 0, \frac{1}{2})$? Non, aux deux atomes des sommets $(0,0,0), (0,1,0)$ et aux deux centres de mailles $(\pm\frac{1}{2}, \frac{1}{2}, \frac{1}{2})$ vaut $r_{\text{CC}} + r_i = \sqrt{(\frac{a}{2})^2 + (\frac{a}{4})^2} = \frac{\sqrt{5}}{4}a_{\text{CC}}$ !
+> - En **CC**, place l'interstice en $(0, \frac{1}{2}, \frac{1}{4})$ sur une face $(100)$ : sa distance aux deux sommets $(0,0,0), (0,1,0)$ et aux deux centres de mailles $(\pm\frac{1}{2}, \frac{1}{2}, \frac{1}{2})$ vaut $r_{\text{CC}} + r_i = \sqrt{(\frac{a}{2})^2 + (\frac{a}{4})^2} = \frac{\sqrt{5}}{4}a_{\text{CC}}$ !
 
 > [!success]- Correction détaillée — Exercice 1
 > a) **Masses volumiques & saut de densité à $912^\circ\text{C}$** :
@@ -48,6 +48,7 @@ tags:
 >    - **Variation relative de densité** :
 >      $$\text{De CC vers CFC (chauffage) : } \frac{\rho_{\text{CFC}} - \rho_{\text{CC}}}{\rho_{\text{CC}}} \approx \mathbf{+1.5\%} \qquad \left(\text{de CFC vers CC au refroidissement : } \mathbf{-1.5\%}\right)$$
 >      *(En chauffant au-delà de $912^\circ\text{C}$, le fer se **contracte** car il passe de $68\%$ à $74\%$ de compacité ! Inversement, la trempe $\text{CFC} \to \text{CC/martensite}$ provoque une expansion volumique qui peut fissurer les pièces !)*
+>      *(Sans arrondis intermédiaires, on trouve $+1.3\%$ ; le $1.5\%$ du corrigé officiel vient des arrondis sur les volumes.)*
 >
 > b) **Rayon du site octaédrique dans le Fer CFC** :
 >    Dans le plan médian $(200)$ passant par le centre $(\frac{1}{2}, \frac{1}{2}, \frac{1}{2})$ du cube CFC, l'atome interstitiel est aligné le long d'une direction $\langle 100 \rangle$ de longueur $a_{\text{CFC}}$ entre deux atomes de centres de faces opposées :
