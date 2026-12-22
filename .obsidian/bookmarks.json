@@ -1,0 +1,60 @@
+{
+  "items": [
+    {
+      "type": "file",
+      "ctime": 1765465200000,
+      "path": "00.md",
+      "title": "Accueil EPFL BA1"
+    },
+    {
+      "type": "group",
+      "ctime": 1765465201000,
+      "items": [
+        {
+          "type": "file",
+          "ctime": 1765465202000,
+          "path": "01 - MATH-111 Algèbre Linéaire/_MOC - Algèbre Linéaire.md",
+          "title": "MATH-111 — Algèbre Linéaire"
+        },
+        {
+          "type": "file",
+          "ctime": 1765465203000,
+          "path": "02 - PHYS-101 Physique Générale I/_MOC - Physique Générale I.md",
+          "title": "PHYS-101 — Physique Générale I"
+        },
+        {
+          "type": "file",
+          "ctime": 1765465204000,
+          "path": "03 - MSE-101 Matériaux/_MOC - MSE-101 Matériaux.md",
+          "title": "MSE-101 — Matériaux"
+        }
+      ],
+      "title": "Cartes de Cours (MOC)"
+    },
+    {
+      "type": "group",
+      "ctime": 1765465205000,
+      "items": [
+        {
+          "type": "file",
+          "ctime": 1765465206000,
+          "path": "01 - MATH-111 Algèbre Linéaire/Resumes/Formulaire_Algebre_Lineaire.md",
+          "title": "Formulaire MATH-111"
+        },
+        {
+          "type": "file",
+          "ctime": 1765465207000,
+          "path": "02 - PHYS-101 Physique Générale I/Resumes/Formulaire_Physique_I.md",
+          "title": "Formulaire PHYS-101"
+        },
+        {
+          "type": "file",
+          "ctime": 1765465208000,
+          "path": "03 - MSE-101 Matériaux/Resumes/Fiche_Memo_Ordres_Grandeur_et_Pieges.md",
+          "title": "Fiche Mémo MSE-101"
+        }
+      ],
+      "title": "Formulaires Express"
+    }
+  ]
+}
