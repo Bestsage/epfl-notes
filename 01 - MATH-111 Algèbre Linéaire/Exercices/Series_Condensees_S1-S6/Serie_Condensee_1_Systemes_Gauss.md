@@ -6,7 +6,7 @@ instructor: "Dr. Aline Zanardini"
 semester: "BA1 — Automne 2026"
 weeks: "1-2"
 type: "exercices"
-status: "a-reviser"
+status: "fait"
 tags:
   - epfl/ba1
   - epfl/math-111

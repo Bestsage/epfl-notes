@@ -58,13 +58,14 @@ flowchart TD
 | :---: | :--- | :--- |
 | **S1–S8** | [[Fiche_Memo_Ordres_Grandeur_et_Pieges]] | Conversions d'unités piégeuses ($HV \leftrightarrow \text{MPa}$, $K_{Ic}$), tableaux comparatifs express (CC/CFC/HC, 4 durcissements, TP/TD/Élastomères, indices de choix LBB) et pièges conceptuels classiques |
 
-### Exercices Corrigés — Séries Condensées (Séries 1–6 → 4 séries complètes)
+### Exercices Corrigés — Séries Condensées (Séries 1–6, un module par thème)
 | Série | Note | Couverture (Séries originales + Schémas & Théorie brute) |
 | :---: | :--- | :--- |
-| **1** | [[Serie_Condensee_1_Thermochimie_Atomistique_Liaisons]] | Bilan énergétique & $\text{CO}_2$ de l'Aluminium (primaire vs recyclage), De Broglie & Heisenberg, configurations électroniques & cases quantiques, hybridation $sp^3/sp^2/sp$, Diamant vs Graphite, énergies de liaison & potentiel de Lennard-Jones *(Séries 1, 2 & 3)* |
-| **2** | [[Serie_Condensee_2_Cristallographie_Defauts_Miller_Diffraction]] | Réseaux 2D/3D, motifs ($\text{Fe}, \text{CsCl}, \text{NaCl}$) & défauts ponctuels, indices de Miller $[uvw]$ et $(hkl)$, densité & compacité $74\%$ du Nickel CFC, diffraction des rayons X (Bragg & spectre du Cuivre) *(Série 4)* |
-| **3** | [[Serie_Condensee_3_Allotropie_Interstices_Ceramiques_Polymeres_Ashby]] | Allotropie du Fer ($\text{Fe}_\alpha \leftrightarrow \text{Fe}_\gamma$) & sites interstitiels du carbone, pérovskite $\text{BaTiO}_3$ & coupes planes, sélection sur carte d'Ashby ($E/\rho$), polycondensation du PET & module de Young théorique via Lennard-Jones *(Série 5)* |
-| **4** | [[Serie_Condensee_4_Elasticite_Traction_Dislocations_Durcissement]] | Essai de traction élasto-plastique complet (énergies, décharge, Poisson), Al pur vs Duralumin & les 4 durcissements, glissement de dislocations coin, micrographie HRTEM d'or, loi de Taylor & dimensionnement de câbles en nylon *(Série 6)* |
+| **1** | [[Serie_Mat_1_Atomes_Reactions]] | Atomes & Réactions (4 exercices, semaines 1-3) |
+| **2** | [[Serie_Mat_2_Liaisons]] | Liaisons & Potentiel interatomique (3 exercices, semaines 3) |
+| **3** | [[Serie_Mat_3_Cristaux]] | Cristaux : réseaux, Miller, sites, diffraction (7 exercices, semaines 4-5) |
+| **4** | [[Serie_Mat_4_Polymeres_Elasticite]] | Polymères & Élasticité (5 exercices, semaines 5-6) |
+| **5** | [[Serie_Mat_5_Plasticite_Durcissement]] | Plasticité & Durcissement (4 exercices, semaines 6) |
 
 ### Visualisations (Python)
 - [[mse101_potentiel_interatomique.png|Potentiel interatomique U(r), force F(r) & dilatation thermique]]

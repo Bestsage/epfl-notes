@@ -60,13 +60,13 @@ flowchart TD
 | **S1–S8** | [[Exos_S1-S8_Mecanique_Solide_Euler]] | 7 problèmes complets type Müllhaupt (Balistique/frottement, Oscillateur avec poulie, Stabilité & petites oscillations, Forcé/Résonance $2\times 2$, Tube tournant/Poisson, Cylindre RSG par 2 méthodes, Tenseur d'inertie & Gyroscope) |
 | **Ch. X–XII** | [[Exos_Ch10-12_Lagrange_Kepler_Coriolis]] | 7 problèmes complets (Pendule sur chariot mobile par Lagrange + variable cyclique, Barre/Disque roulant par Lagrange, d'Alembert sur coin mobile, Orbite elliptique & vitesse de libération, Formule de Binet en $1/\rho^3$, Système binaire à 2 corps, Chute libre vers l'Est & Foucault) |
 
-#### Séries Condensées (Séries 1–6 → 4 séries complètes)
+#### Séries Condensées (Séries 1–6, un module par thème)
 | Série | Note | Couverture (Séries originales) |
 | :---: | :--- | :--- |
-| **1** | [[Serie_Condensee_1_Vecteurs_Cinematique_Balistique]] | Vecteurs 3D, formule de Poisson, roue/cycloïde, bielle-piston, double trajectoire balistique, expertise d'accident, rivière parabolique *(Séries 1 & 2)* |
-| **2** | [[Serie_Condensee_2_Ressorts_Oscillateurs_Deux_Corps]] | Oscillateur sur plan incliné, accéléromètre de sous-marin, palan à 2 poulies ($4k$), 2 corps reliés par un ressort & rupture en vol *(Série 3)* |
-| **3** | [[Serie_Condensee_3_Energie_Stabilite_Resonance]] | Conservation de l'énergie, pendule à ressorts & bifurcation de stabilité, toboggan circulaire, champ de bosses, piston amorti & matrice $2\times 2$ *(Séries 4 & 5)* |
-| **4** | [[Serie_Condensee_4_Rotations_Poisson_Reperes_Tournants]] | Manège à plancher rétractable, cylindriques & sphériques par Poisson, tube incliné tournant, pendule incliné, anneau tournant *(Série 6)* |
+| **1** | [[Serie_Phys_1_Cinematique_Balistique]] | Cinématique & Balistique (7 exercices, semaines 1-2) |
+| **2** | [[Serie_Phys_2_Oscillateurs]] | Oscillateurs : libre, couplé, forcé, amorti (6 exercices, semaines 3-5) |
+| **3** | [[Serie_Phys_3_Energie_Stabilite]] | Énergie & Stabilité (3 exercices, semaines 4) |
+| **4** | [[Serie_Phys_4_Reperes_Tournants]] | Repères tournants (5 exercices, semaines 6) |
 
 ### Visualisations (Python)
 - [[phys101_potentiel_stabilite_anneau.png|Potentiel effectif, stabilité & bifurcation (anneau tournant)]]

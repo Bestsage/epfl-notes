@@ -1,29 +1,34 @@
 ---
-title: "Série Condensée 4 — Élasticité, Courbe de Traction, Dislocations & Durcissement"
+title: "Module 5 — Plasticité & Durcissement"
 course: "MSE-101"
 course_name: "Matériaux : De la chimie aux propriétés"
 instructor: "Prof. Véronique Michaud"
 semester: "BA1 — Automne 2026"
-weeks: "5-6"
+weeks: "6"
 type: "exercices"
-status: "a-reviser"
+status: "a-faire"
 tags:
   - epfl/ba1
   - epfl/mse-101
   - type/exercices
-  - theme/elasticite
-  - theme/plasticite
-  - theme/dislocations
-  - theme/durcissement
 ---
 
 > [!note] Navigation
-> [[README|Accueil]] · [[_MOC - MSE-101 Matériaux|MOC MSE-101]] · [[Resume_Complet_S1-S8|Cours complet S1–S8]] · [[Fiche_Memo_Ordres_Grandeur_et_Pieges|Fiche Mémo]] · [[Serie_Condensee_3_Allotropie_Interstices_Ceramiques_Polymeres_Ashby|← Série Condensée 3]]
+> [[README|Accueil]] · [[_MOC - MSE-101 Matériaux|MOC]] · [[Fiche_Memo_Ordres_Grandeur_et_Pieges|Fiche Mémo]] · [[Serie_Mat_4_Polymeres_Elasticite|← Module 4]]
 
-# Série Condensée 4 — Élasticité, Courbe de Traction, Dislocations & Durcissement
+# Module 5 — Plasticité & Durcissement
 
-> [!info] Couverture & Sélection (Série 6 complète)
-> - **Inclus (5 grands problèmes complets)** : `Série 6` Ex 1, 2, 3, 4, 5 — l'intégralité de la Série 6 est retenue car elle couvre toute la mécanique élasto-plastique (analyse énergétique complète d'une courbe de traction avec décharge, Duralumin & les 4 mécanismes de durcissement, cission sur dislocation coin & micrographie HRTEM, durcissement quantitatif de solution solide et de Taylor, et dimensionnement mécanique d'une structure à câbles en nylon).
+**S'appuie sur :** le module 4 (loi de Hooke).
+
+| Ex | Sujet | Niveau |
+| :-: | :--- | :---: |
+| 1 | Analyse complète d'une courbe de traction élasto-plastique linéaire | À fond |
+| 2 | Mouvement des dislocations, Micrographie HRTEM & Calculs de durcissement | À fond |
+| 3 | Durcissement structural de l'Aluminium (Al pur vs Duralumin) | Rapide |
+| 4 | Vrai / Faux & Le lit de clous du Fakir | Rapide |
+
+> [!tip] Niveaux
+> **À fond** : résoudre en entier. **Rapide** : poser la méthode et les équations, puis comparer au corrigé. **Bonus** : seulement s'il reste du temps.
 
 ---
 
@@ -93,42 +98,7 @@ tags:
 
 ---
 
-### Exercice 2 — Durcissement structural de l'Aluminium (Al pur vs Duralumin) `[Série 6 Ex 3]`
-- [ ] On compare ci-dessous les courbes de traction uniaxiale de l'**aluminium pur** et du **Duralumin** (alliage d'aluminium contenant $\approx 4\text{ wt\%}$ de cuivre, dont la micrographie après traitement thermique montre une matrice claire d'$\text{Al}$ parsemée de fins précipités sombres $\text{Al}_2\text{Cu}$).
-
-![[mse101_sc4_duralumin.png|540]]
-
-  a) Lequel des deux matériaux présente la plus grande **ductilité** ?
-  b) Lequel possède la **limite d'élasticité $\sigma_y$** (et la résistance à la traction $\sigma_m$) la plus élevée ?
-  c) Lequel possède le plus grand **module de Young $E$** ? Justifier physiquement !
-  d) Citer et expliquer brièvement le principe physique commun des **4 mécanismes de durcissement** d'un alliage métallique.
-
-> [!tip]- Indice
-> Regarde attentivement la **pente initiale à l'origine** des deux courbes de traction pour la question c) ! Et rappelle-toi : dans un métal, durcir ($\nearrow \sigma_y$) revient toujours à **gêner le mouvement des dislocations** !
-
-> [!success]- Correction détaillée — Exercice 2
-> a) **Plus grande ductilité** : l'**aluminium pur** (sa déformation plastique à la rupture $\varepsilon_r$ sur l'axe horizontal est nettement plus grande que celle du Duralumin).
-> b) **Plus haute limite d'élasticité $\sigma_y$** : le **Duralumin** (son domaine linéaire monte beaucoup plus haut en contrainte avant de plastifier, grâce aux précipités $\text{Al}_2\text{Cu}$ qui bloquent les dislocations).
-> c) **Module de Young $E$** : ils ont **quasiment le MÊME module de Young $E \approx 70\text{ GPa}$** (les deux courbes ont exactement la même pente initiale dans le domaine élastique !). En effet, $E$ dépend de la raideur des liaisons interatomiques $\text{Al}-\text{Al}$ majoritaires ($96\%$ d'$\text{Al}$), qui n'est pratiquement pas affectée par $4\%$ de $\text{Cu}$ ni par les précipités.
-> d) **Les 4 mécanismes de durcissement d'un métal** (tous reposent sur la création d'**obstacles au glissement des dislocations**, au prix généralement d'une baisse de ductilité — sauf l'affinement des grains !) :
->    1. **Durcissement par écrouissage (déformation plastique à froid)** : multiplication de la densité de dislocations $\rho_d$ qui s'enchevêtrent et se bloquent mutuellement ($\Delta\sigma_y \propto G b \sqrt{\rho_d}$).
->    2. **Durcissement par solution solide** (interstitielle ou substitutionnelle) : les atomes étrangers de taille/module différents créent un champ de distorsion élastique local qui freine les dislocations ($\Delta\sigma_y \propto \sqrt{C}$).
->    3. **Durcissement par précipitation (structural)** *(cas principal du Duralumin avec $\text{Al}_2\text{Cu}$ !)* : de fins précipités d'une seconde phase obligent les dislocations à les cisailler ou à les contourner par courbure d'Orowan ($\Delta\sigma_y \propto 1/\lambda$, où $\lambda$ est l'espacement entre précipités).
->    4. **Durcissement par affinement de la taille des grains (loi de Hall-Petch)** : les joints de grains stoppent les dislocations (changement d'orientation cristalline), occasionnant des empilements : $\sigma_y = \sigma_0 + k_y\,d^{-1/2}$ *(seul mécanisme qui améliore simultanément $\sigma_y$ ET la ténacité $K_{Ic}$ !)*
-
-> [!abstract]- Théorie brute (Rappel de cours) — Les 4 Mécanismes de Durcissement Métallurgique & Dureté
-> | Mécanisme de durcissement | Obstacle créé contre les dislocations | Loi quantitative | Effet sur ductilité / ténacité $K_{Ic}$ |
-> | :--- | :--- | :---: | :--- |
-> | **1. Écrouissage** (laminage/étirage à froid) | Forêt d'autres dislocations ($\rho_d \nearrow$) | $\Delta\sigma_y^{\text{ec}} = K_c G b \sqrt{\rho_d}$ | Ductilité $\searrow$, $K_{Ic} \searrow$ (restauré par recuit) |
-> | **2. Solution solide** (alliage monophasé) | Champ de contrainte d'atomes solutés ($C$) | $\Delta\sigma_y^{\text{SS}} \propto \sqrt{C}$ | Ductilité $\searrow$, $K_{Ic} \searrow$ |
-> | **3. Précipitation** (biphasé, ex. $\text{Al}_2\text{Cu}$) | Particules finement dispersées (espacement $\lambda$) | $\Delta\sigma_y^{\text{préc}} \propto \dfrac{G b}{\lambda}$ | Ductilité $\searrow$ (attention au sur-vieillissement si $\lambda \nearrow$) |
-> | **4. Affinement des grains** (taille $d \searrow$) | Joints de grains (barrières cristallographiques) | $\sigma_y = \sigma_0 + \dfrac{k_y}{\sqrt{d}}$ *(Hall-Petch)* | **$\sigma_y \nearrow$ ET $K_{Ic} \nearrow$ simultanément !** |
->
-> *Lien avec l'essai de dureté Vickers ($HV$)* : la dureté mesure la résistance à la pénétration plastique locale : $H_{\text{[MPa]}} \approx 10 \times HV \approx 3\,\sigma_y$ (elle ne mesure **pas** $E$ !).
-
----
-
-### Exercice 3 — Mouvement des dislocations, Micrographie HRTEM & Calculs de durcissement `[Série 6 Ex 4]`
+### Exercice 2 — Mouvement des dislocations, Micrographie HRTEM & Calculs de durcissement `[Série 6 Ex 4]`
 - [ ] a) Une éprouvette monocristalline métallique est soumise à une traction verticale dans les deux configurations ci-dessous, où le symbole $\perp$ représente une **dislocation coin** posée sur son plan de glissement (horizontal dans le cas **①**, incliné à $\sim 45^\circ$ dans le cas **②**).
   Dans quel(s) cas la dislocation peut-elle glisser sous l'action de la traction ? Préciser le sens de son mouvement et dessiner la forme finale de l'éprouvette après émergence de la dislocation sur la surface libre.
 
@@ -149,7 +119,7 @@ tags:
 > - Pour a), une dislocation ne glisse que sous l'effet d'une **contrainte de cisaillement résolue $\tau = \sigma\cos\phi\cos\lambda$** dans son plan et sa direction de glissement !
 > - Pour e.3), passe tout en unités SI cohérentes ($G = 26 \times 10^9\text{ Pa}$, $b = 2.86 \times 10^{-10}\text{ m}$, $\sqrt{\rho_d} = \sqrt{10^{15}}\text{ m}^{-1}$) pour obtenir $\Delta\sigma_y^{\text{ec}}$ en $\text{Pa}$ puis en $\text{MPa}$.
 
-> [!success]- Correction détaillée — Exercice 3
+> [!success]- Correction détaillée — Exercice 2
 > a) **Glissement de la dislocation coin sous traction (Loi de Schmid)** :
 >    - **Cas ① (plan horizontal, $\phi = 0^\circ,\; \lambda = 90^\circ$)** : la traction verticale est purement normale au plan de glissement, donc la cission résolue le long du plan est **nulle** ($\tau = \sigma\cos 0^\circ\cos 90^\circ = 0$). **La dislocation ne se déplace pas** (la traction écarte seulement symétriquement les plans horizontaux).
 >    - **Cas ② (plan incliné à $\sim 45^\circ$)** : la traction engendre une cission résolue maximale $\tau = \sigma\cos\phi\cos\lambda > 0$ sur le plan incliné ($\tau \ge \tau_c$). Pour accommoder l'allongement vertical de l'éprouvette en traction, le demi-plan atomique supérieur supplémentaire **glisse vers la droite** le long du plan incliné jusqu'à émerger sur la face latérale droite, laissant une **marche macroscopique de cisaillement** de hauteur $b$ :
@@ -171,7 +141,8 @@ tags:
 >    1. *Longueur dans un cube de $1\text{ cm}^3 = (10^{-2}\text{ m})^3 = 10^{-6}\text{ m}^3$* :
 >       $$L_{\text{tot}} = \rho_d \cdot V = 10^{15}\text{ m}^{-2} \times 10^{-6}\text{ m}^3 = 10^9\text{ m} = 10^6\text{ km} \implies N_{\text{tours}} = \frac{1\,000\,000\text{ km}}{40\,075\text{ km}} \approx \mathbf{25\text{ fois le tour de la Terre !}}$$
 >    2. *Distance moyenne entre dislocations* : $10^{15}$ lignes parallèles de $1\text{ m}$ traversent une section de $1\text{ m}^2$, soit $\sqrt{10^{15}}$ lignes par mètre selon chaque axe transverse :
->       $$d_{\text{moy}} = \frac{1}{\sqrt{\rho_d}} = \frac{1}{\sqrt{10^{15}}}\text{ m} = 10^{-7.5}\text{ m} \approx \mathbf{3.16 \times 10^{-8}\text{ m} \approx 31\text{ nm}}$$
+>       $$d_{\text{moy}} = \frac{1}{\sqrt{\rho_d}} = \frac{1}{\sqrt{10^{15}}}\text{ m} = 10^{-7.5}\text{ m} \approx \mathbf{3.16 \times 10^{-8}\text{ m} \approx 32\text{ nm}}$$
+>       *(Le corrigé officiel tronque à $31\text{ nm}$.)*
 >    3. *Nouvelle limite d'élasticité après écrouissage* :
 >       $$\Delta\sigma_y^{\text{ec}} = K_c G b \sqrt{\rho_d} = 1.25 \times (26 \times 10^9\text{ Pa}) \times (2.86 \times 10^{-10}\text{ m}) \times \sqrt{10^{15}}\text{ m}^{-1} \approx 2.94 \times 10^8\text{ Pa} = 294\text{ MPa}$$
 >       $$\sigma_y = \sigma_{y,0} + \Delta\sigma_y^{\text{ec}} = 30 + 294 = \mathbf{324\text{ MPa}}$$
@@ -192,53 +163,42 @@ tags:
 
 ---
 
-### Exercice 4 — Dimensionnement mécanique d'un paquet suspendu par deux fils de Nylon `[Série 6 Ex 5]`
-- [ ] Une masse $m = 100\text{ kg}$ est suspendue au point $A$ ($50\text{ cm}$ sous une poutre horizontale rigide) par deux fils cylindriques en nylon : le fil **$AB$** de diamètre $d_1 = 6\text{ mm}$ incliné à $60^\circ$ sous l'horizontale, et le fil **$AC$** de diamètre $d_2 = 5\text{ mm}$ incliné à $45^\circ$ sous l'horizontale (on néglige le poids propre des fils ; $g = 9.81\text{ m/s}^2$ ; pour le nylon : $E = 3\text{ GPa}$, $\nu = 0.35$, limite d'élasticité $\sigma_y = 45\text{ MPa}$).
+### Exercice 3 — Durcissement structural de l'Aluminium (Al pur vs Duralumin) `[Série 6 Ex 3]`
+- [ ] On compare ci-dessous les courbes de traction uniaxiale de l'**aluminium pur** et du **Duralumin** (alliage d'aluminium contenant $\approx 4\text{ wt\%}$ de cuivre, dont la micrographie après traitement thermique montre une matrice claire d'$\text{Al}$ parsemée de fins précipités sombres $\text{Al}_2\text{Cu}$).
 
-![[mse101_sc4_fils_nylon_enonce.png|400]]
+![[mse101_sc4_duralumin.png|540]]
 
-  a) En écrivant l'équilibre statique des forces au nœud $A$, calculer les tensions $F_1$ et $F_2$ dans les fils $AB$ et $AC$, puis les contraintes normales $\sigma_{AB}$ et $\sigma_{AC}$ qui s'exercent dans la section de chacun des deux fils.
-  b) Calculer l'allongement élastique $\Delta L_{AB}$ et $\Delta L_{AC}$ mesuré sur chacun des deux fils. *(Le coefficient de Poisson $\nu$ intervient-il ici ? À quoi servirait-il ?)*
-  c) Déterminer la **masse maximale $m_{\max}$** que cet assemblage peut soutenir sans qu'**aucun** des deux fils ne subisse de déformation plastique.
+  a) Lequel des deux matériaux présente la plus grande **ductilité** ?
+  b) Lequel possède la **limite d'élasticité $\sigma_y$** (et la résistance à la traction $\sigma_m$) la plus élevée ?
+  c) Lequel possède le plus grand **module de Young $E$** ? Justifier physiquement !
+  d) Citer et expliquer brièvement le principe physique commun des **4 mécanismes de durcissement** d'un alliage métallique.
 
 > [!tip]- Indice
-> Attention aux **rayons** vs **diamètres** pour l'aire circulaire : $S_i = \pi r_i^2 = \frac{\pi d_i^2}{4}$ ! À la question b), calcule d'abord la longueur initiale exacte de chaque fil oblique par trigonométrie : $L_{AB} = \frac{50\text{ cm}}{\sin 60^\circ}$ et $L_{AC} = \frac{50\text{ cm}}{\sin 45^\circ}$. À la question c), c'est le fil qui subit la **plus grande contrainte** ($\sigma_{AC} > \sigma_{AB}$) qui plastifiera le premier et limite $m_{\max}$ !
+> Regarde attentivement la **pente initiale à l'origine** des deux courbes de traction pour la question c) ! Et rappelle-toi : dans un métal, durcir ($\nearrow \sigma_y$) revient toujours à **gêner le mouvement des dislocations** !
 
-> [!success]- Correction détaillée — Exercice 4
-> a) **Équilibre statique en $A$ & contraintes normales** :
->
-> ![[mse101_sc4_fils_nylon_forces.png|240]]
->
->    En projetant $\vec{F}_1 + \vec{F}_2 + m\vec{g} = \vec{0}$ sur l'axe horizontal $Ox$ et l'axe vertical $Oy$ :
->    $$\begin{cases} -F_1\cos 60^\circ + F_2\cos 45^\circ = 0 \implies F_2 = F_1\dfrac{\cos 60^\circ}{\cos 45^\circ} \\[6pt] F_1\sin 60^\circ + F_2\sin 45^\circ = mg \end{cases}$$
->    Comme $\sin 45^\circ = \cos 45^\circ$, la substitution dans l'équation verticale se simplifie immédiatement en $F_1(\sin 60^\circ + \cos 60^\circ) = mg$ :
->    $$F_1 = \frac{100 \times 9.81}{\frac{\sqrt{3}}{2} + \frac{1}{2}} = \frac{981}{1.3660} \approx \mathbf{718.1\text{ N}}, \qquad F_2 = 718.1 \times \frac{0.5}{\sqrt{2}/2} = \frac{F_1}{\sqrt{2}} \approx \mathbf{507.8\text{ N}}$$
->    Avec les rayons $r_1 = 3\text{ mm}$ ($S_1 = 9\pi \approx 28.27\text{ mm}^2$) et $r_2 = 2.5\text{ mm}$ ($S_2 = 6.25\pi \approx 19.635\text{ mm}^2$) :
->    $$\sigma_{AB} = \frac{F_1}{\pi r_1^2} = \frac{718.1\text{ N}}{28.274\text{ mm}^2} \approx \mathbf{25.4\text{ MPa}}, \qquad \sigma_{AC} = \frac{F_2}{\pi r_2^2} = \frac{507.8\text{ N}}{19.635\text{ mm}^2} \approx \mathbf{25.9\text{ MPa}}$$
->    *(Tous deux sont bien $< \sigma_y = 45\text{ MPa}$ : régime purement élastique ! Remarquer que bien que $F_2 < F_1$, le fil $AC$ est plus fin et subit la **contrainte la plus élevée** $\sigma_{AC} = 25.9\text{ MPa}$ !)*
->
-> b) **Allongements élastiques des deux fils** ($E = 3\text{ GPa} = 3000\text{ MPa}$, hauteur $h = 50\text{ cm}$) :
->    Les longueurs initiales valent $L_{AB} = \dfrac{50\text{ cm}}{\sin 60^\circ} \approx 57.74\text{ cm}$ et $L_{AC} = \dfrac{50\text{ cm}}{\sin 45^\circ} \approx 70.71\text{ cm}$. Par la loi de Hooke $\Delta L = \varepsilon\,L = \dfrac{\sigma}{E}\,L$ :
->    $$\Delta L_{AB} = \frac{25.4}{3000} \times \frac{50\text{ cm}}{\sin 60^\circ} \approx \mathbf{0.49\text{ cm}}, \qquad \Delta L_{AC} = \frac{25.9}{3000} \times \frac{50\text{ cm}}{\sin 45^\circ} \approx \mathbf{0.61\text{ cm}}$$
->    *(Le coefficient de Poisson $\nu = 0.35$ n'intervient pas pour l'allongement longitudinal ; il servirait à calculer l'amincissement radial des fils $\Delta d_i / d_i = -\nu\,\varepsilon_i$.)*
->
-> c) **Masse maximale admissible sans plastification ($\sigma_i \le \sigma_y = 45\text{ MPa}$)** :
->    Les contraintes étant linéairement proportionnelles à la masse suspendue $m$ :
->    - Limite imposée par le fil $AB$ : $m_{\max,1} = 100\text{ kg} \times \dfrac{45}{25.40} = \dfrac{\sigma_y\,\pi r_1^2(\sin 60^\circ + \cos 60^\circ)}{g} \approx 177.2\text{ kg}$.
->    - Limite imposée par le fil $AC$ : $m_{\max,2} = 100\text{ kg} \times \dfrac{45}{25.86} = \dfrac{\sigma_y\,\pi r_2^2(\sin 60^\circ + \cos 60^\circ)}{g}\,\frac{\cos 45^\circ}{\cos 60^\circ} \approx \mathbf{174.0\text{ kg}}$.
->
->    Pour qu'**aucun** des deux fils ne plastifie, il faut retenir le maillon limitant (le plus petit des deux) : **$m_{\max} = \mathbf{174.0\text{ kg}}$** (au-delà, le fil $AC$ entre en déformation plastique).
+> [!success]- Correction détaillée — Exercice 3
+> a) **Plus grande ductilité** : l'**aluminium pur** (sa déformation plastique à la rupture $\varepsilon_r$ sur l'axe horizontal est nettement plus grande que celle du Duralumin).
+> b) **Plus haute limite d'élasticité $\sigma_y$** : le **Duralumin** (son domaine linéaire monte beaucoup plus haut en contrainte avant de plastifier, grâce aux précipités $\text{Al}_2\text{Cu}$ qui bloquent les dislocations).
+> c) **Module de Young $E$** : ils ont **quasiment le MÊME module de Young $E \approx 70\text{ GPa}$** (les deux courbes ont exactement la même pente initiale dans le domaine élastique !). En effet, $E$ dépend de la raideur des liaisons interatomiques $\text{Al}-\text{Al}$ majoritaires ($96\%$ d'$\text{Al}$), qui n'est pratiquement pas affectée par $4\%$ de $\text{Cu}$ ni par les précipités.
+> d) **Les 4 mécanismes de durcissement d'un métal** (tous reposent sur la création d'**obstacles au glissement des dislocations**, au prix généralement d'une baisse de ductilité — sauf l'affinement des grains !) :
+>    1. **Durcissement par écrouissage (déformation plastique à froid)** : multiplication de la densité de dislocations $\rho_d$ qui s'enchevêtrent et se bloquent mutuellement ($\Delta\sigma_y \propto G b \sqrt{\rho_d}$).
+>    2. **Durcissement par solution solide** (interstitielle ou substitutionnelle) : les atomes étrangers de taille/module différents créent un champ de distorsion élastique local qui freine les dislocations ($\Delta\sigma_y \propto \sqrt{C}$).
+>    3. **Durcissement par précipitation (structural)** *(cas principal du Duralumin avec $\text{Al}_2\text{Cu}$ !)* : de fins précipités d'une seconde phase obligent les dislocations à les cisailler ou à les contourner par courbure d'Orowan ($\Delta\sigma_y \propto 1/\lambda$, où $\lambda$ est l'espacement entre précipités).
+>    4. **Durcissement par affinement de la taille des grains (loi de Hall-Petch)** : les joints de grains stoppent les dislocations (changement d'orientation cristalline), occasionnant des empilements : $\sigma_y = \sigma_0 + k_y\,d^{-1/2}$ *(seul mécanisme qui améliore simultanément $\sigma_y$ ET la ténacité $K_{Ic}$ !)*
 
-> [!abstract]- Théorie brute (Rappel de cours) — Méthodologie de Dimensionnement Élastique des Structures à Barres / Câbles
-> Pour tout système mécanique formé de barres ou câbles en traction uniaxiale soutenant une charge extérieure :
-> 1. **Statique (Mécanique rigide)** : isoler le nœud de liaison et projeter l'équilibre vectoriel $\sum \vec{F}_{\text{ext}} = \vec{0}$ sur deux axes orthogonaux $(Ox, Oy)$ pour exprimer chaque effort interne $F_i$ en fonction de la charge $mg$.
-> 2. **Passage Effort $\to$ Contrainte interne** : diviser chaque force axiale par l'aire droite initiale de l'élément correspondant : $\sigma_i = \dfrac{F_i}{S_i}$ (pour un cylindre de diamètre $d_i$ : $S_i = \dfrac{\pi d_i^2}{4}$). *Attention : ce n'est pas forcément le câble supportant la plus grande force $F_i$ qui subit la plus grande contrainte $\sigma_i$ si les sections diffèrent !*
-> 3. **Déformation & Déplacement élastique** (valide ssi $\sigma_i \le \sigma_y$ partout) : $\varepsilon_i = \dfrac{\sigma_i}{E_i} \implies \Delta L_i = \dfrac{F_i L_i}{E_i S_i}$.
-> 4. **Critère de non-plastification (dimensionnement au maillon faible)** : imposer $\max_i(\sigma_i) \le \dfrac{\sigma_y}{s}$ (où $s \ge 1$ est le coefficient de sécurité ; ici $s = 1$), ce qui revient à calculer la charge critique $m_{\max,i}$ de chaque élément et à retenir **$\min_i(m_{\max,i})$**.
+> [!abstract]- Théorie brute (Rappel de cours) — Les 4 Mécanismes de Durcissement Métallurgique & Dureté
+> | Mécanisme de durcissement | Obstacle créé contre les dislocations | Loi quantitative | Effet sur ductilité / ténacité $K_{Ic}$ |
+> | :--- | :--- | :---: | :--- |
+> | **1. Écrouissage** (laminage/étirage à froid) | Forêt d'autres dislocations ($\rho_d \nearrow$) | $\Delta\sigma_y^{\text{ec}} = K_c G b \sqrt{\rho_d}$ | Ductilité $\searrow$, $K_{Ic} \searrow$ (restauré par recuit) |
+> | **2. Solution solide** (alliage monophasé) | Champ de contrainte d'atomes solutés ($C$) | $\Delta\sigma_y^{\text{SS}} \propto \sqrt{C}$ | Ductilité $\searrow$, $K_{Ic} \searrow$ |
+> | **3. Précipitation** (biphasé, ex. $\text{Al}_2\text{Cu}$) | Particules finement dispersées (espacement $\lambda$) | $\Delta\sigma_y^{\text{préc}} \propto \dfrac{G b}{\lambda}$ | Ductilité $\searrow$ (attention au sur-vieillissement si $\lambda \nearrow$) |
+> | **4. Affinement des grains** (taille $d \searrow$) | Joints de grains (barrières cristallographiques) | $\sigma_y = \sigma_0 + \dfrac{k_y}{\sqrt{d}}$ *(Hall-Petch)* | **$\sigma_y \nearrow$ ET $K_{Ic} \nearrow$ simultanément !** |
+>
+> *Lien avec l'essai de dureté Vickers ($HV$)* : la dureté mesure la résistance à la pénétration plastique locale : $H_{\text{[MPa]}} \approx 10 \times HV \approx 3\,\sigma_y$ (elle ne mesure **pas** $E$ !).
 
 ---
 
-### Exercice 5 — Vrai / Faux & Le lit de clous du Fakir `[Série 6 Ex 1]`
+### Exercice 4 — Vrai / Faux & Le lit de clous du Fakir `[Série 6 Ex 1]`
 - [ ] Indiquer si chaque affirmation est **Vraie** ou **Fausse** et justifier brièvement :
   a) Plus un matériau est ductile, plus sa déformation résiduelle après rupture est grande.
   b) Dans un métal, la limite d'élasticité $\sigma_y$ est contrôlée par le mouvement des défauts (dislocations), tandis que le module de Young $E$ ne dépend que de la raideur des liaisons interatomiques.
@@ -251,7 +211,7 @@ tags:
 > [!tip]- Indice
 > Pour g), additionne l'aire totale de contact des $1000$ clous en $\text{mm}^2$ et divise directement le poids en $\text{N}$ par cette aire en $\text{mm}^2$ pour obtenir la contrainte en $\text{MPa}$ !
 
-> [!success]- Correction détaillée — Exercice 5
+> [!success]- Correction détaillée — Exercice 4
 > - **a) VRAI.** Par définition, la ductilité mesure la capacité d'un matériau à se déformer plastiquement avant de rompre (allongement rémanent à rupture $\varepsilon_{p,r}\%$).
 > - **b) VRAI.** C'est la distinction physique fondamentale du cours : $E \leftrightarrow$ courbure $U''(r_0)$ des liaisons atomiques (insensible à la microstructure) ; $\sigma_y \leftrightarrow$ mobilité / blocage des dislocations (extrêmement sensible à la microstructure !).
 > - **c) FAUX.** Même en régime plastique, les liaisons atomiques sont étirées élastiquement de $\varepsilon_{\text{el}} = \sigma/E$ : au relâchement de la charge, **la part d'énergie élastique $\frac{\sigma^2}{2E}$ est toujours restituée** (retour élastique / *springback* en mise en forme des tôles !).

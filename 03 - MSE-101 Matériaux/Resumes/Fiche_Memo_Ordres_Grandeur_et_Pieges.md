@@ -14,7 +14,7 @@ tags:
 ---
 
 > [!note] Navigation
-> [[README|Accueil]] · [[_MOC - MSE-101 Matériaux|MOC MSE-101]] · [[Resume_Complet_S1-S8|Cours complet S1–S8]] · [[Serie_Condensee_1_Thermochimie_Atomistique_Liaisons|Série Condensée 1]] · [[Serie_Condensee_4_Elasticite_Traction_Dislocations_Durcissement|Série Condensée 4]]
+> [[README|Accueil]] · [[_MOC - MSE-101 Matériaux|MOC MSE-101]] · [[Resume_Complet_S1-S8|Cours complet S1–S8]] · [[Serie_Mat_1_Atomes_Reactions|Séries par module]]
 
 # Fiche Mémo MSE-101 : Conversions, Comparatifs & Pièges d'Examen
 

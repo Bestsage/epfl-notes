@@ -6,7 +6,7 @@ instructor: "Dr. Aline Zanardini"
 semester: "BA1 — Automne 2026"
 weeks: "2-3"
 type: "exercices"
-status: "a-reviser"
+status: "fait"
 tags:
   - epfl/ba1
   - epfl/math-111
@@ -34,7 +34,7 @@ tags:
 
 > [!success]- Correction détaillée — Exercice 1
 > a) $\operatorname{RREF}\begin{pmatrix} 1 & 1 & 0 \\ 2 & 0 & 1 \\ 1 & 0 & 0 \end{pmatrix} = I_3$. Un pivot dans chaque colonne et chaque ligne $\implies$ **linéairement indépendants** ET **engendrent $\mathbb{R}^3$**.
-> b) On remarque immédiatement $\mathbf{v}_2 = -\mathbf{v}_1$, donc ils sont **linéairement dépendants**. Comme il y a au plus 2 pivots dans une matrice $3\times 3$, ils **n'engendrent pas $\mathbb{R}^3$** (ils engendrent un plan).
+> b) On remarque immédiatement $\mathbf{v}_2 = -\mathbf{v}_1$, donc ils sont **linéairement dépendants**. La matrice $3\times 3$ formée de ces colonnes n'a donc que 2 pivots (il en faudrait 3) : ils **n'engendrent pas $\mathbb{R}^3$** (ils engendrent un plan).
 > c) 3 vecteurs dans $\mathbb{R}^2$ ($3 > 2$) $\implies$ automatiquement **linéairement dépendants**. Cependant $\mathbf{v}_1$ et $\mathbf{v}_2$ ne sont pas colinéaires ($\operatorname{RREF} = \begin{pmatrix} 1 & 0 & 19/2 \\ 0 & 1 & -5/2 \end{pmatrix}$, un pivot dans chaque ligne) $\implies$ ils **engendrent $\mathbb{R}^2$**.
 
 ---

@@ -1,28 +1,37 @@
 ---
-title: "Série Condensée 2 — Cristallographie, Défauts, Indices de Miller & Diffraction RX"
+title: "Module 3 — Cristaux : réseaux, Miller, sites, diffraction"
 course: "MSE-101"
 course_name: "Matériaux : De la chimie aux propriétés"
 instructor: "Prof. Véronique Michaud"
 semester: "BA1 — Automne 2026"
-weeks: "3"
+weeks: "4-5"
 type: "exercices"
-status: "a-reviser"
+status: "a-faire"
 tags:
   - epfl/ba1
   - epfl/mse-101
   - type/exercices
-  - theme/cristallographie
-  - theme/indices-miller
-  - theme/diffraction-rx
 ---
 
 > [!note] Navigation
-> [[README|Accueil]] · [[_MOC - MSE-101 Matériaux|MOC MSE-101]] · [[Resume_Complet_S1-S8|Cours complet S1–S8]] · [[Fiche_Memo_Ordres_Grandeur_et_Pieges|Fiche Mémo]] · [[Serie_Condensee_1_Thermochimie_Atomistique_Liaisons|← Série Condensée 1]] · [[Serie_Condensee_3_Allotropie_Interstices_Ceramiques_Polymeres_Ashby|Série Condensée 3 →]]
+> [[README|Accueil]] · [[_MOC - MSE-101 Matériaux|MOC]] · [[Fiche_Memo_Ordres_Grandeur_et_Pieges|Fiche Mémo]] · [[Serie_Mat_2_Liaisons|← Module 2]] · [[Serie_Mat_4_Polymeres_Elasticite|Module 4 →]]
 
-# Série Condensée 2 — Cristallographie, Défauts, Indices de Miller & Diffraction RX
+# Module 3 — Cristaux : réseaux, Miller, sites, diffraction
 
-> [!info] Couverture & Sélection (Série 4 complète)
-> - **Inclus (5 exercices complets)** : `Série 4` Ex 1, 2, 3, 4, 5 — l'intégralité de la Série 4 est conservée et enrichie car chacun des 5 exercices couvre une compétence incontournable d'examen (réseaux/motifs & piège $\text{CsCl}$, défauts ponctuels, indices de Miller $[uvw]/(hkl)$, calculs de densité/compacité CFC et indexation d'un spectre de diffraction des rayons X par la loi de Bragg).
+**S'appuie sur :** le module 2 (liaisons).
+
+| Ex | Sujet | Niveau |
+| :-: | :--- | :---: |
+| 1 | Réseaux 2D/3D, Motifs & Défauts ponctuels | Rapide |
+| 2 | Cristallographie quantitative du Nickel CFC : densité, plans $\{111\}$ & compacité | À fond |
+| 3 | Polymorphisme du Fer & Sites interstitiels du Carbone dans les aciers | À fond |
+| 4 | Indices de Miller des directions $[uvw]$ et des plans $(hkl)$ | À fond |
+| 5 | Diffraction des Rayons X (Loi de Bragg & Indexation d'une poudre de Cuivre CFC) | À fond |
+| 6 | Structure cristalline d'une céramique pérovskite ($\text{BaTiO}_3$) | Rapide |
+| 7 | Vrai / Faux : Viscosité, Cristallin vs Amorphe, Réseaux de Bravais & Diffraction | Rapide |
+
+> [!tip] Niveaux
+> **À fond** : résoudre en entier. **Rapide** : poser la méthode et les équations, puis comparer au corrigé. **Bonus** : seulement s'il reste du temps.
 
 ---
 
@@ -81,60 +90,7 @@ tags:
 
 ---
 
-### Exercice 2 — Indices de Miller des directions $[uvw]$ et des plans $(hkl)$ `[Série 4 Ex 3]`
-- [ ] Dans une maille cubique d'axes $(\vec{a}, \vec{b}, \vec{c})$ (avec $\vec{a}$ vers l'avant, $\vec{b}$ vers la droite, $\vec{c}$ vers le haut) :
-  a) Dessiner les directions cristallographiques **$[101]$**, **$[1\bar{1}0]$** et **$[1\bar{1}2]$**, ainsi que les plans **$(100)$**, **$(10\bar{1})$** et **$(11\bar{1})$**.
-  b) Déterminer les indices de Miller des trois directions notées **1**, **2** et **3** dans le cube ci-dessous. Calculer l'angle entre les directions **1** et **3**, et déterminer à quel plan $(hkl)$ appartiennent simultanément les directions **1** et **3**.
-
-![[mse101_sc2_miller_directions_enonce.png|240]]
-
-  c) Déterminer les indices de Miller $(hkl)$ des deux plans représentés en rouge ci-dessous :
-
-![[mse101_sc2_miller_plans_enonce.png|420]]
-
-> [!tip]- Indice
-> - **Direction $[uvw]$** : vecteur $\vec{v} = (\text{Arrivée} - \text{Départ})$ ramené aux plus petits entiers premiers entre eux (signe négatif noté avec une barre $\bar{u}$).
-> - **Plan $(hkl)$** : si le plan passe par l'origine $(0,0,0)$, **décale d'abord l'origine** sur un autre sommet du cube ! Puis lis les intersections $(x_0, y_0, z_0)$ avec les 3 axes ($\infty$ si parallèle à un axe), prends les **inverses** $(1/x_0, 1/y_0, 1/z_0)$ et réduis au plus petit dénominateur entier commun !
-
-> [!success]- Correction détaillée — Exercice 2
-> a) **Tracé des directions $[101], [1\bar{1}0], [1\bar{1}2]$ et des plans $(100), (10\bar{1}), (11\bar{1})$** :
->    - Pour $[1\bar{1}0]$ : décaler le départ en $(0, 1, 0)$ pour arriver en $(1, 0, 0)$ en restant dans le cube ; pour $[1\bar{1}2]$ : partir de $(0, 1, 0)$ vers $(\frac{1}{2}, \frac{1}{2}, 1)$ au centre de la face supérieure ($\Delta = (\frac{1}{2}, -\frac{1}{2}, 1) \propto [1\bar{1}2]$).
->    - Pour $(100)$ : intersections $(1, \infty, \infty)$ (face avant). Pour $(10\bar{1})$ : en plaçant l'origine au sommet haut-arrière-gauche $(0,0,1)$, intersections $(1, \infty, -1)$. Pour $(11\bar{1})$ : origine en $(0,0,1)$, intersections $(1, 1, -1)$.
->
-> ![[mse101_sc2_miller_dessin_corrige.png|500]]
->
-> b) **Lecture des directions 1, 2 et 3, angle et plan les contenant** :
->    - **Direction 1** : part de $(0, 0, 1)$ et arrive au centre de la face du bas $(\frac{1}{2}, \frac{1}{2}, 0) \implies \vec{d}_1 = (\frac{1}{2}, \frac{1}{2}, -1) \longrightarrow \mathbf{[11\bar{2}]}$.
->    - **Direction 2** : part de $(0, 0, 0)$ vers le sommet opposé $(1, 1, 1) \longrightarrow \mathbf{[111]}$.
->    - **Direction 3** : part de $a = (1, 0, 0)$ vers $b = (0, 1, 0) \implies \vec{d}_3 = (-1, 1, 0) \longrightarrow \mathbf{[\bar{1}10]}$.
->    - *Angle entre 1 et 3* : dans le système cubique (base orthogonale de même norme $a$), le produit scalaire vaut :
->      $$\vec{u}_1 \cdot \vec{u}_3 = 1(-1) + 1(1) + (-2)(0) = 0 \implies \text{les directions 1 et 3 sont \textbf{perpendiculaires} } (\mathbf{90^\circ}) !$$
->    - *Plan contenant 1 et 3* : sa normale est donnée par le produit vectoriel $(1, 1, -2) \wedge (-1, 1, 0) = (2, 2, 2) \propto (1, 1, 1)$ (on vérifie : $1(1) + 1(1) + 1(-2) = 0$ et $1(-1) + 1(1) + 1(0) = 0$). Elles appartiennent au **plan $(111)$**.
->
-> c) **Indices de Miller des deux plans rouges** :
->    - **Cube de gauche** : le plan passe par les sommets et mi-arêtes $(0,0,0)$, $(1, 0, \frac{1}{2})$ et $(0, 1, \frac{1}{2})$. Comme il passe par l'origine, on la décale en $(0,0,1)$ : il coupe alors $\vec{a}$ en $2$, $\vec{b}$ en $2$ et $\vec{c}$ en $-1$. Les inverses valent $(\frac{1}{2}, \frac{1}{2}, -1) \longrightarrow \mathbf{(11\bar{2})}$.
->    - **Cube de droite** : le plan est vertical (parallèle à $\vec{c} \implies z_0 = \infty$) et coupe $\vec{a}$ en $1$ et $\vec{b}$ en $1$. Les inverses valent $\left(\frac{1}{1}, \frac{1}{1}, \frac{1}{\infty}\right) = (1, 1, 0) \longrightarrow \mathbf{(110)}$.
->
-> ![[mse101_sc2_miller_plans_corrige.png|440]]
-
-> [!abstract]- Théorie brute (Rappel de cours) — Notations et Relations Géométriques des Indices de Miller (Système Cubique)
-> - **Conventions typographiques strictes (à ne jamais confondre !)** :
->   - **$[uvw]$** *(crochets)* : une **direction** particulière ; **$\langle uvw \rangle$** *(chevrons)* : **famille** de toutes les directions cristallographiquement équivalentes par symétrie du cube (ex. $\langle 100 \rangle = \{[100], [010], [001], [\bar{1}00], [0\bar{1}0], [00\bar{1}]\}$).
->   - **$(hkl)$** *(parenthèses)* : une **famille de plans parallèles** équidistants ; **$\{hkl\}$** *(accolades)* : **ensemble des familles de plans** équivalentes par symétrie du cube (attention : $(hkl)$ et $(\bar{h}\bar{k}\bar{l})$ désignent **exactement le même plan parallèle**, avec simplement sa normale opposée !).
-> - **Algorithme en 4 étapes pour trouver $(hkl)$ d'un plan** :
->   1. Si le plan passe par l'origine $O$, **translater l'origine** sur un autre nœud du cube non situé dans le plan (ou prendre un plan parallèle voisin).
->   2. Lire les intersections algébriques $(x_0, y_0, z_0)$ avec les axes $(\vec{a}, \vec{b}, \vec{c})$ en fractions de paramètre de maille ($\infty$ si le plan est parallèle à l'axe).
->   3. Prendre les **inverses** : $\left(\frac{1}{x_0},\; \frac{1}{y_0},\; \frac{1}{z_0}\right)$ (avec $\frac{1}{\infty} = 0$).
->   4. Multiplier par le plus petit entier positif éliminant les fractions (sans facteur commun, ou garder l'ordre de diffraction pour RX) et noter les signes moins par une barre au-dessus : $(hkl)$.
-> - **Propriétés exclusives au système CUBIQUE ($a = b = c$, $\alpha = \beta = \gamma = 90^\circ$)** :
->   - La direction **$[hkl]$ est toujours orthogonale au plan $(hkl)$** de mêmes indices !
->   - Une direction $[uvw]$ appartient au plan $(hkl)$ (est parallèle au plan) $\iff hu + kv + lw = 0$.
->   - Angle $\phi$ entre deux directions $[u_1 v_1 w_1]$ et $[u_2 v_2 w_2]$ (ou entre deux plans $(h_1 k_1 l_1)$ et $(h_2 k_2 l_2)$) :
->     $$\cos\phi = \frac{h_1 h_2 + k_1 k_2 + l_1 l_2}{\sqrt{h_1^2 + k_1^2 + l_1^2}\,\sqrt{h_2^2 + k_2^2 + l_2^2}}$$
-
----
-
-### Exercice 3 — Cristallographie quantitative du Nickel CFC : densité, plans $\{111\}$ & compacité `[Série 4 Ex 4]`
+### Exercice 2 — Cristallographie quantitative du Nickel CFC : densité, plans $\{111\}$ & compacité `[Série 4 Ex 4]`
 - [ ] Le nickel ($\text{Ni}$) cristallise dans une structure **cubique à faces centrées (CFC)** de paramètre de maille $a_0 = 352.4\text{ pm}$ et de masse molaire $M_A = 58.7\text{ g/mol}$ ($N_A = 6.022 \times 10^{23}\text{ mol}^{-1}$).
   a) Calculer la masse volumique théorique $\rho$ du nickel (en $\text{kg/m}^3$ et en $\text{g/cm}^3$).
   b) Combien existe-t-il de plans **non-parallèles** dans la famille $\{111\}$ d'un cristal cubique ? Les lister explicitement.
@@ -144,7 +100,7 @@ tags:
 > [!tip]- Indice
 > Attention aux unités en a) : $1\text{ pm} = 10^{-12}\text{ m} = 10^{-10}\text{ cm}$, et il y a $N = 4$ atomes en propre dans une maille CFC ! En b), n'oublie pas que multiplier les trois indices par $-1$ donne un plan **parallèle** : $(111) \parallel (\bar{1}\bar{1}\bar{1})$.
 
-> [!success]- Correction détaillée — Exercice 3
+> [!success]- Correction détaillée — Exercice 2
 > a) **Masse volumique théorique du Nickel CFC** :
 >    Une maille CFC contient $N = 8 \times \frac{1}{8} + 6 \times \frac{1}{2} = 4$ atomes en propre, de masse totale $m_{\text{maille}} = \dfrac{4\,M_A}{N_A}$, dans un volume $V_{\text{maille}} = a_0^3$ :
 >    $$\rho = \frac{N \cdot M_A}{N_A \cdot a_0^3} = \frac{4 \times 58.7 \times 10^{-3}\text{ kg/mol}}{6.022 \times 10^{23}\text{ mol}^{-1} \times (352.4 \times 10^{-12}\text{ m})^3} = \frac{3.899 \times 10^{-25}}{4.376 \times 10^{-29}} \approx \mathbf{8.91 \times 10^3\text{ kg/m}^3 = 8.91\text{ g/cm}^3}$$
@@ -182,7 +138,110 @@ tags:
 
 ---
 
-### Exercice 4 — Diffraction des Rayons X (Loi de Bragg & Indexation d'une poudre de Cuivre CFC) `[Série 4 Ex 5]`
+### Exercice 3 — Polymorphisme du Fer & Sites interstitiels du Carbone dans les aciers `[Série 5 Ex 2]`
+- [ ] a) À $912^\circ\text{C}$, le fer subit une transformation allotropique en phase solide : il passe de la **ferrite $\text{Fe}_\alpha$** (réseau **CC**, stable à $T < 912^\circ\text{C}$, rayon atomique $r_{\text{CC}} = 0.124\text{ nm}$) à l'**austénite $\text{Fe}_\gamma$** (réseau **CFC**, stable à $T > 912^\circ\text{C}$, rayon atomique $r_{\text{CFC}} = 0.127\text{ nm}$). Avec $M_{\text{Fe}} = 56\text{ g/mol}$, calculer les masses volumiques $\rho_{\text{CC}}$ et $\rho_{\text{CFC}}$ ainsi que la variation relative de densité $\frac{\Delta\rho}{\rho}$ lors de cette transition.
+- [ ] b) Dans les aciers, le carbone ($r_{\text{C}} \approx 0.077\text{ nm}$) s'insère dans les **sites interstitiels** du fer. À l'aide de la maille CFC ci-dessous (attention : les sphères dessinées ne sont pas à l'échelle de contact), calculer le rayon maximal $r_{i,\text{octa}}^{\text{CFC}}$ d'une sphère pouvant s'insérer sans distorsion dans le **site octaédrique** au centre d'une maille CFC du fer ($r_{\text{CFC}} = 0.127\text{ nm}$).
+
+![[mse101_sc3_site_octa_enonce.png|240]]
+
+- [ ] c) Dans la structure **CC** du fer, le plus grand site interstitiel est le **site tétraédrique** (situé par exemple en $(0, \frac{1}{2}, \frac{1}{4})$ sur une face), qui accepte une sphère de rayon maximal $r_{i,\text{tétra}}^{\text{CC}} = 0.036\text{ nm}$. Démontrer géométriquement cette valeur à partir de $r_{\text{CC}} = 0.124\text{ nm}$, et en déduire dans quelle phase ($\text{Fe}_\alpha$ CC ou $\text{Fe}_\gamma$ CFC) le carbone est beaucoup plus soluble !
+
+> [!tip]- Indice
+> - En **CFC**, coupe la maille par le plan médian $(020)$ (à mi-hauteur) : les 4 atomes des faces forment un carré de côté $\frac{a_{\text{CFC}}}{\sqrt{2}} = 2r_{\text{CFC}}$ et l'arête $a_{\text{CFC}}$ contient $2r_{\text{CFC}} + 2r_i$ !
+> - En **CC**, place l'interstice en $(0, \frac{1}{2}, \frac{1}{4})$ sur une face $(100)$ : sa distance aux deux sommets $(0,0,0), (0,1,0)$ et aux deux centres de mailles $(\pm\frac{1}{2}, \frac{1}{2}, \frac{1}{2})$ vaut $r_{\text{CC}} + r_i = \sqrt{(\frac{a}{2})^2 + (\frac{a}{4})^2} = \frac{\sqrt{5}}{4}a_{\text{CC}}$ !
+
+> [!success]- Correction détaillée — Exercice 3
+> a) **Masses volumiques & saut de densité à $912^\circ\text{C}$** :
+>    - **Ferrite CC** ($N = 2$, contact sur la grande diagonale $4r_{\text{CC}} = \sqrt{3}\,a_{\text{CC}} \implies a_{\text{CC}} = \frac{4}{\sqrt{3}}\times 0.124 \approx 0.2864\text{ nm}$, $V_{\text{CC}} = a_{\text{CC}}^3 \approx 0.0235\text{ nm}^3 = 2.35 \times 10^{-29}\text{ m}^3$ — ou $0.023\text{ nm}^3$ arrondi) :
+>      $$\rho_{\text{CC}} = \frac{2 \times 56 \times 10^{-3}}{6.022 \times 10^{23} \times 0.0235 \times 10^{-27}} \approx \mathbf{7916\text{ kg/m}^3}$$
+>    - **Austénite CFC** ($N = 4$, contact sur la diagonale de face $4r_{\text{CFC}} = \sqrt{2}\,a_{\text{CFC}} \implies a_{\text{CFC}} = 2\sqrt{2}\times 0.127 \approx 0.3592\text{ nm}$, $V_{\text{CFC}} = a_{\text{CFC}}^3 \approx 0.04635\text{ nm}^3$) :
+>      $$\rho_{\text{CFC}} = \frac{4 \times 56 \times 10^{-3}}{6.022 \times 10^{23} \times 0.04635 \times 10^{-27}} \approx \mathbf{8036\text{ kg/m}^3}$$
+>    - **Variation relative de densité** :
+>      $$\text{De CC vers CFC (chauffage) : } \frac{\rho_{\text{CFC}} - \rho_{\text{CC}}}{\rho_{\text{CC}}} \approx \mathbf{+1.5\%} \qquad \left(\text{de CFC vers CC au refroidissement : } \mathbf{-1.5\%}\right)$$
+>      *(En chauffant au-delà de $912^\circ\text{C}$, le fer se **contracte** car il passe de $68\%$ à $74\%$ de compacité ! Inversement, la trempe $\text{CFC} \to \text{CC/martensite}$ provoque une expansion volumique qui peut fissurer les pièces !)*
+>      *(Sans arrondis intermédiaires, on trouve $+1.3\%$ ; le $1.5\%$ du corrigé officiel vient des arrondis sur les volumes.)*
+>
+> b) **Rayon du site octaédrique dans le Fer CFC** :
+>    Dans le plan médian $(200)$ passant par le centre $(\frac{1}{2}, \frac{1}{2}, \frac{1}{2})$ du cube CFC, l'atome interstitiel est aligné le long d'une direction $\langle 100 \rangle$ de longueur $a_{\text{CFC}}$ entre deux atomes de centres de faces opposées :
+>    $$2 r_{\text{CFC}} + 2 r_{i,\text{octa}}^{\text{CFC}} = a_{\text{CFC}} = 2\sqrt{2}\,r_{\text{CFC}} \implies r_{i,\text{octa}}^{\text{CFC}} = \big(\sqrt{2} - 1\big)r_{\text{CFC}} \approx 0.414 \times 0.127 = \mathbf{0.0526\text{ nm} \approx 0.053\text{ nm}}$$
+>
+> c) **Rayon du site tétraédrique CC & Solubilité du Carbone** :
+>    - Pour le site tétraédrique en $(0, \frac{1}{2}, \frac{1}{4})$ d'une face $(100)$ du réseau CC ($a_{\text{CC}} = \frac{4}{\sqrt{3}}r_{\text{CC}}$), la distance au sommet $(0, 0, 0)$ (ainsi qu'au centre $(\frac{1}{2}, \frac{1}{2}, \frac{1}{2})$) vaut par Pythagore :
+>      $$r_{\text{CC}} + r_{i,\text{tétra}}^{\text{CC}} = \sqrt{\left(\frac{a_{\text{CC}}}{2}\right)^2 + \left(\frac{a_{\text{CC}}}{4}\right)^2} = \frac{\sqrt{5}}{4}\,a_{\text{CC}} = \sqrt{\frac{5}{3}}\,r_{\text{CC}}$$
+>      $$\implies r_{i,\text{tétra}}^{\text{CC}} = \left(\sqrt{\frac{5}{3}} - 1\right)r_{\text{CC}} \approx 0.291 \times 0.124 = \mathbf{0.036\text{ nm}}$$
+>    - **Conséquence métallurgique majeure** : bien que la maille CFC soit globalement plus compacte ($74\%$) que la maille CC ($68\%$), ses interstices sont moins nombreux mais **nettement plus grands** ($0.053\text{ nm} > 0.036\text{ nm}$). Même si $r_{\text{C}} = 0.077\text{ nm}$ déforme toujours un peu le réseau, **la solubilité du carbone est près de 100 fois plus élevée dans l'austénite CFC** ($\sim 2.1\text{ wt\%}$ max) que dans la ferrite CC ($\sim 0.022\text{ wt\%}$ max à $727^\circ\text{C}$) !
+>
+> ![[mse101_sc3_sites_interstitiels_corrige.png|680]]
+
+> [!abstract]- Théorie brute (Rappel de cours) — Allotropie & Géométrie des Sites Interstitiels (CFC vs CC)
+> - **Polymorphisme / Allotropie** : faculté d'un corps pur solide (ex. $\text{Fe}, \text{Ti}, \text{C}, \text{ZrO}_2$) d'adopter différentes structures cristallines selon la température $T$ et la pression $P$.
+> - **Tableau récapitulatif des sites interstitiels dans les métaux CFC et CC (rayon des atomes hôtes $= R$)** :
+>
+> | Réseau | Type de site | Coordinence du site | Positions types dans la maille | Nb de sites / maille | Rayon maximal $r_i / R$ |
+> | :--- | :--- | :---: | :--- | :---: | :---: |
+> | **CFC** ($N=4$, $a=2\sqrt{2}R$) | **Octaédrique** | $6$ | Centre $(\frac{1}{2},\frac{1}{2},\frac{1}{2})$ + milieux des 12 arêtes | $1 + \frac{12}{4} = \mathbf{4}$ | $\sqrt{2} - 1 \approx \mathbf{0.414\,R}$ |
+> | **CFC** ($N=4$, $a=2\sqrt{2}R$) | **Tétraédrique** | $4$ | Centres des 8 petits huitièmes de cube $(\frac{1}{4},\frac{1}{4},\frac{1}{4})$ | $\mathbf{8}$ | $\sqrt{\frac{3}{2}} - 1 \approx \mathbf{0.225\,R}$ |
+> | **CC** ($N=2$, $a=\frac{4}{\sqrt{3}}R$) | **Tétraédrique** | $4$ | $4$ par face, ex. $(0, \frac{1}{2}, \frac{1}{4})$ | $6 \times \frac{4}{2} = \mathbf{12}$ | $\sqrt{\frac{5}{3}} - 1 \approx \mathbf{0.291\,R}$ |
+> | **CC** ($N=2$, $a=\frac{4}{\sqrt{3}}R$) | **Octaédrique** *(irrégulier)* | $6$ | Centres des 6 faces + milieux des 12 arêtes | $\frac{6}{2} + \frac{12}{4} = \mathbf{6}$ | $\sqrt{\frac{4}{3}} - 1 \approx \mathbf{0.155\,R}$ |
+>
+> *À retenir absolument* : dans le CFC le plus grand site est **octaédrique ($0.414\,R$)**, tandis que dans le CC le plus grand site est **tétraédrique ($0.291\,R$)** (les deux restent plus petits que $0.414\,R$, d'où la très faible solubilité du carbone dans la ferrite $\text{Fe}_\alpha$ CC !).
+
+---
+
+### Exercice 4 — Indices de Miller des directions $[uvw]$ et des plans $(hkl)$ `[Série 4 Ex 3]`
+- [ ] Dans une maille cubique d'axes $(\vec{a}, \vec{b}, \vec{c})$ (avec $\vec{a}$ vers l'avant, $\vec{b}$ vers la droite, $\vec{c}$ vers le haut) :
+  a) Dessiner les directions cristallographiques **$[101]$**, **$[1\bar{1}0]$** et **$[1\bar{1}2]$**, ainsi que les plans **$(100)$**, **$(10\bar{1})$** et **$(11\bar{1})$**.
+  b) Déterminer les indices de Miller des trois directions notées **1**, **2** et **3** dans le cube ci-dessous. Calculer l'angle entre les directions **1** et **3**, et déterminer à quel plan $(hkl)$ appartiennent simultanément les directions **1** et **3**.
+
+![[mse101_sc2_miller_directions_enonce.png|240]]
+
+  c) Déterminer les indices de Miller $(hkl)$ des deux plans représentés en rouge ci-dessous :
+
+![[mse101_sc2_miller_plans_enonce.png|420]]
+
+> [!tip]- Indice
+> - **Direction $[uvw]$** : vecteur $\vec{v} = (\text{Arrivée} - \text{Départ})$ ramené aux plus petits entiers premiers entre eux (signe négatif noté avec une barre $\bar{u}$).
+> - **Plan $(hkl)$** : si le plan passe par l'origine $(0,0,0)$, **décale d'abord l'origine** sur un autre sommet du cube ! Puis lis les intersections $(x_0, y_0, z_0)$ avec les 3 axes ($\infty$ si parallèle à un axe), prends les **inverses** $(1/x_0, 1/y_0, 1/z_0)$ et réduis au plus petit dénominateur entier commun !
+
+> [!success]- Correction détaillée — Exercice 4
+> a) **Tracé des directions $[101], [1\bar{1}0], [1\bar{1}2]$ et des plans $(100), (10\bar{1}), (11\bar{1})$** :
+>    - Pour $[1\bar{1}0]$ : décaler le départ en $(0, 1, 0)$ pour arriver en $(1, 0, 0)$ en restant dans le cube ; pour $[1\bar{1}2]$ : partir de $(0, 1, 0)$ vers $(\frac{1}{2}, \frac{1}{2}, 1)$ au centre de la face supérieure ($\Delta = (\frac{1}{2}, -\frac{1}{2}, 1) \propto [1\bar{1}2]$).
+>    - Pour $(100)$ : intersections $(1, \infty, \infty)$ (face avant). Pour $(10\bar{1})$ : en plaçant l'origine au sommet haut-arrière-gauche $(0,0,1)$, intersections $(1, \infty, -1)$. Pour $(11\bar{1})$ : origine en $(0,0,1)$, intersections $(1, 1, -1)$.
+>
+> ![[mse101_sc2_miller_dessin_corrige.png|500]]
+>
+> b) **Lecture des directions 1, 2 et 3, angle et plan les contenant** :
+>    - **Direction 1** : part de $(0, 0, 1)$ et arrive au centre de la face du bas $(\frac{1}{2}, \frac{1}{2}, 0) \implies \vec{d}_1 = (\frac{1}{2}, \frac{1}{2}, -1) \longrightarrow \mathbf{[11\bar{2}]}$.
+>    - **Direction 2** : part de $(0, 0, 0)$ vers le sommet opposé $(1, 1, 1) \longrightarrow \mathbf{[111]}$.
+>    - **Direction 3** : part de $a = (1, 0, 0)$ vers $b = (0, 1, 0) \implies \vec{d}_3 = (-1, 1, 0) \longrightarrow \mathbf{[\bar{1}10]}$.
+>    - *Angle entre 1 et 3* : dans le système cubique (base orthogonale de même norme $a$), le produit scalaire vaut :
+>      $$\vec{u}_1 \cdot \vec{u}_3 = 1(-1) + 1(1) + (-2)(0) = 0 \implies \text{les directions 1 et 3 sont \textbf{perpendiculaires} } (\mathbf{90^\circ}) !$$
+>    - *Plan contenant 1 et 3* : sa normale est donnée par le produit vectoriel $(1, 1, -2) \wedge (-1, 1, 0) = (2, 2, 2) \propto (1, 1, 1)$ (on vérifie : $1(1) + 1(1) + 1(-2) = 0$ et $1(-1) + 1(1) + 1(0) = 0$). Elles appartiennent au **plan $(111)$**.
+>
+> c) **Indices de Miller des deux plans rouges** :
+>    - **Cube de gauche** : le plan passe par les sommets et mi-arêtes $(0,0,0)$, $(1, 0, \frac{1}{2})$ et $(0, 1, \frac{1}{2})$. Comme il passe par l'origine, on la décale en $(0,0,1)$ : il coupe alors $\vec{a}$ en $2$, $\vec{b}$ en $2$ et $\vec{c}$ en $-1$. Les inverses valent $(\frac{1}{2}, \frac{1}{2}, -1) \longrightarrow \mathbf{(11\bar{2})}$.
+>    - **Cube de droite** : le plan est vertical (parallèle à $\vec{c} \implies z_0 = \infty$) et coupe $\vec{a}$ en $1$ et $\vec{b}$ en $1$. Les inverses valent $\left(\frac{1}{1}, \frac{1}{1}, \frac{1}{\infty}\right) = (1, 1, 0) \longrightarrow \mathbf{(110)}$.
+>
+> ![[mse101_sc2_miller_plans_corrige.png|440]]
+
+> [!abstract]- Théorie brute (Rappel de cours) — Notations et Relations Géométriques des Indices de Miller (Système Cubique)
+> - **Conventions typographiques strictes (à ne jamais confondre !)** :
+>   - **$[uvw]$** *(crochets)* : une **direction** particulière ; **$\langle uvw \rangle$** *(chevrons)* : **famille** de toutes les directions cristallographiquement équivalentes par symétrie du cube (ex. $\langle 100 \rangle = \{[100], [010], [001], [\bar{1}00], [0\bar{1}0], [00\bar{1}]\}$).
+>   - **$(hkl)$** *(parenthèses)* : une **famille de plans parallèles** équidistants ; **$\{hkl\}$** *(accolades)* : **ensemble des familles de plans** équivalentes par symétrie du cube (attention : $(hkl)$ et $(\bar{h}\bar{k}\bar{l})$ désignent **exactement le même plan parallèle**, avec simplement sa normale opposée !).
+> - **Algorithme en 4 étapes pour trouver $(hkl)$ d'un plan** :
+>   1. Si le plan passe par l'origine $O$, **translater l'origine** sur un autre nœud du cube non situé dans le plan (ou prendre un plan parallèle voisin).
+>   2. Lire les intersections algébriques $(x_0, y_0, z_0)$ avec les axes $(\vec{a}, \vec{b}, \vec{c})$ en fractions de paramètre de maille ($\infty$ si le plan est parallèle à l'axe).
+>   3. Prendre les **inverses** : $\left(\frac{1}{x_0},\; \frac{1}{y_0},\; \frac{1}{z_0}\right)$ (avec $\frac{1}{\infty} = 0$).
+>   4. Multiplier par le plus petit entier positif éliminant les fractions (sans facteur commun, ou garder l'ordre de diffraction pour RX) et noter les signes moins par une barre au-dessus : $(hkl)$.
+> - **Propriétés exclusives au système CUBIQUE ($a = b = c$, $\alpha = \beta = \gamma = 90^\circ$)** :
+>   - La direction **$[hkl]$ est toujours orthogonale au plan $(hkl)$** de mêmes indices !
+>   - Une direction $[uvw]$ appartient au plan $(hkl)$ (est parallèle au plan) $\iff hu + kv + lw = 0$.
+>   - Angle $\phi$ entre deux directions $[u_1 v_1 w_1]$ et $[u_2 v_2 w_2]$ (ou entre deux plans $(h_1 k_1 l_1)$ et $(h_2 k_2 l_2)$) :
+>     $$\cos\phi = \frac{h_1 h_2 + k_1 k_2 + l_1 l_2}{\sqrt{h_1^2 + k_1^2 + l_1^2}\,\sqrt{h_2^2 + k_2^2 + l_2^2}}$$
+
+---
+
+### Exercice 5 — Diffraction des Rayons X (Loi de Bragg & Indexation d'une poudre de Cuivre CFC) `[Série 4 Ex 5]`
 - [ ] On étudie la diffraction d'un faisceau monochromatique de rayons X ($\lambda = 1.54\text{ Å}$) sur un échantillon de cuivre ($\text{Cu}$, réseau **CFC** de paramètre de maille $a = 3.60\text{ Å}$).
 
 ![[mse101_sc2_diffraction_enonce.png|600]]
@@ -198,7 +257,7 @@ tags:
 > [!tip]- Indice
 > **Piège n°1 en diffraction RX** : l'abscisse du spectre est **$2\theta$**, il faut donc **diviser par 2** pour obtenir $\theta$ avant de calculer $d_{hkl} = \dfrac{\lambda}{2\sin\theta}$ ! Ensuite, calcule $h^2 + k^2 + l^2 = \left(\dfrac{a}{d_{hkl}}\right)^2$ (qui doit être un entier dont $(h,k,l)$ sont tous pairs ou tous impairs : $3, 4, 8, 11, 12, \dots$).
 
-> [!success]- Correction détaillée — Exercice 4
+> [!success]- Correction détaillée — Exercice 5
 > a) & b) **Géométrie du faisceau diffracté : Monocristal vs Poudre (Debye-Scherrer)** :
 > - *Monocristal (gauche)* : le plan $(hkl)$ fait un angle $\theta$ avec le faisceau incident (sa normale fait $90^\circ - \theta$ avec le faisceau). Par réflexion spéculaire de Bragg, le faisceau diffracté est dévié d'un angle **$2\theta$ par rapport à la direction du faisceau incident transmis** ($\implies$ une tache ponctuelle sur l'écran, ou quelques taches symétriques).
 > - *Poudre polycristalline (droite)* : parmi les millions de grains orientés aléatoirement dans l'espace, tous ceux dont les plans $(hkl)$ font l'angle $\theta$ avec le faisceau incident diffractent à l'angle $2\theta$ tout autour de l'axe du faisceau. Cela engendre un **cône de diffraction de demi-angle au sommet $2\theta$** (un cône par distance $d_{hkl}$), dont l'intersection avec l'écran plan forme des **anneaux concentriques** !
@@ -232,7 +291,49 @@ tags:
 
 ---
 
-### Exercice 5 — Vrai / Faux : Viscosité, Cristallin vs Amorphe, Réseaux de Bravais & Diffraction `[Série 4 Ex 1]`
+### Exercice 6 — Structure cristalline d'une céramique pérovskite ($\text{BaTiO}_3$) `[Série 5 Ex 3]`
+- [ ] Le titanate de baryum est un oxyde ferroélectrique cristallisant dans la structure **pérovskite** cubique représentée ci-dessous (avec un ion Titane à chacun des 8 sommets du cube dessiné, un ion Baryum au centre du cube et des ions Oxygène au milieu des 12 arêtes).
+
+![[mse101_sc3_batio3_enonce.png|300]]
+
+  a) Déterminer la **formule brute** (et donc le motif chimique) du titanate de baryum *(astuce : on peut compter directement sur la maille dessinée ou translater l'origine de la maille sur un atome de Baryum)*.
+  b) En plaçant l'origine $(0,0,0)$ du cube sur un atome de **Baryum**, représenter schématiquement la disposition des atomes de $\text{Ba}$, $\text{Ti}$ et $\text{O}$ dans les plans **$(100)$**, **$(200)$**, **$(110)$** et **$(111)$**.
+  c) Calculer le paramètre de maille $a$ (en $\text{Å}$) sachant que la masse volumique vaut $\rho = 6000\text{ kg/m}^3$ ($M_{\text{Ti}} = 48\text{ g/mol}$, $M_{\text{Ba}} = 137\text{ g/mol}$, $M_{\text{O}_2} = 32\text{ g/mol} \implies M_{\text{O}} = 16\text{ g/mol}$).
+
+> [!tip]- Indice
+> Attention à la distinction entre le plan **$(100)$** (face du cube en $x = a$ ou $x = 0$) et le plan **$(200)$** (plan parallèle coupant l'axe $x$ à **mi-maille** $x = a/2$, qui passe donc par le centre du cube !).
+
+> [!success]- Correction détaillée — Exercice 6
+> a) **Décompte des atomes par maille & formule brute** :
+>    - Sur la maille centrée sur $\text{Ba}$ : $1\,\text{Ba}$ au centre ($1 \times 1 = \mathbf{1}$), $8\,\text{Ti}$ aux sommets ($8 \times \frac{1}{8} = \mathbf{1}$), et $12\,\text{O}$ aux milieux des arêtes ($12 \times \frac{1}{4} = \mathbf{3}$).
+>    - *(Équivalent si l'on translate l'origine sur $\text{Ba}$ : $8\times\frac{1}{8} = 1\,\text{Ba}$ aux sommets, $1\,\text{Ti}$ au centre du cube $(\frac{1}{2},\frac{1}{2},\frac{1}{2})$, et $6\times\frac{1}{2} = 3\,\text{O}$ aux centres des 6 faces.)*
+>    - La maille Cubique Simple contient donc $1$ motif de formule brute **$\mathbf{\text{BaTiO}_3}$** *(et l'électroneutralité est bien respectée : $\text{Ba}^{2+} + \text{Ti}^{4+} + 3\,\text{O}^{2-} \to +2 + 4 - 6 = 0$)*.
+>
+> b) **Coupes atomiques avec origine $(0,0,0)$ sur un atome de Baryum** :
+>    - **Plan $(100)$** (face du cube $x = a$, carré $a \times a$) : $4\,\text{Ba}$ aux 4 sommets + $1\,\text{O}$ au centre de la face.
+>    - **Plan $(200)$** (coupe médiane $x = a/2$, carré $a \times a$) : $1\,\text{Ti}$ au centre + $4\,\text{O}$ aux milieux des 4 côtés (centres des 4 faces adjacentes).
+>    - **Plan $(110)$** (plan diagonal vertical, rectangle $a\sqrt{2} \times a$) : $4\,\text{Ba}$ aux sommets, $1\,\text{Ti}$ au centre du rectangle, $2\,\text{O}$ aux milieux des côtés supérieur/inférieur (centres des faces haute et basse) — et pas d'$\text{O}$ sur les arêtes verticales qui partent des sommets $\text{Ba}$ !
+>    - **Plan $(111)$** (triangle équilatéral de côté $a\sqrt{2}$ reliant $(1,0,0), (0,1,0), (0,0,1)$) : $3\,\text{Ba}$ aux 3 sommets du triangle + $3\,\text{O}$ aux milieux des 3 côtés du triangle (centres des faces $(100), (010), (001)$).
+>
+> ![[mse101_sc3_batio3_corrige.png|640]]
+>
+> c) **Paramètre de maille $a$** :
+>    Masse molaire d'un motif $\text{BaTiO}_3$ ($N = 1$ motif par maille) :
+>    $$M_{\text{BaTiO}_3} = 137 + 48 + 3(16) = 233\text{ g/mol} = 0.233\text{ kg/mol}$$
+>    $$\rho = \frac{1 \times M_{\text{BaTiO}_3}}{N_A \cdot a^3} \implies a = \left(\frac{0.233}{6.022 \times 10^{23} \times 6000}\right)^{1/3} = \left(6.449 \times 10^{-29}\text{ m}^3\right)^{1/3} \approx \mathbf{4.01 \times 10^{-10}\text{ m} \approx 4.0\text{ Å}}$$
+
+> [!abstract]- Théorie brute (Rappel de cours) — Structures des Céramiques Ioniques ($AX$, $AX_2$, $ABX_3$)
+> - **Les deux lois gouvernant toute structure céramique ionique** :
+>   1. **Neutralité électrique stricte** de la maille élémentaire ($\sum N_i q_i = 0$).
+>   2. **Critère géométrique de stabilité de Pauling (rapport des rayons $r_{\text{cation}} / r_{\text{anion}}$)** : les cations (plus petits, ayant perdu leur couche externe) s'entourent du maximum d'anions (plus gros) sans que les anions ne s'interpénètrent avant de toucher le cation :
+>      - $0.225 \le r_C/r_A < 0.414 \implies$ coordinence **$4$** (tétraédrique, ex. $\text{ZnS}$ blende) ;
+>      - $0.414 \le r_C/r_A < 0.732 \implies$ coordinence **$6$** (octaédrique, ex. $\text{NaCl}, \text{MgO}$) ;
+>      - $0.732 \le r_C/r_A < 1 \implies$ coordinence **$8$** (cubique, ex. $\text{CsCl}$).
+> - **Plan $(nh\; nk\; nl)$ vs plan $(hkl)$** : en cristallographie descriptive, conserver un facteur entier comme dans **$(200)$** désigne le plan parallèle à $(100)$ passant à la fraction **$1/2$** de l'axe $\vec{a}$ (distance à l'origine $d_{200} = a/2$), essentiel à la fois pour visualiser les plans intérieurs d'un motif complexe et pour la diffraction RX !
+
+---
+
+### Exercice 7 — Vrai / Faux : Viscosité, Cristallin vs Amorphe, Réseaux de Bravais & Diffraction `[Série 4 Ex 1]`
 - [ ] Indiquer si chaque affirmation est **Vraie** ou **Fausse** et justifier brièvement :
   a) La viscosité $\eta$ d'un liquide cisaillé entre deux plaques de surface $S$ distantes de $d$ à la vitesse $v$ vaut le rapport entre la contrainte de cisaillement $F/S$ et le gradient de vitesse $v/d$.
   b) En général (sauf exceptions comme l'eau $\text{H}_2\text{O}$ ou le silicium $\text{Si}$), la masse volumique augmente lors du passage gaz $\to$ liquide $\to$ solide.
@@ -246,7 +347,7 @@ tags:
 > [!tip]- Indice
 > Distingue bien le **réseau de Bravais** (purement géométrique : seuls 14 existent en 3D !) du **motif** chimique, et rappelle-toi la différence entre la figure de diffraction d'un monocristal (taches ponctuelles) et d'une poudre (cônes $\to$ anneaux concentriques) !
 
-> [!success]- Correction détaillée — Exercice 5
+> [!success]- Correction détaillée — Exercice 7
 > - **a) VRAI.** Loi de Newton de la viscosité dynamique : $\tau = \dfrac{F}{S} = \eta\,\dfrac{v}{d} \implies \eta = \dfrac{F/S}{v/d}$ en $[\text{Pa}\cdot\text{s}]$.
 > - **b) VRAI.** L'empilement cristallin ordonné est généralement plus compact que le liquide désordonné (exceptions notables à liaisons directionnelles tétraédriques ouvertes : l'eau/glace et le silicium se dilatent en solidifiant !).
 > - **c) VRAI.** Une trempe suffisamment rapide bloque la diffusion atomique et fige le liquide surfondu en un verre amorphe hors équilibre (état métastable d'énergie supérieure au cristal).

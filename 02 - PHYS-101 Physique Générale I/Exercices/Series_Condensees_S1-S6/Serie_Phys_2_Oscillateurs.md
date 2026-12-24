@@ -1,36 +1,41 @@
 ---
-title: "Série Condensée 2 — Ressorts, Oscillateurs Libres & Problème à Deux Corps"
+title: "Module 2 — Oscillateurs : libre, couplé, forcé, amorti"
 course: "PHYS-101"
 course_name: "Physique Générale I (Mécanique)"
 instructor: "Dr. Ph. Müllhaupt"
 semester: "BA1 — Automne 2026"
-weeks: "3"
+weeks: "3-5"
 type: "exercices"
-status: "a-reviser"
+status: "en-cours"
 tags:
   - epfl/ba1
   - epfl/phys-101
   - type/exercices
-  - theme/oscillateurs
-  - theme/ressorts
-  - theme/deux-corps
 ---
 
 > [!note] Navigation
-> [[README|Accueil]] · [[_MOC - Physique Générale I|MOC PHYS-101]] · [[Guide_Revision_S1-S8|Guide S1–S8]] · [[Serie_Condensee_1_Vecteurs_Cinematique_Balistique|← Série Condensée 1]] · [[Serie_Condensee_3_Energie_Stabilite_Resonance|Série Condensée 3 →]]
+> [[README|Accueil]] · [[_MOC - Physique Générale I|MOC]] · [[Formulaire_Physique_I|Formulaire]] · [[Serie_Phys_1_Cinematique_Balistique|← Module 1]] · [[Serie_Phys_3_Energie_Stabilite|Module 3 →]]
 
-# Série Condensée 2 — Ressorts, Oscillateurs Libres & Problème à Deux Corps
+# Module 2 — Oscillateurs : libre, couplé, forcé, amorti
 
-> [!info] Couverture & Sélection (Série 3 complète + pont S4 Ex 2)
-> - **Inclus (4 problèmes complets multi-parties)** : `Série 3` Ex 1, 2, 3, 4.
-> - **Skippés / Fusionnés** :
->   - La 2ᵉ résolution de `Série 3` Ex 1 en repère horizontal non aligné avec la pente (purement calculatoire : on retient la méthode canonique avec repère aligné sur la pente).
->   - `Série 4` Ex 2 (boule suspendue verticalement à un ressort) correspond directement au cas particulier $\alpha = \pi/2$ de l'Exercice 1 ci-dessous (voir remarque en fin de corrigé de l'Ex 1).
+**S'appuie sur :** le module 1 (repère, forces, projection).
+
+| Ex | Sujet | Niveau |
+| :-: | :--- | :---: |
+| 1 | Oscillateur harmonique sur plan incliné & changement de variable | Rapide |
+| 2 | Accéléromètre à deux ressorts dans un sous-marin | Rapide |
+| 3 | Palan à deux poulies couplé à un ressort | À fond |
+| 4 | Deux points matériels reliés par un ressort & rupture en vol | À fond |
+| 5 | Champ de bosses (« Le salaire de la peur ») : excitation cinématique | Rapide |
+| 6 | Piston dans un bain d'huile couplé à une bielle : Résonance amortie & Système $2 \times 2$ | À fond |
+
+> [!tip] Niveaux
+> **À fond** : résoudre en entier. **Rapide** : poser la méthode et les équations, puis comparer au corrigé. **Bonus** : seulement s'il reste du temps.
 
 ---
 
 ### Exercice 1 — Oscillateur harmonique sur plan incliné & changement de variable `[Série 3 Ex 1]`
-- [ ] Un point matériel de masse $m$ glisse sans frottement le long d'une droite inclinée d'un angle $\alpha$ par rapport à l'horizontale. Il est retenu par un ressort de raideur $k$ et de longueur à vide $L$, fixé en haut de la pente au point $O$.
+- [x] Un point matériel de masse $m$ glisse sans frottement le long d'une droite inclinée d'un angle $\alpha$ par rapport à l'horizontale. Il est retenu par un ressort de raideur $k$ et de longueur à vide $L$, fixé en haut de la pente au point $O$.
   a) Établir le bilan vectoriel des forces et projeter la 2ᵉ loi de Newton dans un repère adapté.
   b) Déterminer la position d'équilibre $\bar{x}$, écrire l'équation différentielle en posant l'écart à l'équilibre $e(t) = x(t) - \bar{x}$, et donner la solution générale $x(t)$ en fonction de $x(0)$ et $\dot{x}(0)$.
   c) Quelle est la période $T_{\text{osc}}$ des oscillations ? Dépend-elle de $\alpha$ ou de $g$ ?
@@ -76,7 +81,7 @@ tags:
 ---
 
 ### Exercice 2 — Accéléromètre à deux ressorts dans un sous-marin `[Série 3 Ex 2]`
-- [ ] Un accéléromètre embarqué dans un sous-marin est formé d'une masselotte $m$ guidée sans frottement le long d'une tige rectiligne $QR$ solidaire de la coque, maintenue entre deux ressorts identiques (raideur $k$, longueur à vide $l_0$) fixés en $Q$ et $R$. On note $\delta$ le déplacement algébrique de la masselotte le long de l'axe unitaire $\widehat{QR} = (\cos\theta, \sin\theta)^T$ du boîtier par rapport à sa position centrale $P_0$, où $\theta$ est l'angle d'assiette entre l'horizontale et $\widehat{QR}$ ($\theta > 0$ lorsque la proue à gauche pique vers le bas, $\widehat{QR}$ pointant vers la poupe en haut à droite).
+- [x] Un accéléromètre embarqué dans un sous-marin est formé d'une masselotte $m$ guidée sans frottement le long d'une tige rectiligne $QR$ solidaire de la coque, maintenue entre deux ressorts identiques (raideur $k$, longueur à vide $l_0$) fixés en $Q$ et $R$. On note $\delta$ le déplacement algébrique de la masselotte le long de l'axe unitaire $\widehat{QR} = (\cos\theta, \sin\theta)^T$ du boîtier par rapport à sa position centrale $P_0$, où $\theta$ est l'angle d'assiette entre l'horizontale et $\widehat{QR}$ ($\theta > 0$ lorsque la proue à gauche pique vers le bas, $\widehat{QR}$ pointant vers la poupe en haut à droite).
   - **Calibration au repos ($a = 0$)** : à l'horizontale ($\theta = 0^\circ$), l'aiguille indique $\delta = 0$ ; incliné à l'arrêt de $\theta = 10^\circ$, elle indique $\delta = -10$.
   - **Mesure en navigation** : en régime d'accélération longitudinale constante $\vec{a} = a\,\widehat{QR}$ (la masselotte étant en équilibre relatif dans le boîtier), l'aiguille indique **$\delta = -4$**. Calculer l'accélération algébrique $a$ (et le vecteur $\vec{a}$ dans le repère fixe de la mer) lorsque :
     1. le sous-marin est horizontal ($\theta = 0^\circ$) ;
@@ -228,3 +233,125 @@ tags:
 >   Dans un champ de gravité uniforme ($\vec{F}_{\text{ext},i}/m_i = \vec{g}$), **la gravité disparaît exactement de l'équation relative** : $\mu\ddot{\vec{r}} = \vec{F}_{2\to 1}$ ! Pour un ressort de raideur $k$ et longueur à vide $l_0$, la distance relative oscille donc comme une masse unique $\mu$ attachée à un ressort $k$, de pulsation $\omega = \sqrt{k/\mu}$.
 > - **3. Reconstruction des positions individuelles $(\vec{r}_1, \vec{r}_2)$ à partir de $(\vec{r}_G, \vec{r} = \vec{r}_1 - \vec{r}_2)$** :
 >   $$\vec{r}_1 = \vec{r}_G + \frac{m_2}{m_1 + m_2}\vec{r}, \qquad \vec{r}_2 = \vec{r}_G - \frac{m_1}{m_1 + m_2}\vec{r}$$
+
+---
+
+### Exercice 5 — Champ de bosses (« Le salaire de la peur ») : excitation cinématique `[Série 5 Ex 1]`
+- [ ] On modélise un camion chargé de nitroglycérine roulant à vitesse horizontale constante $v$ sur une piste ondulée (« tôle ondulée »). La caisse supérieure (point matériel de masse $M$) est suspendue verticalement par un ressort de raideur $k$ (masse négligeable, longueur à vide prise nulle pour simplifier) à une roue sans masse qui épouse parfaitement le profil sinusoïdal de la route, de longueur d'onde spatiale $L$ et de hauteur crête-à-creux $H$.
+
+![[phys101_sc3_champ_bosses.png|440]]
+
+  a) En choisissant $t = 0$ lorsque la roue passe à mi-hauteur en montant entre un creux et une bosse, écrire l'équation horaire $h(t)$ de l'altitude du point de contact roue–route.
+  b) Établir l'équation du mouvement vertical $z(t)$ de la masse $M$, puis la ramener à la forme canonique $M\ddot{u} + ku = F_0\sin(\omega t)$ par un changement de variable $u(t)$ que l'on précisera.
+  c) Préciser quelles conditions initiales $(u(0), \dot{u}(0))$ permettent d'observer uniquement le régime forcé $u(t) = u_0\sin(\omega t)$ sans terme homogène. Calculer alors $u_0(v)$, la vitesse critique de résonance $v_r$, et discuter les trois régimes limites ($v \to 0$, $v \to v_r$, $v \to \infty$) pour le confort et la sécurité du camion.
+
+> [!tip]- Indice
+> Une hauteur crête-à-creux $H$ correspond à une **demi-amplitude** $H/2$ autour du niveau moyen : $h(x) = \frac{H}{2}\sin\!\left(\frac{2\pi x}{L}\right)$, avec $x = vt$.
+
+> [!success]- Correction détaillée — Exercice 5
+> a) **Profil temporel imposé à la base du ressort** :
+>    Le profil spatial est $h(x) = \dfrac{H}{2}\sin\!\left(\dfrac{2\pi x}{L}\right)$. Comme la roue avance à $x(t) = vt$ :
+>    $$h(t) = \frac{H}{2}\sin(\omega t), \qquad \text{avec } \mathbf{\omega = \frac{2\pi v}{L}}$$
+>
+> b) **EDM verticale & changement de variable** (axe $\hat{z}$ vertical ascendant) :
+>    Le bilan des forces sur $M$ comprend le poids $-Mg\hat{z}$ et le rappel du ressort $-k\big(z - h(t)\big)\hat{z}$ :
+>    $$M\ddot{z} = -Mg - k\big(z - h(t)\big) \iff M\ddot{z} + kz + Mg = k\frac{H}{2}\sin(\omega t)$$
+>    En posant l'écart à l'équilibre statique $u(t) = z(t) + \dfrac{Mg}{k}$ ($\ddot{u} = \ddot{z}$), le poids constant disparaît :
+>    $$M\ddot{u} + ku = k\frac{H}{2}\sin(\omega t) \iff \ddot{u} + \omega_0^2 u = \omega_0^2\frac{H}{2}\sin(\omega t) \quad \left(\omega_0 = \sqrt{\frac{k}{M}}\right)$$
+>    *(Pont avec `Série 5 Ex 2` : si le ressort a une longueur à vide $l_0 \neq 0$, il suffit de poser $u = z - l_0 + \frac{Mg}{k}$ en axe ascendant, ou $u = z - l_0 - \frac{Mg}{k}$ en axe descendant !)*
+>
+> c) **Conditions initiales, amplitude forcée & régimes de vitesse** :
+>    - La solution générale est $u(t) = C_1\cos(\omega_0 t) + C_2\sin(\omega_0 t) + u_0\sin(\omega t)$. En l'absence d'amortissement, le mode propre en $\omega_0$ ne s'éteint pas tout seul : il est absent ($C_1 = C_2 = 0$) ssi $u(0) = u_p(0) = 0$ et $\dot{u}(0) = \dot{u}_p(0) = u_0\omega$.
+>    - En injectant $u_p(t) = u_0\sin(\omega t)$ ($\ddot{u}_p = -\omega^2 u_0\sin(\omega t)$) dans l'EDO :
+>      $$(k - M\omega^2)u_0 = k\frac{H}{2} \implies u_0(\omega) = \frac{H/2}{1 - \dfrac{M\omega^2}{k}} = \mathbf{\frac{H/2}{1 - \dfrac{4\pi^2 M v^2}{k L^2}}}$$
+>    - **Pulsation et vitesse de résonance** (divergence de $|u_0| \to \infty$, explosion garantie !) :
+>      $$\omega_r = \sqrt{\frac{k}{M}} \iff \mathbf{v_r = \frac{L}{2\pi}\sqrt{\frac{k}{M}}}$$
+>    - **Trois régimes asymptotiques** :
+>      1. *Très basse vitesse ($v \ll v_r$, $\omega \to 0$)* : $u_0 \to \dfrac{H}{2}$ — le camion suit fidèlement toutes les bosses en phase avec la route.
+>      2. *Résonance ($v \to v_r$)* : $|u_0| \to \infty$ — zone critique à éviter absolument (ou à franchir très vite).
+>      3. *Haute vitesse ($v \gg v_r$, $\omega \to \infty$)* : $u_0 \to 0^-$ (en opposition de phase) — **régime de confort optimal** : par inertie, la caisse $M$ n'a plus le temps de suivre les ondulations rapides et reste quasi immobile à l'horizontale tandis que la suspension absorbe les bosses !
+>
+> ![[phys101_sc3_champ_bosses_corrige.png|700]]
+
+> [!abstract]- Théorie brute (Rappel de cours) — Oscillateur Harmonique Forcé Non Amorti & Excitation par la Base
+> - **Conversion d'un profil spatial périodique en excitation temporelle** :
+>   Une ondulation spatiale sinusoïdale de période spatiale (longueur d'onde) $L$ et de hauteur crête-à-creux $H$ a pour amplitude $H/2$ : $h(x) = \frac{H}{2}\sin\!\left(\frac{2\pi x}{L}\right)$. Parcourue à vitesse horizontale constante $x = vt$, elle impose au point d'attache inférieur du ressort le déplacement harmonique $h(t) = \frac{H}{2}\sin(\omega t)$ de pulsation **$\omega = \dfrac{2\pi v}{L}$**.
+> - **Mise en équation d'un oscillateur excité par son support mobile $h(t)$** :
+>   Pour une masse $M$ à la cote $z(t)$ reliée au support mobile $h(t)$ par un ressort $(k, l_0)$ :
+>   $$M\ddot{z} = -Mg - k\big(z - h(t) - l_0\big) \xrightarrow{u = z - l_0 + \frac{Mg}{k}} \ddot{u} + \omega_0^2 u = \omega_0^2 h(t) \quad \left(\omega_0 = \sqrt{\frac{k}{M}}\right)$$
+> - **Structure de la solution de $\ddot{u} + \omega_0^2 u = F_0\sin(\omega t)$ (cas non amorti $b = 0$, $\omega \neq \omega_0$)** :
+>   $$u(t) = \underbrace{C_1\cos(\omega_0 t) + C_2\sin(\omega_0 t)}_{u_h(t)\text{ : mode propre libre}} + \underbrace{u_0\sin(\omega t)}_{u_p(t)\text{ : réponse forcée}}, \qquad \text{avec } u_0(\omega) = \frac{F_0}{\omega_0^2 - \omega^2}$$
+>   *(Sans amortissement, $u_h(t)$ ne s'éteint jamais : il n'est nul que pour les conditions initiales exactes $u(0) = u_p(0)$ et $\dot{u}(0) = \dot{u}_p(0)$ ; si $\omega \approx \omega_0$ avec $u(0)=\dot{u}(0)=0$, la superposition produit des **battements** ; à $\omega = \omega_0$, **résonance** : $|u_0| \to \infty$ et la solution exacte croît linéairement en $t\cos(\omega_0 t)$.)*
+> - **Comportement fréquentiel universel** :
+>   - *Quasi-statique ($\omega \ll \omega_0$)* : la masse suit le support en phase ($u_0 \to h_{\max}$).
+>   - *Résonance ($\omega = \omega_r = \omega_0$)* : divergence de l'amplitude.
+>   - *Isolation vibratoire haute fréquence ($\omega \gg \omega_0$)* : $u_0 \to 0$ en opposition de phase ($u_0 < 0$) — l'inertie filtre les vibrations rapides.
+
+---
+
+### Exercice 6 — Piston dans un bain d'huile couplé à une bielle : Résonance amortie & Système $2 \times 2$ `[Série 5 Ex 3]`
+![[phys101_sc3_piston_bielle.png|580]]
+
+- [ ] Un piston assimilé à un point matériel $P$ de masse $m$, coulissant horizontalement dans un bain d'huile exerçant un frottement visqueux $\vec{F}_f = -b\vec{v}$, est relié par un ressort (raideur $k$, longueur à vide $l_0$) à l'extrémité $Q$ d'une bielle de longueur $l$, elle-même entraînée par une roue motorisée de rayon $r$ et de centre $R$ ($\theta(t) = \omega t + \theta_0$).
+  *Application numérique : $r = 0.1\text{ m}$, $l = 1\text{ m}$, $m = 1\text{ kg}$, $k = 0.3\text{ N/m}$, $b = 0.1\text{ N}\cdot\text{s/m}$, $l_0 = 0.6\text{ m}$.*
+  1. **Validité de l'excitation harmonique** : exprimer exactement la distance $RQ(\theta)$, et déterminer à partir de quel rapport minimal $l/r$ l'approximation harmonique $RQ(\theta) \approx l + r\cos\theta$ est garantie avec une erreur relative inférieure à $10\%$ sur le terme sous la racine pour tout $\theta$.
+  2. **Mise en équation & résolution matricielle $2 \times 2$** : en plaçant l'origine $O$ de l'abscisse $x$ du piston à sa position de repos lorsque $\theta = \pi/2$, établir l'EDO vérifiée par $x(t)$, donner la forme de la solution homogène $x_h(t)$, et déterminer la solution particulière stationnaire $x_p(t) = \alpha\sin(\omega t) + \beta\cos(\omega t)$ sous forme matricielle $2 \times 2$.
+  3. **Optimisation à la résonance** : quelle vitesse angulaire $\omega_r$ faut-il choisir pour que le piston aille le plus loin possible en régime établi, et quelle est alors son excursion maximale $\hat{\alpha}_{\max}$ ?
+  4. **Temps d'établissement du régime** : combien de temps faut-il attendre après l'enclenchement du moteur pour que le piston atteigne au moins $90\%$ de son excursion maximale ?
+
+> [!tip]- Indice
+> Pour la question 2, pose $x_p(t) = \alpha\sin(\omega t) + \beta\cos(\omega t)$, regroupe séparément les facteurs devant $\sin(\omega t)$ et $\cos(\omega t)$, puis inverse la matrice $2 \times 2$ obtenue. Pour la question 3, minimise le carré du dénominateur par rapport à $\nu = \omega^2$ !
+
+> [!success]- Correction détaillée — Exercice 6
+> ![[phys101_sc3_piston_bielle_geometrie.png|700]]
+>
+> 1. **Critère géométrique $l/r$ pour une excitation harmonique à $10\%$** :
+>    Par le théorème de Pythagore (hauteur $h = r\sin\theta = l\sin\varphi$ de l'articulation manivelle-bielle) :
+>    $$RQ(\theta) = r\cos\theta + l\cos\varphi = r\cos\theta + l\sqrt{1 - \frac{r^2}{l^2}(1 - \cos^2\theta)}$$
+>    Pour que $1 - \dfrac{r^2}{l^2}(1 - \cos^2\theta)$ approche $1$ à moins de $10\%$ près pour tout $\theta$ (sachant que $\max_\theta(1 - \cos^2\theta) = 1$) :
+>    $$\frac{r^2}{l^2} \le 0.1 \iff \mathbf{\frac{l}{r} \ge \sqrt{10} \approx 3.162}$$
+>    *(Ici $l/r = 1/0.1 = 10 \gg 3.162$ : l'approximation harmonique est excellente !)*
+>
+> 2. **Équation différentielle, solution libre & système matriciel $2 \times 2$** :
+>    Avec l'origine $O$ choisie au repos pour $\theta = \pi/2$ ($\vec{OR} = -(l + l_0)\hat{x}$ et $\vec{OQ} = \vec{OR} + \vec{RQ} \approx (r\cos\theta - l_0)\hat{x}$), la force du ressort vaut $\vec{F}_{Q\to P} = -k\big((x - (r\cos\theta - l_0)) - l_0\big)\hat{x} = -k(x - r\cos\theta)\hat{x}$.
+>    Avec $\vec{F}_f = -b\dot{x}\hat{x}$ et $\cos(\omega t + \theta_0) = \cos\theta_0\cos(\omega t) - \sin\theta_0\sin(\omega t)$, la 2ᵉ loi de Newton donne :
+>    $$\ddot{x} + \frac{b}{m}\dot{x} + \frac{k}{m}x = \frac{rk}{m}\cos(\omega t + \theta_0) = \frac{rk}{m}\cos\theta_0\cos(\omega t) - \frac{rk}{m}\sin\theta_0\sin(\omega t)$$
+>    - *Solution homogène* : numériquement $\dfrac{b}{2m} = 0.05\text{ s}^{-1} < \sqrt{\dfrac{k}{m}} \approx 0.548\text{ rad/s}$ (**régime sous-critique**), donc :
+>      $$x_h(t) = e^{-\frac{b}{2m}t}\left[A\cos\!\left(\sqrt{\frac{k}{m} - \frac{b^2}{4m^2}}\,t\right) + B\sin\!\left(\sqrt{\frac{k}{m} - \frac{b^2}{4m^2}}\,t\right)\right]$$
+>    - *Solution particulière $x_p(t) = \alpha\sin(\omega t) + \beta\cos(\omega t)$* : en injectant $x_p, \dot{x}_p, \ddot{x}_p$ et en identifiant les coefficients de $\sin(\omega t)$ et $\cos(\omega t)$, on obtient le système linéaire $2 \times 2$ :
+>      $$\begin{pmatrix} \frac{k}{m} - \omega^2 & -\frac{b}{m}\omega \\[4pt] \frac{b}{m}\omega & \frac{k}{m} - \omega^2 \end{pmatrix}\begin{pmatrix} \alpha \\ \beta \end{pmatrix} = \frac{rk}{m}\begin{pmatrix} -\sin\theta_0 \\ \cos\theta_0 \end{pmatrix}$$
+>      De déterminant $\Delta(\omega) = \left(\dfrac{k}{m} - \omega^2\right)^2 + \dfrac{b^2}{m^2}\omega^2 > 0$, son inversion donne :
+>      $$\begin{pmatrix} \alpha \\ \beta \end{pmatrix} = \frac{rk/m}{\left(\frac{k}{m} - \omega^2\right)^2 + \frac{b^2}{m^2}\omega^2}\begin{pmatrix} \frac{k}{m} - \omega^2 & \frac{b}{m}\omega \\[4pt] -\frac{b}{m}\omega & \frac{k}{m} - \omega^2 \end{pmatrix}\begin{pmatrix} -\sin\theta_0 \\ \cos\theta_0 \end{pmatrix}$$
+>
+> 3. **Pulsation de résonance $\omega_r$ & amplitude maximale $\hat{\alpha}_{\max}$** :
+>    En régime établi ($x_h \to 0$), $x_p(t) = \hat{\alpha}\sin(\omega t + \varphi)$ a pour amplitude :
+>    $$\hat{\alpha}(\omega) = \sqrt{\alpha^2 + \beta^2} = \frac{rk/m}{\sqrt{\left(\frac{k}{m} - \omega^2\right)^2 + \frac{b^2}{m^2}\omega^2}}$$
+>    En posant $\nu = \omega^2$, on minimise $D(\nu) = \left(\frac{k}{m} - \nu\right)^2 + \frac{b^2}{m^2}\nu = \nu^2 + \left(\frac{b^2}{m^2} - \frac{2k}{m}\right)\nu + \frac{k^2}{m^2}$ :
+>    $$D'(\nu_r) = 2\nu_r + \frac{b^2}{m^2} - \frac{2k}{m} = 0 \implies \mathbf{\omega_r = \sqrt{\frac{k}{m} - \frac{b^2}{2m^2}}} = \sqrt{0.3 - \frac{0.01}{2}} = \sqrt{0.295} \approx \mathbf{0.543\text{ rad/s}}$$
+>    L'excursion maximale atteinte par le piston vaut alors :
+>    $$\hat{\alpha}_{\max} = \hat{\alpha}(\omega_r) = \frac{0.1 \times 0.3}{\sqrt{(0.3 - 0.295)^2 + 0.01 \times 0.295}} = \frac{0.03}{\sqrt{0.002975}} \approx \mathbf{0.55\text{ m}}$$
+>    *(Facteur d'amplification remarquable : l'excursion $0.55\text{ m}$ est $5.5$ fois supérieure au rayon $r = 0.1\text{ m}$ de la manivelle !)*
+>
+> 4. **Temps d'attente pour atteindre $90\%$ de l'excursion maximale** :
+>    L'écart dû au régime transitoire décroît selon l'enveloppe exponentielle $e^{-\frac{b}{2m}t}$. Pour qu'il ne représente plus qu'au maximum $10\%$ de l'amplitude stationnaire ($1 - e^{-\frac{b}{2m}t} \ge 0.90 \iff e^{-\frac{b}{2m}t} \le 0.10$) :
+>    $$t_{90} = -\ln(0.1)\,\frac{2m}{b} = \frac{2 \times 1}{0.1}\ln(10) \approx \mathbf{46.1\text{ s}}$$
+>
+> ![[phys101_sc3_piston_bielle_transitoire.png|600]]
+>
+> ![[phys101_oscillateur_amorti_resonance.png]]
+
+> [!abstract]- Théorie brute (Rappel de cours) — Oscillateur Amorti Forcé, Méthode Matricielle $2\times 2$ & Résonance
+> L'équation canonique normalisée d'un oscillateur de masse $m$, raideur $k$ et frottement visqueux $\vec{F}_f = -b\vec{v}$ soumis à une excitation harmonique à la pulsation $\omega$ s'écrit (avec $\omega_0 = \sqrt{\frac{k}{m}}$ et $\gamma = \frac{b}{2m}$) :
+> $$\ddot{x} + \frac{b}{m}\dot{x} + \frac{k}{m}x = F_0\sin(\omega t) + F_1\cos(\omega t) \iff \ddot{x} + 2\gamma\dot{x} + \omega_0^2 x = F_0\sin(\omega t) + F_1\cos(\omega t)$$
+> *(Attention : toujours **diviser l'EDO par $m$** avant de lire $F_0$ et $F_1$ !)*
+> - **1. Solution homogène $x_h(t)$ (régime transitoire libre)** — cas sous-critique $\gamma < \omega_0$ ($\frac{b}{2m} < \sqrt{\frac{k}{m}}$) :
+>   $$x_h(t) = e^{-\gamma t}\Big[A\cos(\Omega t) + B\sin(\Omega t)\Big], \qquad \Omega = \sqrt{\omega_0^2 - \gamma^2} = \sqrt{\frac{k}{m} - \frac{b^2}{4m^2}}$$
+>   - Temps de relaxation énergétique : $\tau = \dfrac{1}{2\gamma} = \dfrac{m}{b}$ ; facteur de qualité : $Q = \Omega\tau$.
+>   - Temps d'établissement à une fraction $p \in (0,1)$ du régime permanent (ex. $p = 0.90$) : l'enveloppe résiduelle vaut $e^{-\gamma t_p} = 1 - p \implies t_p = -\dfrac{\ln(1 - p)}{\gamma} = -\dfrac{2m}{b}\ln(1 - p)$.
+> - **2. Solution particulière stationnaire $x_p(t) = \alpha\sin(\omega t) + \beta\cos(\omega t)$ (Méthode matricielle $2\times 2$ de Müllhaupt)** :
+>   En substituant $x_p, \dot{x}_p, \ddot{x}_p$ et en annulant séparément les facteurs devant $\sin(\omega t)$ (ligne 1) et $\cos(\omega t)$ (ligne 2) :
+>   $$\begin{pmatrix} \omega_0^2 - \omega^2 & -2\gamma\omega \\ 2\gamma\omega & \omega_0^2 - \omega^2 \end{pmatrix}\begin{pmatrix} \alpha \\ \beta \end{pmatrix} = \begin{pmatrix} F_0 \\ F_1 \end{pmatrix} \implies \begin{pmatrix} \alpha \\ \beta \end{pmatrix} = \frac{1}{(\omega_0^2 - \omega^2)^2 + (2\gamma\omega)^2}\begin{pmatrix} \omega_0^2 - \omega^2 & 2\gamma\omega \\ -2\gamma\omega & \omega_0^2 - \omega^2 \end{pmatrix}\begin{pmatrix} F_0 \\ F_1 \end{pmatrix}$$
+> - **3. Amplitude stationnaire $\hat{\alpha}(\omega)$ & Pulsation de résonance d'amplitude $\omega_r$** :
+>   $$\hat{\alpha}(\omega) = \sqrt{\alpha^2 + \beta^2} = \frac{\sqrt{F_0^2 + F_1^2}}{\sqrt{(\omega_0^2 - \omega^2)^2 + (2\gamma\omega)^2}}$$
+>   Le minimum de $D(\nu) = (\omega_0^2 - \nu)^2 + 4\gamma^2\nu$ par rapport à $\nu = \omega^2$ ($D'(\nu_r) = 0$) donne la **pulsation de résonance** (qui existe ssi $\omega_0^2 > 2\gamma^2$) :
+>   $$\omega_r = \sqrt{\omega_0^2 - 2\gamma^2} = \sqrt{\frac{k}{m} - \frac{b^2}{2m^2}} < \Omega < \omega_0$$

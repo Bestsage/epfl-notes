@@ -1,39 +1,47 @@
 ---
-title: "Série Condensée 1 — Vecteurs, Cinématique & Balistique"
+title: "Module 1 — Cinématique & Balistique"
 course: "PHYS-101"
 course_name: "Physique Générale I (Mécanique)"
 instructor: "Dr. Ph. Müllhaupt"
 semester: "BA1 — Automne 2026"
 weeks: "1-2"
 type: "exercices"
-status: "a-reviser"
+status: "fait"
 tags:
   - epfl/ba1
   - epfl/phys-101
   - type/exercices
-  - theme/vecteurs
-  - theme/cinematique
-  - theme/balistique
 ---
 
 > [!note] Navigation
-> [[README|Accueil]] · [[_MOC - Physique Générale I|MOC PHYS-101]] · [[Guide_Revision_S1-S8|Guide S1–S8]] · [[Formulaire_Physique_I|Formulaire]] · [[Serie_Condensee_2_Ressorts_Oscillateurs_Deux_Corps|Série Condensée 2 →]]
+> [[README|Accueil]] · [[_MOC - Physique Générale I|MOC]] · [[Formulaire_Physique_I|Formulaire]] · [[Serie_Phys_2_Oscillateurs|Module 2 →]]
 
-# Série Condensée 1 — Vecteurs, Cinématique & Balistique
+# Module 1 — Cinématique & Balistique
 
-> [!info] Couverture & Sélection (Série 1 + Série 2)
-> - **Inclus (7 exercices)** : `Série 1` Ex 1+2 (fusionnés), 4, 5, 6 · `Série 2` Ex 1+2 (fusionnés), 3, 4.
-> - **Skippés (redondants ou purement arithmétiques)** : `Série 1` Ex 3 (simple vérification numérique de l'identité du double produit vectoriel $\vec{a}\wedge(\vec{b}\wedge\vec{c}) = (\vec{a}\cdot\vec{c})\vec{b} - (\vec{a}\cdot\vec{b})\vec{c}$ sur un triplet particulier), `Série 2` Ex 1 isolé (ses équations horaires et la portée maximale $x_{\max} = v_0^2/g$ en $\alpha^* = \pi/4$ sont directement intégrées à l'Exercice 5).
+**S'appuie sur :** les bases de vecteurs.
+
+| Ex | Sujet | Niveau |
+| :-: | :--- | :---: |
+| 1 | Géométrie vectorielle 3D : projection, aire & coplanarité | Bonus |
+| 2 | Repère mobile orthonormé direct & formule de Poisson | Bonus |
+| 3 | Point sur une roue en roulement sans glissement (Cycloïde) | Rapide |
+| 4 | Cinématique du mécanisme Bielle–Manivelle–Piston | Rapide |
+| 5 | Portée maximale & Double trajectoire balistique (« Boules de neige ») | Bonus |
+| 6 | Expertise d'accident : freinage couplé à la balistique des débris | Rapide |
+| 7 | Nageur traversant une rivière à profil parabolique (2 méthodes) | Bonus |
+
+> [!tip] Niveaux
+> **À fond** : résoudre en entier. **Rapide** : poser la méthode et les équations, puis comparer au corrigé. **Bonus** : seulement s'il reste du temps.
 
 ---
 
 ### Exercice 1 — Géométrie vectorielle 3D : projection, aire & coplanarité `[Série 1 Ex 1 & Ex 2]`
-- [ ] **Partie A** `[Série 1 Ex 1]` — Dans un repère orthonormé direct $(O, \hat{1}, \hat{2}, \hat{3})$, on donne $A = (7, 4, 1)$ et $B = (-2, 5, 3)$. Déterminer :
+- [x] **Partie A** `[Série 1 Ex 1]` — Dans un repère orthonormé direct $(O, \hat{1}, \hat{2}, \hat{3})$, on donne $A = (7, 4, 1)$ et $B = (-2, 5, 3)$. Déterminer :
   1. les normes des vecteurs $\vec{OA}$, $\vec{OB}$, $\vec{AB}$ et $\vec{OA} + \vec{OB}$ ;
   2. les angles $\widehat{AOB}$ et $\widehat{OAB}$ ;
   3. la projection orthogonale de $\vec{AB}$ sur $\vec{OA}$ ;
   4. l'aire du triangle $OAB$ et les coordonnées du point $D$ défini par $\vec{OD} = \vec{OA} \wedge \vec{AB}$.
-- [ ] **Partie B** `[Série 1 Ex 2]` — Vérifier que les quatre points $A = (4, 5, 1)$, $B = (3, 0, 1)$, $C = (3, 9, 4)$ et $D = (1, -1, 4)$ sont coplanaires.
+- [x] **Partie B** `[Série 1 Ex 2]` — Vérifier que les quatre points $A = (4, 5, 1)$, $B = (3, 0, 1)$, $C = (3, 9, 4)$ et $D = (1, -1, 4)$ sont coplanaires.
 
 > [!tip]- Indice
 > Attention à l'orientation des vecteurs pour l'angle au sommet $A$ : $\widehat{OAB}$ est l'angle entre $\vec{AO} = -\vec{OA}$ et $\vec{AB}$. Pour la Partie B, quatre points sont coplanaires ssi le produit mixte $\det(\vec{AB}, \vec{AC}, \vec{AD})$ est nul.
@@ -78,7 +86,7 @@ tags:
 ---
 
 ### Exercice 2 — Repère mobile orthonormé direct & formule de Poisson `[Série 1 Ex 4]`
-- [ ] Soit $(O, \hat{x}(t), \hat{y}(t), \hat{z}(t))$ un repère droit (trièdre orthonormé direct) dont l'orientation évolue de façon dérivable au cours du temps.
+- [x] Soit $(O, \hat{x}(t), \hat{y}(t), \hat{z}(t))$ un repère droit (trièdre orthonormé direct) dont l'orientation évolue de façon dérivable au cours du temps.
   1. Établir les **six conditions différentielles** que doivent vérifier $\dot{\hat{x}}$, $\dot{\hat{y}}$ et $\dot{\hat{z}}$ pour que le repère demeure orthonormé au cours du temps.
   2. Montrer que ces six conditions sont automatiquement satisfaites s'il existe un vecteur vitesse angulaire instantanée $\vec{\omega}(t)$ tel que :
      $$\dot{\hat{x}} = \vec{\omega} \wedge \hat{x}, \qquad \dot{\hat{y}} = \vec{\omega} \wedge \hat{y}, \qquad \dot{\hat{z}} = \vec{\omega} \wedge \hat{z}$$
@@ -114,7 +122,7 @@ tags:
 ---
 
 ### Exercice 3 — Point sur une roue en roulement sans glissement (Cycloïde) `[Série 1 Ex 5]`
-- [ ] Une roue de rayon $R$ et d'axe $A$ roule sans glisser vers la droite sur un sol horizontal $Ox$ ($Oy$ vertical ascendant). On suit un point $P$ de sa circonférence, en prenant l'origine $O(0,0)$ au point où $P$ est en contact avec le sol à $\varphi = 0$ ($\varphi$ étant l'angle de rotation horaire de la roue).
+- [x] Une roue de rayon $R$ et d'axe $A$ roule sans glisser vers la droite sur un sol horizontal $Ox$ ($Oy$ vertical ascendant). On suit un point $P$ de sa circonférence, en prenant l'origine $O(0,0)$ au point où $P$ est en contact avec le sol à $\varphi = 0$ ($\varphi$ étant l'angle de rotation horaire de la roue).
 
 ![[phys101_sc1_roue_enonce.png|300]]
 
@@ -156,7 +164,7 @@ tags:
 ---
 
 ### Exercice 4 — Cinématique du mécanisme Bielle–Manivelle–Piston `[Série 1 Ex 6]`
-- [ ] Une roue de centre $O(0,0)$ et de rayon $R$ entraîne une bielle rigide $AB$ de longueur $L$ ($L > R$). L'articulation $A$ est sur la circonférence de la roue à l'angle polaire $\theta(t)$ par rapport à l'axe horizontal $Ox$, et l'articulation $B$ entraîne un piston astreint à coulisser sur l'axe $Ox$ ($x_B > 0$). Soit $C$ un point de la bielle situé à la distance $d$ de $A$.
+- [x] Une roue de centre $O(0,0)$ et de rayon $R$ entraîne une bielle rigide $AB$ de longueur $L$ ($L > R$). L'articulation $A$ est sur la circonférence de la roue à l'angle polaire $\theta(t)$ par rapport à l'axe horizontal $Ox$, et l'articulation $B$ entraîne un piston astreint à coulisser sur l'axe $Ox$ ($x_B > 0$). Soit $C$ un point de la bielle situé à la distance $d$ de $A$.
   1. Exprimer le vecteur position $\vec{OC}(\theta)$ en fonction de $\theta$, $R$, $L$ et $d$.
   2. Déterminer le vecteur vitesse $\vec{v}_C = \dot{\vec{OC}}$ en fonction de $\theta$ et $\dot{\theta}$ *(valeurs numériques de référence : $R = 1$, $L = 5.8$, $d = 0.1$)*.
 
@@ -196,7 +204,7 @@ tags:
 ---
 
 ### Exercice 5 — Portée maximale & Double trajectoire balistique (« Boules de neige ») `[Série 2 Ex 1 & Ex 2]`
-- [ ] Deux étudiants distants de $D = 25\text{ m}$ sur un terrain horizontal se lancent des boules de neige depuis le sol avec la même vitesse initiale $v_0 = 20\text{ m/s}$ (on néglige la résistance de l'air, $g = 9.81\text{ m/s}^2$). Pour surprendre son ami, le premier étudiant lance une première boule en cloche (angle $\theta_2$) pour faire diversion, puis attend un intervalle $\Delta t$ avant d'en lancer une seconde en tir tendu (angle $\theta_1 < \theta_2$) afin que les **deux boules percutent la cible simultanément**.
+- [x] Deux étudiants distants de $D = 25\text{ m}$ sur un terrain horizontal se lancent des boules de neige depuis le sol avec la même vitesse initiale $v_0 = 20\text{ m/s}$ (on néglige la résistance de l'air, $g = 9.81\text{ m/s}^2$). Pour surprendre son ami, le premier étudiant lance une première boule en cloche (angle $\theta_2$) pour faire diversion, puis attend un intervalle $\Delta t$ avant d'en lancer une seconde en tir tendu (angle $\theta_1 < \theta_2$) afin que les **deux boules percutent la cible simultanément**.
   a) Établir les équations horaires $(x(t), y(t))$, l'expression de la portée $x(\theta)$, et en déduire l'angle $\theta^*$ maximisant la portée ainsi que la distance maximale atteignable $x_{\max}$.
   b) Déterminer analytiquement puis numériquement les deux angles de tir $\theta_1$ et $\theta_2$ permettant d'atteindre la distance $D$.
   c) Calculer le temps d'attente $\Delta t$ entre les deux lancers.
@@ -239,7 +247,7 @@ tags:
 ---
 
 ### Exercice 6 — Expertise d'accident : freinage couplé à la balistique des débris `[Série 2 Ex 3]`
-- [ ] Un accident survient dans une rue de Lausanne limitée à $50\text{ km/h}$ : une voiture renverse un piéton sur chaussée sèche. L'enquêteur relève :
+- [x] Un accident survient dans une rue de Lausanne limitée à $50\text{ km/h}$ : une voiture renverse un piéton sur chaussée sèche. L'enquêteur relève :
   - des traces de freinage rectilignes de longueur totale $L = 60\text{ m}$, débutant $d = 15\text{ m}$ **avant** l'axe central d'un passage piéton de largeur $4\text{ m}$ ;
   - des débris de phares projetés jusqu'à une distance maximale $d = 15\text{ m}$ **après** l'axe du passage piéton ;
   - les phares sont situés à une hauteur $h = 1\text{ m}$ du sol (rupture instantanée sans explosion lors de l'impact, vol libre ensuite) ;
@@ -288,7 +296,7 @@ tags:
 ---
 
 ### Exercice 7 — Nageur traversant une rivière à profil parabolique (2 méthodes) `[Série 2 Ex 4]`
-- [ ] Une rivière de largeur $2l$ ($y \in [-l, +l]$) s'écoule selon l'axe $Ox$ avec le profil de vitesse laminaire parabolique :
+- [x] Une rivière de largeur $2l$ ($y \in [-l, +l]$) s'écoule selon l'axe $Ox$ avec le profil de vitesse laminaire parabolique :
   $$v(y) = v_0\left(1 - \frac{y^2}{l^2}\right)$$
   où $v_0$ est la vitesse maximale de l'eau au milieu ($y = 0$). Un nageur part de la rive $y(0) = -l$ en $x(0) = 0$ et nage à vitesse constante $u$ (par rapport à la berge) perpendiculairement au courant ($\dot{y} = u$). Déterminer la distance totale $D$ dont le nageur aura dérivé selon $Ox$ en atteignant la rive opposée $y = +l$ :
   a) par intégration horaire $x(t)$ ;

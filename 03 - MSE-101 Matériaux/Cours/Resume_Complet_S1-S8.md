@@ -18,7 +18,7 @@ tags:
 ---
 
 > [!note] Navigation
-> [[README|Accueil]] · [[_MOC - MSE-101 Matériaux|MOC MSE-101]] · [[Fiche_Memo_Ordres_Grandeur_et_Pieges|Fiche Mémo & Pièges]] · [[Serie_Condensee_1_Thermochimie_Atomistique_Liaisons|Séries condensées]]
+> [[README|Accueil]] · [[_MOC - MSE-101 Matériaux|MOC MSE-101]] · [[Fiche_Memo_Ordres_Grandeur_et_Pieges|Fiche Mémo & Pièges]] · [[Serie_Mat_1_Atomes_Reactions|Séries par module]]
 
 # MSE 101 : Matériaux — De la chimie aux propriétés (Semaines 1 à 8)
 
