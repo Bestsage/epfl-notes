@@ -4,7 +4,7 @@ course: "MSE-101"
 course_name: "Matériaux : De la chimie aux propriétés"
 instructor: "Prof. Véronique Michaud"
 semester: "BA1 — Automne 2026"
-weeks: "1-8"
+weeks: "1-14"
 type: "moc"
 status: "reference"
 tags:
@@ -24,7 +24,7 @@ tags:
 
 ---
 
-## Architecture du Cours (Semaines 1 à 8)
+## Architecture du Cours (Semaines 1 à 14)
 
 ```mermaid
 flowchart TD
@@ -39,6 +39,9 @@ flowchart TD
 
     P3["Partie III (S8.2) : Thermodynamique Chimique"] --> C1["S8.2 : 1er Principe, Enthalpie ΔH, Capacités thermiques & Loi de Hess"]
 
+    P4["S9-S11 : Réactions"] --> C2["Thermo & équilibre, acides-bases, rédox & corrosion"]
+    P5["S12-S14 : Transformations & propriétés"] --> C3["Diagrammes de phases, diffusion, thermique, électrique & magnétique"]
+
     A1 -.-> B1
     A2 -.-> B2
     A3 -.-> B1
@@ -48,10 +51,33 @@ flowchart TD
 
 ## Index des Notes
 
-### Cours complet
+### Cours par semaine
+| Semaine | Note | Sujet |
+| :---: | :--- | :--- |
+| **S1** | [[Ch01_Intro_Structure_Atome]] | Introduction et structure de l'atome |
+| **S2** | [[Ch02_Tableau_Periodique_Interactions]] | Tableau périodique et interactions |
+| **S3** | [[Ch03_Liaisons_Etat_Cristallin]] | Liaisons et état cristallin |
+| **S4** | [[Ch04_Cristallographie_Structures]] | Cristallographie et structures |
+| **S5** | [[Ch05_Elasticite]] | Élasticité |
+| **S6** | [[Ch06_Plasticite_Durete_Usure]] | Plasticité, dureté, usure |
+| **S7** | [[Ch07_Tenacite_Fatigue]] | Ténacité et fatigue |
+| **S8** | [[Ch08_Fatigue_Dimensionnement_Thermo]] | Fatigue (fin), dimensionnement, 1er principe |
+| **S9** | [[Ch09_Thermodynamique_Equilibre]] | Thermodynamique et équilibre chimique |
+| **S10** | [[Ch10_Acides_Bases]] | Acides et bases |
+| **S11** | [[Ch11_Redox_Electrochimie_Corrosion]] | Oxydoréduction, électrochimie, corrosion |
+| **S12** | [[Ch12_Diagrammes_Phases]] | Diagrammes de phases |
+| **S13** | [[Ch13_Diffusion_Proprietes_Thermiques]] | Diffusion et propriétés thermiques |
+| **S14** | [[Ch14_Proprietes_Electriques_Magnetiques]] | Propriétés électriques et magnétiques |
+
+### Examen (vendredi 22 janvier 2027, 9h15)
+- [[Formulaire_Examen_annote|Formulaire d'examen annotable]]
+- [[Test_Blanc_Novembre_2026|Test blanc du 5 novembre 2026]] (corrigé masqué)
+- [[Index_Examens_Complements|Anciens examens 2022–2026, séries 7–14]]
+
+### Synthèse (ancienne, S1–S8 seulement)
 | Semaines | Note | Contenu principal |
 | :---: | :--- | :--- |
-| **S1–S8** | [[Resume_Complet_S1-S8]] | Synthèse théorique exhaustive des Parties I, II et III + tableau comparatif des ordres de grandeur et checklist des formules |
+| **S1–S8** | [[Resume_Complet_S1-S8]] | Synthèse théorique des Parties I, II et début III, ordres de grandeur et formules |
 
 ### Fiche Mémo Examens
 | Portée | Note | Contenu principal |
@@ -82,3 +108,6 @@ flowchart TD
 - [ ] **Élasticité & Plasticité** : Passer entre $(\sigma_n, \varepsilon_n)$ et $(\sigma_v, \varepsilon_v)$, appliquer Schmid ($\tau = \sigma\cos\phi\cos\lambda$), Hall-Petch et $H_{\text{[MPa]}} \approx 3\sigma_e \approx 10\cdot HV$
 - [ ] **Rupture & Fatigue** : Calculer $a_c$ en **mètres** avec $K_{Ic} = Y\sigma\sqrt{\pi a}$, distinguer Goodman / Miner / Paris, appliquer le critère LBB ($\frac{K_{Ic}^2}{\sigma_e}$)
 - [ ] **Thermodynamique** : Convention des signes, $\Delta H = Q_P$, savoir calculer $\Delta_r H^\circ$ par Loi de Hess ou par énergies de liaison (attention au sens : $\text{rompues} - \text{formées}$ vs $\text{produits} - \text{réactifs}$ !)
+- [ ] **Équilibres** : $\Delta G^0=-RT\ln K$, pH (fort, faible, tampon), Nernst et $\Delta G=-zF\Delta E$
+- [ ] **Phases & transport** : règle de Gibbs, leviers, $L=\sqrt{Dt}$, contrainte thermique $E\alpha\Delta T$
+- [ ] **Électrique & magnétique** : dia/para/ferro, hystérèse, aimant doux/dur

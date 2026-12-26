@@ -4,7 +4,7 @@ course: "PHYS-101"
 course_name: "Physique Générale I (Mécanique)"
 instructor: "Dr. Ph. Müllhaupt"
 semester: "BA1 — Automne 2026"
-weeks: "1-12"
+weeks: "1-14"
 type: "moc"
 status: "reference"
 tags:
@@ -42,16 +42,27 @@ flowchart TD
 ### Cours complets & Guides
 | Chapitre / Semaines | Note | Contenu principal |
 | :---: | :--- | :--- |
+| **Ch. I** | [[Ch01_Vecteurs_Cinematique]] | Vecteurs, produits, cinématique, Leibniz |
+| **Ch. II** | [[Ch02_Newton_Balistique]] | Newton, moments, centre de masse, balistique, 2 corps |
+| **Ch. III** | [[Ch03_Oscillateur_I]] | Ressort, pendule par 3 méthodes, complexes |
+| **Ch. IV** | [[Ch04_Energie_Travail_Puissance]] | Travail, potentiel, conservation, stabilité |
+| **Ch. V** | [[Ch05_Oscillateur_II]] | Amorti, forcé, résonance, battements, facteur Q |
+| **Ch. VI** | [[Ch06_Rotations]] | Matrices de rotation, Poisson, cylindriques, sphériques |
+| **Ch. VII** | [[Ch07_Corps_Solide]] | Tenseur d'inertie, Steiner, transferts, énergie |
+| **Ch. VIII** | [[Ch08_Gyroscopes_Mouvement_Relatif]] | Référentiels accélérés, angles d'Euler, équations d'Euler |
+| **Ch. IX** | [[Ch09_Chocs]] | Percussions, chocs, restitution, centre de percussion |
 | **S1–S8** | [[Guide_Revision_S1-S8]] | Théorie + pratique des 8 premières semaines (7 étapes, vecteurs, balistique, pendule 3 méthodes, énergie/stabilité, résonance, Poisson, RSG, tenseur d'inertie, angles d'Euler & gyroscopes) |
-| **Ch. X (S10)** | [[Ch10_Lagrange_I]] | Formalisme Lagrangien $L = T - V$, énergie cinétique du solide (en $G$, en $A$, point fixe $O$), méthode en 9 étapes, exemple barre + anneau, variables cycliques |
-| **Ch. XI (S11)** | [[Ch11_Lagrange_II]] | Contraintes holonômes, déplacements virtuels $\delta\vec{r}$, liaisons parfaites, principe de d'Alembert, déduction des équations d'Euler-Lagrange, glissière hémisphérique |
-| **Ch. XIII–XIV** | [[cours_physique_i_frottement_statique]] | Frottement visqueux et sec, liaisons, torseurs, statique, travaux virtuels |
-| **Ch. XII (S12)** | [[Ch12_Kepler_Forces_Centrales]] | Coniques, mouvement central, loi des aires, formule de Binet, force en $1/\rho^2$, 1ʳᵉ/2ᵉ/3ᵉ lois de Kepler, problème à 2 corps, dynamique terrestre, Coriolis & pendule de Foucault |
+| **Ch. X** | [[Ch10_Lagrange_I]] | Lagrangien, coordonnées généralisées, marche à suivre, barre + anneau |
+| **Ch. XI** | [[Ch11_Lagrange_II]] | Liaisons parfaites, d'Alembert, pendule, glissière hémisphérique |
+| **Ch. XII** | [[Ch12_Kepler_Forces_Centrales]] | Coniques, aires, Binet, Kepler, 2 corps, Coriolis, Foucault |
+| **Ch. XIII** | [[Ch13_Frottement]] | Frottements visqueux et sec, forces généralisées, liaisons |
+| **Ch. XIV** | [[Ch14_Statique]] | Torseurs, équilibre, coupe virtuelle, travaux virtuels |
 
 ### Résumés & Formulaire
 | Portée | Note | Quand l'utiliser ? |
 | :---: | :--- | :--- |
 | **S1–S12** | [[Formulaire_Physique_I]] | **Formulaire tout-en-un** (cinématique curviligne, inerties classiques, Euler, Lagrange, Kepler, Coriolis) |
+| **Examen** | [[Formulaire_Examen_annote]] | Le formulaire officiel, à annoter section par section |
 | **Ch. XII** | [[Resume_Ch12_Kepler]] | Relecture pédagogique rapide (Explication + "Notes à prendre") de Kepler & Coriolis |
 
 ### Exercices Corrigés
@@ -59,6 +70,14 @@ flowchart TD
 | :---: | :--- | :--- |
 | **S1–S8** | [[Exos_S1-S8_Mecanique_Solide_Euler]] | 7 problèmes complets type Müllhaupt (Balistique/frottement, Oscillateur avec poulie, Stabilité & petites oscillations, Forcé/Résonance $2\times 2$, Tube tournant/Poisson, Cylindre RSG par 2 méthodes, Tenseur d'inertie & Gyroscope) |
 | **Ch. X–XII** | [[Exos_Ch10-12_Lagrange_Kepler_Coriolis]] | 7 problèmes complets (Pendule sur chariot mobile par Lagrange + variable cyclique, Barre/Disque roulant par Lagrange, d'Alembert sur coin mobile, Orbite elliptique & vitesse de libération, Formule de Binet en $1/\rho^3$, Système binaire à 2 corps, Chute libre vers l'Est & Foucault) |
+
+#### Tests blancs, assimilation, compléments
+| Note | Contenu |
+| :--- | :--- |
+| [[Test_Blanc_Octobre_2026]] | Perles sur rail + 2 QCM, corrigé repliable |
+| [[Test_Blanc_Decembre_2026]] | Cylindre « demi-lune » en statique, corrigé repliable |
+| [[Exos_Assimilation_Theorie]] | Séries d'assimilation 1, 2, 4–8 et 13 |
+| [[Index_Complements_Moodle]] | Exercices en classe, indications et compléments (PDF) |
 
 #### Séries Condensées (Séries 1–6, un module par thème)
 | Série | Note | Couverture (Séries originales) |

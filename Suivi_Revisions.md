@@ -40,7 +40,7 @@ Algèbre + physique ≥ **10.25**.
 
 | Session | Branche   | À faire                                                            | Résultat | Temps |
 | :-----: | :-------- | :----------------------------------------------------------------- | :------: | :---: |
-|    1    | Physique  | [[Serie_Phys_2_Oscillateurs\|Module 2]] : Ex 2 (rapide), Ex 3      |  |       |
+|    1    | Physique  | [[Serie_Phys_2_Oscillateurs\|Module 2]] : Ex 2 (rapide), Ex 3      | x |       |
 |    2    | Matériaux | [[Serie_Mat_1_Atomes_Reactions\|Module 1]] : Ex 1 (rapide), 2 et 3 | x |       |
 
 ## Vendredi 25 décembre : off
@@ -49,7 +49,7 @@ Algèbre + physique ≥ **10.25**.
 
 | Session | Branche | À faire | Résultat | Temps | Ce qui a bloqué |
 | :-: | :--- | :--- | :-: | :-: | :--- |
-| 1 | Physique | [[Serie_Phys_2_Oscillateurs\|Module 2]] : Ex 4, Ex 5 (rapide) |  |  |  |
+| 1 | Physique | [[Serie_Phys_2_Oscillateurs\|Module 2]] : Ex 4, Ex 5 (rapide) | x |  |  |
 | 2 | Matériaux | [[Serie_Mat_2_Liaisons\|Module 2]] : Ex 1 (rapide), 2, 3 (rapide) |  |  |  |
 | 3 | Physique | [[Serie_Phys_2_Oscillateurs\|Module 2]] : Ex 6 |  |  |  |
 | 4 | Matériaux | [[Serie_Mat_3_Cristaux\|Module 3]] : Ex 1 (rapide), 2 |  |  |  |

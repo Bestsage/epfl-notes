@@ -4,7 +4,7 @@ course: "MATH-111"
 course_name: "Algèbre Linéaire (Linear Algebra)"
 instructor: "Dr. Aline Zanardini"
 semester: "BA1 — Automne 2026"
-weeks: "1-12"
+weeks: "1-14"
 type: "moc"
 status: "reference"
 tags:
@@ -26,7 +26,7 @@ tags:
 
 ---
 
-## Progression du Cours (S1 → S12)
+## Progression du Cours
 
 ```mermaid
 flowchart TD
@@ -43,7 +43,29 @@ flowchart TD
 
 ## Index des Notes
 
-### Cours complets
+### Cours par chapitre (suit le résumé officiel)
+| Ch. | Note | Sujet |
+| :---: | :--- | :--- |
+| 1 | [[Ch01_Systemes_Lineaires]] | Systèmes linéaires |
+| 2 | [[Ch02_Vecteurs_Ax_b]] | Vecteurs de Rⁿ et Ax = b |
+| 3 | [[Ch03_Applications_Lineaires]] | Applications linéaires de Rᵐ dans Rⁿ |
+| 4 | [[Ch04_Calcul_Matriciel_Inverse]] | Calcul matriciel et inverse |
+| 5 | [[Ch05_Determinants]] | Déterminants |
+| 6 | [[Ch06_Espaces_Vectoriels_Bases]] | Espaces vectoriels, bases, dimension |
+| 7 | [[Ch07_Noyau_Image_Rang]] | Noyau, image et rang |
+| 8 | [[Ch08_Matrices_Changement_Base]] | Matrices d'applications et changement de base |
+| 9 | [[Ch09_Valeurs_Propres_Diagonalisation]] | Valeurs propres et diagonalisation |
+| 10 | [[Ch10_Orthogonalite_Moindres_Carres]] | Orthogonalité, projections, moindres carrés |
+| 11 | [[Ch11_Matrices_Symetriques_SVD]] | Matrices symétriques et SVD |
+| 12 | [[Ch12_Systemes_Differentiels]] | Systèmes différentiels linéaires |
+| 13 | [[Ch13_Inversibilite_Recap]] | Récapitulatif : inversibilité et colonnes libres |
+
+### Examen (lundi 18 janvier 2027, 9h15, sans aucun document)
+- [[A_Connaitre_Examen_annote|À connaître par cœur (à annoter)]]
+- [[Midterm_Blanc_A26|Midterm blanc 2026]] (corrigé masqué)
+- [[Index_Examens_Documents|Anciens examens 2022–2025, séries 1–13, PDF du cours]]
+
+### Anciennes synthèses
 | Semaines | Note | Contenu principal |
 | :---: | :--- | :--- |
 | **S1–S6** | [[Synthese_Theorie_S1-S6]] | Gauss, RREF, Span, indépendance, matrices standard, inversibilité, déterminants, IMT, espaces abstraits, $\text{Nul}$/$\text{Col}$, $\text{Ker}$/$\text{Im}$ |
@@ -88,3 +110,4 @@ flowchart TD
 - [ ] **S9–S10** : Diagonaliser $A = PDP^{-1}$, comparer multiplicité algébrique vs géométrique, traiter les valeurs propres complexes ($A = PCP^{-1}$)
 - [ ] **S11** : Projeter orthogonalement sur un sous-espace, utiliser $Q^TQ = I$ et $(\text{Row } A)^\perp = \text{Nul } A$
 - [ ] **S12** : Appliquer Gram-Schmidt, trouver $A = QR$, résoudre les équations normales $A^T A \hat{x} = A^T b$, diagonaliser orthogonalement ($A = PDP^T$) et calculer une SVD ($A = U\Sigma V^T$)
+- [ ] **S14** : Résoudre $x'=Ax$ avec condition initiale, et une équation linéaire d'ordre 2
