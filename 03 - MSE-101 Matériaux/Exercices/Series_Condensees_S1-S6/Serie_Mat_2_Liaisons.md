@@ -5,8 +5,9 @@ course_name: "Matériaux : De la chimie aux propriétés"
 instructor: "Prof. Véronique Michaud"
 semester: "BA1 — Automne 2026"
 weeks: "3"
+planning: "2026-12-26"
 type: "exercices"
-status: "a-faire"
+status: "en-cours"
 tags:
   - epfl/ba1
   - epfl/mse-101
@@ -18,6 +19,7 @@ tags:
 
 # Module 2 — Liaisons & Potentiel interatomique
 
+**Au planning :** Ex 1 sam. 26 déc., Ex 2 mar. 19 janv., Ex 3 en bonus · [[Suivi_Revisions|Suivi]]
 **S'appuie sur :** le module 1 (configurations électroniques).
 
 | Ex | Sujet | Niveau |

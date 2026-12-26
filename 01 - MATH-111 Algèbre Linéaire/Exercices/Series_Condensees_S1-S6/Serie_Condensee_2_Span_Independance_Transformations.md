@@ -5,6 +5,7 @@ course_name: "Algèbre Linéaire (Linear Algebra)"
 instructor: "Dr. Aline Zanardini"
 semester: "BA1 — Automne 2026"
 weeks: "2-3"
+planning: "fait"
 type: "exercices"
 status: "fait"
 tags:
@@ -20,6 +21,8 @@ tags:
 
 # Série Condensée 2 — Span, Indépendance Linéaire & Transformations Linéaires
 
+**Au planning :** fait · [[Suivi_Revisions|Suivi]]
+
 > [!info] Couverture & Sélection (fin HW2 + tout HW3)
 > - **Inclus (9 exercices)** : `HW2` Ex 3, 4, 7, 8+9 (condensé) · `HW3` Ex 1, 2, 3, 4 (B, C), 5+6 (condensé), 7, 8.
 > - **Skippés (redondants ou trop basiques)** : `HW2` Ex 5 (redondant avec `HW1` Ex 8), `HW2` Ex 11 (QCM trivial), `HW3` Ex 4A (redondant avec 4B/4C), `HW3` Ex 9 (redondant avec `HW1` Ex 8), `HW3` Ex 10 (redondant avec `HW3` Ex 3–4).
@@ -27,7 +30,7 @@ tags:
 ---
 
 ### Exercice 1 — Indépendance linéaire & famille génératrice `[HW2 Ex 3]`
-- [ ] Les trois vecteurs suivants sont-ils linéairement indépendants ? Engendrent-ils tout $\mathbb{R}^3$ (pour a et b) ou tout $\mathbb{R}^2$ (pour c) ?
+- [x] Les trois vecteurs suivants sont-ils linéairement indépendants ? Engendrent-ils tout $\mathbb{R}^3$ (pour a et b) ou tout $\mathbb{R}^2$ (pour c) ?
   a) $\mathbf{v}_1 = \begin{pmatrix} 1 \\ 2 \\ 1 \end{pmatrix},\; \mathbf{v}_2 = \begin{pmatrix} 1 \\ 0 \\ 0 \end{pmatrix},\; \mathbf{v}_3 = \begin{pmatrix} 0 \\ 1 \\ 0 \end{pmatrix}$
   b) $\mathbf{v}_1 = \begin{pmatrix} 1 \\ 1 \\ 0 \end{pmatrix},\; \mathbf{v}_2 = \begin{pmatrix} -1 \\ -1 \\ 0 \end{pmatrix},\; \mathbf{v}_3 = \begin{pmatrix} 1 \\ 2 \\ 3 \end{pmatrix}$
   c) $\mathbf{v}_1 = \begin{pmatrix} 1 \\ 1 \end{pmatrix},\; \mathbf{v}_2 = \begin{pmatrix} 3 \\ 1 \end{pmatrix},\; \mathbf{v}_3 = \begin{pmatrix} 2 \\ 7 \end{pmatrix}$
@@ -40,7 +43,7 @@ tags:
 ---
 
 ### Exercice 2 — Déduire la RREF à partir de propriétés théoriques `[HW2 Ex 4]`
-- [ ] Décrire la forme échelonnée réduite (RREF) de $A$ dans chacun des cas suivants :
+- [x] Décrire la forme échelonnée réduite (RREF) de $A$ dans chacun des cas suivants :
   a) $A$ est une matrice $3 \times 3$ dont les colonnes sont linéairement indépendantes.
   b) $A = (\mathbf{a}_1\;\; \mathbf{a}_2)$ est une matrice $4 \times 2$ où $\mathbf{a}_2$ n'est pas un multiple de $\mathbf{a}_1$ (et $\mathbf{a}_1 \neq \mathbf{0}$).
   c) $A = (\mathbf{a}_1\;\; \mathbf{a}_2\;\; \mathbf{a}_3)$ est une matrice $4 \times 3$ telle que $\mathbf{a}_1, \mathbf{a}_2$ sont linéairement indépendants et $\mathbf{a}_3$ n'est pas combinaison linéaire de $\mathbf{a}_1$ et $\mathbf{a}_2$.
@@ -56,7 +59,7 @@ tags:
 ---
 
 ### Exercice 3 — Géométrie du Span & appartenance `[HW2 Ex 7]`
-- [ ] Soient $\mathbf{v}_1 = \begin{pmatrix} 1 \\ 1 \\ -2 \end{pmatrix}$ et $\mathbf{v}_2 = \begin{pmatrix} -2 \\ 3 \\ 0 \end{pmatrix}$.
+- [x] Soient $\mathbf{v}_1 = \begin{pmatrix} 1 \\ 1 \\ -2 \end{pmatrix}$ et $\mathbf{v}_2 = \begin{pmatrix} -2 \\ 3 \\ 0 \end{pmatrix}$.
   a) Donner une interprétation géométrique de $\operatorname{span}\{\mathbf{v}_1, \mathbf{v}_2\}$.
   b) Le vecteur $\mathbf{b} = \begin{pmatrix} 1 \\ 1 \\ 2 \end{pmatrix}$ appartient-il à $\operatorname{span}\{\mathbf{v}_1, \mathbf{v}_2\}$ ?
 
@@ -70,7 +73,7 @@ tags:
 ---
 
 ### Exercice 4 — Reconnaître une transformation linéaire & matrice standard `[HW3 Ex 1]`
-- [ ] Déterminer lesquelles des transformations suivantes sont linéaires et écrire leur matrice standard lorsque c'est possible :
+- [x] Déterminer lesquelles des transformations suivantes sont linéaires et écrire leur matrice standard lorsque c'est possible :
   a) $T : \mathbb{R} \to \mathbb{R},\; x \mapsto \sin x$
   b) $T : \mathbb{R} \to \mathbb{R}^2,\; x \mapsto (x, x^2)$
   c) $T : \mathbb{R}^2 \to \mathbb{R}^2,\; (x, y) \mapsto (x + y,\; 2x - 3y)$
@@ -87,7 +90,7 @@ tags:
 ---
 
 ### Exercice 5 — Rotation dans le plan $\mathbb{R}^2$ `[HW3 Ex 2]`
-- [ ] Décrire géométriquement la transformation linéaire $T : \mathbb{R}^2 \to \mathbb{R}^2$ donnée par $T(\mathbf{u}) = A\mathbf{u}$, où :
+- [x] Décrire géométriquement la transformation linéaire $T : \mathbb{R}^2 \to \mathbb{R}^2$ donnée par $T(\mathbf{u}) = A\mathbf{u}$, où :
 $$A = \begin{pmatrix} \cos\theta & -\sin\theta \\ \sin\theta & \cos\theta \end{pmatrix}.$$
 *Indice : calculer les images de $\mathbf{e}_1 = \begin{pmatrix} 1 \\ 0 \end{pmatrix}$ et $\mathbf{e}_2 = \begin{pmatrix} 0 \\ 1 \end{pmatrix}$.*
 
@@ -98,10 +101,10 @@ $$A = \begin{pmatrix} \cos\theta & -\sin\theta \\ \sin\theta & \cos\theta \end{p
 ---
 
 ### Exercice 6 — Injectivité, surjectivité, bijectivité `[HW3 Ex 3 & 4 B, C]`
-- [ ] a) Calculer la matrice standard de $T : \mathbb{R}^4 \to \mathbb{R}^3$ définie par :
+- [x] a) Calculer la matrice standard de $T : \mathbb{R}^4 \to \mathbb{R}^3$ définie par :
 $$T\begin{pmatrix} x \\ y \\ z \\ u \end{pmatrix} = \begin{pmatrix} x + 3y + 5z + 7u \\ -x + 3y \\ x + 2y + 3z + 7u \end{pmatrix}$$
 et déterminer si $T$ est injective, surjective, bijective.
-- [ ] b) Même question (injective / surjective / bijective) pour les transformations linéaires associées aux matrices :
+- [x] b) Même question (injective / surjective / bijective) pour les transformations linéaires associées aux matrices :
 $$B = \begin{pmatrix} 1 & 1 & 1 & 1 \\ 2 & 2 & 3 & 4 \\ 2 & 2 & 2 & 2 \\ 0 & 0 & 1 & 2 \end{pmatrix}, \qquad C = \begin{pmatrix} 1 & 4 & 5 & 0 & 9 \\ 2 & 3 & 5 & 1 & 8 \\ 3 & 1 & 4 & 6 & 7 \\ 1 & 0 & 1 & 0 & 1 \end{pmatrix}.$$
 
 > [!success]- Correction détaillée — Exercice 6
@@ -124,7 +127,7 @@ $$B = \begin{pmatrix} 1 & 1 & 1 & 1 \\ 2 & 2 & 3 & 4 \\ 2 & 2 & 2 & 2 \\ 0 & 0 &
 ---
 
 ### Exercice 7 — Vrai / Faux : Indépendance linéaire `[HW2 Ex 8 & 9 sélection]`
-- [ ] Indiquer si chaque affirmation est Vraie ou Fausse et justifier brièvement :
+- [x] Indiquer si chaque affirmation est Vraie ou Fausse et justifier brièvement :
   a) Si l'équation $A\mathbf{x} = \mathbf{0}$ admet la solution triviale, alors les colonnes de $A$ sont linéairement indépendantes.
   b) Si $A$ a des colonnes linéairement dépendantes, alors $A\mathbf{x} = \mathbf{0}$ admet une solution non triviale.
   c) Les colonnes de toute matrice $4 \times 5$ sont linéairement dépendantes.
@@ -143,7 +146,7 @@ $$B = \begin{pmatrix} 1 & 1 & 1 & 1 \\ 2 & 2 & 3 & 4 \\ 2 & 2 & 2 & 2 \\ 0 & 0 &
 ---
 
 ### Exercice 8 — Vrai / Faux : Transformations linéaires `[HW3 Ex 5 & 6 sélection]`
-- [ ] Indiquer si chaque affirmation est Vraie ou Fausse et justifier brièvement :
+- [x] Indiquer si chaque affirmation est Vraie ou Fausse et justifier brièvement :
   a) Pour une matrice $m \times n$, l'image de $\mathbf{x} \mapsto A\mathbf{x}$ est contenue dans $\mathbb{R}^n$.
   b) Toute transformation linéaire $T : \mathbb{R}^m \to \mathbb{R}^n$ est donnée par la multiplication à gauche par une matrice réelle.
   c) La fonction $f : \mathbb{R} \to \mathbb{R}$ définie par $f(x) = mx^2 + b$ est linéaire pour $b = 0$.
@@ -164,13 +167,13 @@ $$B = \begin{pmatrix} 1 & 1 & 1 & 1 \\ 2 & 2 & 3 & 4 \\ 2 & 2 & 2 & 2 \\ 0 & 0 &
 ---
 
 ### Exercice 9 — QCM style Examen `[HW3 Ex 7 & 8]`
-- [ ] **QCM 1** `[HW3 Ex 7]` — Soient $\mathbf{v}_1 = \begin{pmatrix} 1 \\ 3 \\ -2 \end{pmatrix}$, $\mathbf{v}_2 = \begin{pmatrix} -2 \\ -6 \\ 4 \end{pmatrix}$, $\mathbf{v}_3 = \begin{pmatrix} 1 \\ 2 \\ h \end{pmatrix}$. Laquelle (ou lesquelles) des affirmations suivantes est vraie ?
+- [x] **QCM 1** `[HW3 Ex 7]` — Soient $\mathbf{v}_1 = \begin{pmatrix} 1 \\ 3 \\ -2 \end{pmatrix}$, $\mathbf{v}_2 = \begin{pmatrix} -2 \\ -6 \\ 4 \end{pmatrix}$, $\mathbf{v}_3 = \begin{pmatrix} 1 \\ 2 \\ h \end{pmatrix}$. Laquelle (ou lesquelles) des affirmations suivantes est vraie ?
   - [ ] $\{\mathbf{v}_1, \mathbf{v}_2, \mathbf{v}_3\}$ est linéairement indépendant pour $h = -2$.
   - [ ] $\mathbf{v}_2$ dépend linéairement de $\mathbf{v}_1$ et $\mathbf{v}_3$ pour $h \neq 2$.
   - [ ] $\{\mathbf{v}_1, \mathbf{v}_2, \mathbf{v}_3\}$ est linéairement indépendant pour $h \neq -2$.
   - [ ] $\mathbf{v}_3$ dépend linéairement de $\mathbf{v}_1$ et $\mathbf{v}_2$ pour $h = 2$.
 
-- [ ] **QCM 2** `[HW3 Ex 8]` :
+- [x] **QCM 2** `[HW3 Ex 8]` :
   a) Combien de colonnes de pivots une matrice $7 \times 5$ doit-elle avoir pour que ses colonnes soient linéairement indépendantes ?
      - [ ] Moins de 5 · [ ] Exactement 5 · [ ] Exactement 7 · [ ] Entre 5 et 7
   b) Combien de colonnes de pivots une matrice $5 \times 7$ doit-elle avoir pour que ses colonnes engendrent $\mathbb{R}^5$ ?

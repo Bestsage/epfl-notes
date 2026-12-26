@@ -9,7 +9,7 @@ tags:
 
 # Suivi des révisions
 
-[[README|Accueil]]
+[[README|Accueil]] · [[Avancement|Tableau de bord]] · [[Annales_PG1|Annales de physique]]
 
 ## Objectifs
 
@@ -21,27 +21,39 @@ tags:
 
 Algèbre + physique ≥ **10.25**.
 
-## Où j'en suis
+## Où j'en suis (26 décembre)
 
-| Branche | Fait | Reste (séries 1 à 6) |
+| Branche | Fait | Ensuite |
 | :--- | :--- | :--- |
-| **Algèbre** | SC1 à SC4 | Reprises |
-| **Physique** | Module 1, module 2 Ex 1 | Module 2 dès l'Ex 2, modules 3 et 4 |
-| **Matériaux** | Rien | Modules 1 à 5 |
+| **Algèbre** | SC1 à SC4 | A22 en diagnostic, puis SC5 à SC8 |
+| **Physique** | Module 1, module 2 Ex 1 à 5 | Module 2 Ex 6, puis modules 3 à 9 |
+| **Matériaux** | Module 1 | Module 2 Ex 1, puis modules 6 à 11 |
 
 ## Règles
-1. Une session = 1h30, puis une vraie pause.
-2. Commencer sans corrigé. Bloqué 5 min : ouvrir l'indice.
-3. Résultat : **S** = seul, **I** = avec indice, **R** = raté (à reprendre).
+
+> [!tip] Une session
+> 1. 1h30, puis une vraie pause. 3 ou 4 sessions par jour, la physique le matin.
+> 2. Commencer sans corrigé. Bloqué : l'indice après 5 min, mais **10 à 15 min en physique**.
+> 3. Première session du jour : 10 min pour reposer les équations d'un ancien raté.
+> 4. Colonne Résultat : **S** = seul, **I** = avec indice, **R** = raté. Et une ligne sur ce qui a bloqué.
+> 5. Chaque **R** revient 2 ou 3 jours plus tard, sur feuille blanche.
+
+> [!warning] Si je prends du retard
+> - Couper dans cet ordre : collection de physique, STI 2022, module 9, module 8.
+> - Côté chimie : les restes des modules 2 à 5.
+> - **Jamais** : modules 5 et 6 de physique, examen 2019, algèbre.
+
+> [!info] Points négatifs en algèbre
+> QCM (+3 / −1) : répondre dès qu'**une** option est éliminée. Vrai/Faux (+1 / −1) : seulement si je penche d'un côté.
 
 ---
 
 ## Jeudi 24 décembre (matin)
 
-| Session | Branche   | À faire                                                            | Résultat | Temps |
-| :-----: | :-------- | :----------------------------------------------------------------- | :------: | :---: |
-|    1    | Physique  | [[Serie_Phys_2_Oscillateurs\|Module 2]] : Ex 2 (rapide), Ex 3      | x |       |
-|    2    | Matériaux | [[Serie_Mat_1_Atomes_Reactions\|Module 1]] : Ex 1 (rapide), 2 et 3 | x |       |
+| Session | Branche | À faire | Résultat | Temps | Ce qui a bloqué |
+| :-: | :--- | :--- | :-: | :-: | :--- |
+| 1 | Physique | [[Serie_Phys_2_Oscillateurs\|Module 2]] : Ex 2 (rapide), Ex 3 | x |  |  |
+| 2 | Matériaux | [[Serie_Mat_1_Atomes_Reactions\|Module 1]] : Ex 1 (rapide), 2 et 3 | x |  |  |
 
 ## Vendredi 25 décembre : off
 
@@ -50,37 +62,211 @@ Algèbre + physique ≥ **10.25**.
 | Session | Branche | À faire | Résultat | Temps | Ce qui a bloqué |
 | :-: | :--- | :--- | :-: | :-: | :--- |
 | 1 | Physique | [[Serie_Phys_2_Oscillateurs\|Module 2]] : Ex 4, Ex 5 (rapide) | x |  |  |
-| 2 | Matériaux | [[Serie_Mat_2_Liaisons\|Module 2]] : Ex 1 (rapide), 2, 3 (rapide) |  |  |  |
+| 2 | Matériaux | [[Serie_Mat_2_Liaisons\|Module 2]] : finir l'Ex 1 (en cours) |  |  |  |
 | 3 | Physique | [[Serie_Phys_2_Oscillateurs\|Module 2]] : Ex 6 |  |  |  |
-| 4 | Matériaux | [[Serie_Mat_3_Cristaux\|Module 3]] : Ex 1 (rapide), 2 |  |  |  |
+| 4 | Algèbre | [[A22_common_part_questions.pdf\|A22]] : Vrai/Faux, sans notes |  |  |  |
 
 ## Dimanche 27 décembre
 
 | Session | Branche | À faire | Résultat | Temps | Ce qui a bloqué |
 | :-: | :--- | :--- | :-: | :-: | :--- |
 | 1 | Physique | [[Serie_Phys_3_Energie_Stabilite\|Module 3]] : Ex 1 et 2 |  |  |  |
-| 2 | Matériaux | [[Serie_Mat_3_Cristaux\|Module 3]] : Ex 3 et 4 |  |  |  |
-| 3 | Physique | [[Serie_Phys_4_Reperes_Tournants\|Module 4]] : Ex 1, 2 et 3 (rapides) |  |  |  |
-| 4 | Matériaux | [[Serie_Mat_3_Cristaux\|Module 3]] : Ex 5, puis 6 et 7 (rapides) |  |  |  |
+| 2 | Physique | [[Serie_Phys_3_Energie_Stabilite\|Module 3]] : Ex 3, puis les ratés du module 2 |  |  |  |
+| 3 | Algèbre | [[A22_common_part_questions.pdf\|A22]] : QCM chronométré (diagnostic, ne pas viser le score) |  |  |  |
 
 ## Lundi 28 décembre
 
 | Session | Branche | À faire | Résultat | Temps | Ce qui a bloqué |
 | :-: | :--- | :--- | :-: | :-: | :--- |
-| 1 | Physique | [[Serie_Phys_4_Reperes_Tournants\|Module 4]] : Ex 4, Ex 5 (rapide) |  |  |  |
-| 2 | Matériaux | [[Serie_Mat_4_Polymeres_Elasticite\|Module 4]] : Ex 1 (rapide), 2 |  |  |  |
-| 3 | Matériaux | [[Serie_Mat_4_Polymeres_Elasticite\|Module 4]] : Ex 3 (rapide), 4, 5 (rapide) |  |  |  |
-| 4 | Algèbre | Reprendre ce qui avait bloqué dans SC1 à SC4 |  |  |  |
+| 1 | Physique | [[Serie_Phys_4_Reperes_Tournants\|Module 4]] : Ex 1, 2 et 3 (rapides) |  |  |  |
+| 2 | Algèbre | [[A22_common_part_questions.pdf\|A22]] avec le [[A22_common_part_answers.pdf\|corrigé]] : corriger et lister les trous |  |  |  |
+| 3 | Matériaux | [[Serie_Mat_6_Diagrammes_Phases\|Module 6]] : diagrammes de phases |  |  |  |
 
 ## Mardi 29 décembre
 
 | Session | Branche | À faire | Résultat | Temps | Ce qui a bloqué |
 | :-: | :--- | :--- | :-: | :-: | :--- |
-| 1 | Matériaux | [[Serie_Mat_5_Plasticite_Durcissement\|Module 5]] : Ex 1 et 2 |  |  |  |
-| 2 | Matériaux | [[Serie_Mat_5_Plasticite_Durcissement\|Module 5]] : Ex 3 et 4 (rapides), puis les ratés |  |  |  |
-| 3 | Physique | Reprendre les ratés des modules 2 à 4 |  |  |  |
-| 4 | Algèbre | Vrai/Faux des SC1 à SC4, sans notes |  |  |  |
+| 1 | Physique | [[Serie_Phys_4_Reperes_Tournants\|Module 4]] : Ex 4, Ex 5 (rapide), puis un raté |  |  |  |
+| 2 | Algèbre | [[Serie_Condensee_5_Bases_Changement_Rang\|SC5]] : Ex 1 à 4 (bases, coordonnées, changement de base) |  |  |  |
 
----
+## Mercredi 30 décembre
 
-*Les jours suivants seront ajoutés une fois la suite récupérée de Moodle.*
+| Session | Branche | À faire | Résultat | Temps | Ce qui a bloqué |
+| :-: | :--- | :--- | :-: | :-: | :--- |
+| 1 | Physique | [[Serie_Phys_5_Corps_Solide\|Module 5]] : Ex 1 et 2 (inertie, Steiner, roulement) |  |  |  |
+| 2 | Algèbre | [[Serie_Condensee_5_Bases_Changement_Rang\|SC5]] : Ex 5 à 8 (matrice de T, noyau, image, rang) |  |  |  |
+| 3 | Physique | [[Serie_Phys_5_Corps_Solide\|Module 5]] : Ex 3 (poulie à deux masses) |  |  |  |
+
+## Jeudi 31 décembre (matin)
+
+| Session | Branche | À faire | Résultat | Temps | Ce qui a bloqué |
+| :-: | :--- | :--- | :-: | :-: | :--- |
+| 1 | Physique | [[Serie_Phys_5_Corps_Solide\|Module 5]] : Ex 4 (rapide) et 5 |  |  |  |
+| 2 | Algèbre | [[Serie_Condensee_6_Valeurs_Propres_Diagonalisation\|SC6]] : Ex 1 à 3 (valeurs propres) |  |  |  |
+
+## Vendredi 1er janvier : off
+
+Rien. Ni session, ni « juste un petit truc ». Eau, soupe, canapé.
+
+## Samedi 2 janvier
+
+| Session | Branche | À faire | Résultat | Temps | Ce qui a bloqué |
+| :-: | :--- | :--- | :-: | :-: | :--- |
+| 1 | Physique | [[Serie_Phys_6_Lagrange\|Module 6]] : la recette, Ex 1 et 2 (Lagrange) |  |  |  |
+| 2 | Algèbre | [[Serie_Condensee_6_Valeurs_Propres_Diagonalisation\|SC6]] : Ex 4 à 7 (diagonalisation) |  |  |  |
+| 3 | Physique | [[Serie_Phys_6_Lagrange\|Module 6]] : Ex 3 et 4 |  |  |  |
+| 4 | Matériaux | [[Serie_Mat_7_Piles_Redox\|Module 7]] : piles et redox |  |  |  |
+
+## Dimanche 3 janvier
+
+| Session | Branche | À faire | Résultat | Temps | Ce qui a bloqué |
+| :-: | :--- | :--- | :-: | :-: | :--- |
+| 1 | Physique | [[PG1_blanc_2021.pdf\|Blanc 2021]] : 1re moitié du chrono de 3 h |  |  |  |
+| 2 | Physique | [[PG1_blanc_2021.pdf\|Blanc 2021]] : 2e moitié |  |  |  |
+| 3 | Algèbre | [[Serie_Condensee_7_Orthogonalite_Moindres_Carres\|SC7]] : Ex 1 à 4 (projection, Gram-Schmidt, QR) |  |  |  |
+
+## Lundi 4 janvier
+
+| Session | Branche | À faire | Résultat | Temps | Ce qui a bloqué |
+| :-: | :--- | :--- | :-: | :-: | :--- |
+| 1 | Physique | Corriger 2021 ([[PG1_blanc_2021_corrige.pdf\|corrigé 2021]], coquilles listées dans [[Annales_PG1\|Annales]]) |  |  |  |
+| 2 | Algèbre | [[Serie_Condensee_7_Orthogonalite_Moindres_Carres\|SC7]] : Ex 5 à 8 (moindres carrés, régression, preuves) |  |  |  |
+| 3 | Physique | [[Serie_Phys_7_Statique_Frottement\|Module 7]] : statique, frottement, et [[Serie_Phys_6_Lagrange\|Module 6]] Ex 5 |  |  |  |
+
+## Mardi 5 janvier
+
+| Session | Branche | À faire | Résultat | Temps | Ce qui a bloqué |
+| :-: | :--- | :--- | :-: | :-: | :--- |
+| 1 | Physique | [[Serie_Phys_8_Chocs_Gyroscopes\|Module 8]] : chocs et gyroscopes |  |  |  |
+| 2 | Algèbre | [[Serie_Condensee_8_Symetriques_SVD_Systemes_Diff\|SC8]] : Ex 1 à 5 (symétriques, SVD) |  |  |  |
+| 3 | Matériaux | [[Serie_Mat_8_Acide_Base\|Module 8]] : acides et bases |  |  |  |
+
+## Mercredi 6 janvier
+
+**Point d'étape ce soir :** si un exercice des modules 5 ou 6 ne passe toujours pas seul, remplace STI (vendredi 8) par une reprise de ces modules.
+
+| Session | Branche | À faire | Résultat | Temps | Ce qui a bloqué |
+| :-: | :--- | :--- | :-: | :-: | :--- |
+| 1 | Physique | [[Serie_Phys_9_Kepler_Coriolis\|Module 9]] : Ex 1 et 2 (Kepler) |  |  |  |
+| 2 | Algèbre | [[Serie_Condensee_8_Symetriques_SVD_Systemes_Diff\|SC8]] : Ex 6 à 9 (systèmes différentiels) |  |  |  |
+| 3 | Physique | [[Serie_Phys_9_Kepler_Coriolis\|Module 9]] : Ex 3 et 4 (Coriolis) |  |  |  |
+
+## Jeudi 7 janvier (demi-journée)
+
+| Session | Branche | À faire | Résultat | Temps | Ce qui a bloqué |
+| :-: | :--- | :--- | :-: | :-: | :--- |
+| 1 | Physique | Examen 2015, problèmes 2 et 3 ([[Annales_PG1\|Annales]]) |  |  |  |
+| 2 | Algèbre | [[A23_common_part_questions.pdf\|A23]] : QCM chronométré |  |  |  |
+
+## Vendredi 8 janvier
+
+| Session | Branche | À faire | Résultat | Temps | Ce qui a bloqué |
+| :-: | :--- | :--- | :-: | :-: | :--- |
+| 1 | Physique | [[PG1_examen_STI_2022.pdf\|STI 2022]] : 1re moitié |  |  |  |
+| 2 | Physique | [[PG1_examen_STI_2022.pdf\|STI 2022]] : 2e moitié |  |  |  |
+| 3 | Algèbre | [[A23_common_part_questions.pdf\|A23]] : Vrai/Faux et preuves, puis [[A23_common_part_answers.pdf\|corrigé]] |  |  |  |
+| 4 | Matériaux | [[Serie_Mat_9_Thermodynamique\|Module 9]] : thermodynamique |  |  |  |
+
+## Samedi 9 janvier
+
+| Session | Branche | À faire | Résultat | Temps | Ce qui a bloqué |
+| :-: | :--- | :--- | :-: | :-: | :--- |
+| 1 | Physique | Examen 2015, problèmes 1, 4 (rapide) et 5 ([[Annales_PG1\|Annales]]) |  |  |  |
+| 2 | Algèbre | Refaire les ratés de A22 et A23 sur feuille blanche |  |  |  |
+| 3 | Physique | Refaire les ratés des modules 5 et 6 |  |  |  |
+
+## Dimanche 10 janvier
+
+**Simulation générale.** 3 h d'affilée, téléphone ailleurs, formulaire seulement.
+
+| Session | Branche | À faire | Résultat | Temps | Ce qui a bloqué |
+| :-: | :--- | :--- | :-: | :-: | :--- |
+| 1 | Physique | [[PG1_examen_janvier_2019.pdf\|Examen 2019]] : 3 h chrono, 1re moitié |  |  |  |
+| 2 | Physique | [[PG1_examen_janvier_2019.pdf\|Examen 2019]] : 2e moitié |  |  |  |
+| 3 | Algèbre | Vrai/Faux de [[Serie_Condensee_6_Valeurs_Propres_Diagonalisation\|SC6]], [[Serie_Condensee_7_Orthogonalite_Moindres_Carres\|SC7]] et [[Serie_Condensee_8_Symetriques_SVD_Systemes_Diff\|SC8]] |  |  |  |
+
+## Lundi 11 janvier
+
+| Session | Branche | À faire | Résultat | Temps | Ce qui a bloqué |
+| :-: | :--- | :--- | :-: | :-: | :--- |
+| 1 | Physique | Corriger 2019 (envoyer les solutions à Claude) |  |  |  |
+| 2 | Physique | Point faible n° 1 révélé par 2019 |  |  |  |
+| 3 | Algèbre | [[A24_common_part_questions.pdf\|A24]] : QCM chronométré |  |  |  |
+| 4 | Matériaux | [[Serie_Mat_10_Thermique\|Module 10]] : thermique |  |  |  |
+
+## Mardi 12 janvier
+
+| Session | Branche | À faire | Résultat | Temps | Ce qui a bloqué |
+| :-: | :--- | :--- | :-: | :-: | :--- |
+| 1 | Physique | Collection : 2 problèmes ciblés ([[Annales_PG1\|Annales]]) |  |  |  |
+| 2 | Algèbre | [[A24_common_part_questions.pdf\|A24]] : Vrai/Faux et preuves, puis [[A24_common_part_answers.pdf\|corrigé]] |  |  |  |
+| 3 | Physique | Collection : 2 autres problèmes ciblés |  |  |  |
+
+## Mercredi 13 janvier
+
+| Session | Branche | À faire | Résultat | Temps | Ce qui a bloqué |
+| :-: | :--- | :--- | :-: | :-: | :--- |
+| 1 | Physique | Refaire 2019 sans aide |  |  |  |
+| 2 | Algèbre | Refaire les ratés de A24 |  |  |  |
+| 3 | Physique | Refaire 2021 sans aide |  |  |  |
+
+## Jeudi 14 janvier : stop à 17h
+
+| Session | Branche | À faire | Résultat | Temps | Ce qui a bloqué |
+| :-: | :--- | :--- | :-: | :-: | :--- |
+| 1 | Physique | [[Formulaire_Examen_annote\|Formulaire officiel]] : savoir où est chaque formule |  |  |  |
+| 2 | Physique | Mises en équation des derniers ratés, sans finir les calculs |  |  |  |
+
+## Vendredi 15 janvier : examen de physique
+
+Après l'examen : repos. On ne refait pas le sujet dans sa tête.
+
+## Samedi 16 janvier
+
+| Session | Branche | À faire | Résultat | Temps | Ce qui a bloqué |
+| :-: | :--- | :--- | :-: | :-: | :--- |
+| 1 | Algèbre | [[A25_common_part_questions.pdf\|A25]] : chronométré, sans document |  |  |  |
+| 2 | Algèbre | [[A25_common_part_answers.pdf\|Corriger A25]] et refaire ce qui a raté |  |  |  |
+| 3 | Algèbre | [[Serie_Condensee_8_Symetriques_SVD_Systemes_Diff\|SC8]] : Ex 2 à 4 (SVD), feuille blanche |  |  |  |
+
+## Dimanche 17 janvier : stop à 17h
+
+| Session | Branche | À faire | Résultat | Temps | Ce qui a bloqué |
+| :-: | :--- | :--- | :-: | :-: | :--- |
+| 1 | Algèbre | Tous les ratés encore ouverts |  |  |  |
+| 2 | Algèbre | [[Serie_Condensee_8_Symetriques_SVD_Systemes_Diff\|SC8]] : Ex 6 à 9, puis [[A_Connaitre_Examen_annote\|À connaître par cœur]] |  |  |  |
+
+## Lundi 18 janvier : examen d'algèbre
+
+9h15, aucun document. Ensuite : repos.
+
+## Mardi 19 janvier
+
+| Session | Branche | À faire | Résultat | Temps | Ce qui a bloqué |
+| :-: | :--- | :--- | :-: | :-: | :--- |
+| 1 | Matériaux | [[Serie_Mat_2_Liaisons\|Module 2]] : Ex 2 ; [[Serie_Mat_3_Cristaux\|Module 3]] : Ex 2 et 4 (densité, Miller) |  |  |  |
+| 2 | Matériaux | [[Serie_Mat_11_Mecanique_Examen\|Module 11]] : mécanique, rupture, fatigue |  |  |  |
+| 3 | Matériaux | [[MSE101examen24.pdf\|Examen 2024]] : 1re moitié, par thème ; [[Serie_Mat_3_Cristaux\|Module 3]] Ex 5 si temps |  |  |  |
+| 4 | Matériaux | Examen 2024 : 2e moitié, puis [[MSE101_examen24corrc.pdf\|corrigé]] |  |  |  |
+
+## Mercredi 20 janvier
+
+Séance de questions l'après-midi : date à vérifier sur Moodle.
+
+| Session | Branche | À faire | Résultat | Temps | Ce qui a bloqué |
+| :-: | :--- | :--- | :-: | :-: | :--- |
+| 1 | Matériaux | [[EXAM_2026_MSE_101a.pdf\|Examen 2026]] : 3 h chrono, 1re moitié |  |  |  |
+| 2 | Matériaux | Examen 2026 : 2e moitié |  |  |  |
+| 3 | Matériaux | [[MSE101_examen26corr.pdf\|Corriger 2026]], préparer les questions |  |  |  |
+
+## Jeudi 21 janvier : stop à 17h
+
+| Session | Branche | À faire | Résultat | Temps | Ce qui a bloqué |
+| :-: | :--- | :--- | :-: | :-: | :--- |
+| 1 | Matériaux | [[MSE101_examen25.pdf\|Examen 2025]], puis [[MSE101_examen25corr2.pdf\|corrigé]] |  |  |  |
+| 2 | Matériaux | Refaire les ratés de 2024 et 2026 |  |  |  |
+| 3 | Matériaux | Vrai/Faux de tous les modules, [[Formulaire_Examen_MSE\|formulaire]] |  |  |  |
+
+## Vendredi 22 janvier : examen de matériaux
+
+9h15, formulaire fourni. Et c'est fini.

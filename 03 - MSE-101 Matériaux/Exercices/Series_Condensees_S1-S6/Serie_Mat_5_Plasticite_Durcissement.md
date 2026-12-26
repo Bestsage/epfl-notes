@@ -5,6 +5,7 @@ course_name: "Matériaux : De la chimie aux propriétés"
 instructor: "Prof. Véronique Michaud"
 semester: "BA1 — Automne 2026"
 weeks: "6"
+planning: "2027-01-19"
 type: "exercices"
 status: "a-faire"
 tags:
@@ -14,10 +15,11 @@ tags:
 ---
 
 > [!note] Navigation
-> [[README|Accueil]] · [[_MOC - MSE-101 Matériaux|MOC]] · [[Fiche_Memo_Ordres_Grandeur_et_Pieges|Fiche Mémo]] · [[Serie_Mat_4_Polymeres_Elasticite|← Module 4]]
+> [[README|Accueil]] · [[_MOC - MSE-101 Matériaux|MOC]] · [[Fiche_Memo_Ordres_Grandeur_et_Pieges|Fiche Mémo]] · [[Serie_Mat_4_Polymeres_Elasticite|← Module 4]] · [[Serie_Mat_6_Diagrammes_Phases|Module 6 →]]
 
 # Module 5 — Plasticité & Durcissement
 
+**Au planning :** remplacé par le [[Serie_Mat_11_Mecanique_Examen|module 11]], à piocher en bonus · [[Suivi_Revisions|Suivi]]
 **S'appuie sur :** le module 4 (loi de Hooke).
 
 | Ex | Sujet | Niveau |

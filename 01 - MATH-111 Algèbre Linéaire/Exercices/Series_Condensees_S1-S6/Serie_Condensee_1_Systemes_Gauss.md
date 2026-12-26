@@ -5,6 +5,7 @@ course_name: "Algèbre Linéaire (Linear Algebra)"
 instructor: "Dr. Aline Zanardini"
 semester: "BA1 — Automne 2026"
 weeks: "1-2"
+planning: "fait"
 type: "exercices"
 status: "fait"
 tags:
@@ -20,6 +21,8 @@ tags:
 
 # Série Condensée 1 — Systèmes Linéaires, Gauss-Jordan & Combinaisons Linéaires
 
+**Au planning :** fait · [[Suivi_Revisions|Suivi]]
+
 > [!info] Couverture & Sélection (HW1 + début HW2)
 > - **Inclus (9 exercices)** : `HW1` Ex 2, 3, 4, 5, 6 (b, d, e), 8, 10 · `HW2` Ex 1+2 (fusionnés), 6, 10.
 > - **Skippés (redondants ou trop basiques)** : `HW1` Ex 1 (droites simples dans $\mathbb{R}^2$, couvert par Ex 2), `HW1` Ex 6a/6c (triviaux), `HW1` Ex 7 (redondant avec Ex 8), `HW1` Ex 9 (V/F trop élémentaires), `HW2` Ex 2a (exactement le même système que `HW2` Ex 1).
@@ -27,7 +30,7 @@ tags:
 ---
 
 ### Exercice 1 — Interprétation géométrique & système à 2 paramètres `[HW1 Ex 2]`
-- [ ] On considère l'équation $\alpha x_1 + \beta x_2 = 1$, où $\alpha, \beta \in \mathbb{R}$.
+- [x] On considère l'équation $\alpha x_1 + \beta x_2 = 1$, où $\alpha, \beta \in \mathbb{R}$.
   a) Tracer l'ensemble des solutions dans le plan $\mathbb{R}^2$ (coordonnées $(x_1, x_2)$) pour $\alpha = 1, \beta = 3$.
   b) Pour quelles valeurs de $\alpha$ et $\beta$ la droite décrite par $\alpha x_1 + \beta x_2 = 1$ est-elle parallèle à la droite $-x_1 + x_2 = -1$ ?
   c) Trouver les valeurs de $\alpha$ et $\beta$ (si elles existent) pour lesquelles le système linéaire :
@@ -48,7 +51,7 @@ tags:
 ---
 
 ### Exercice 2 — Classification des matrices $3 \times 3$ en RREF `[HW1 Ex 3]`
-- [ ] Déterminer toutes les formes possibles d'une matrice $3 \times 3$ en **forme échelonnée réduite** (RREF).
+- [x] Déterminer toutes les formes possibles d'une matrice $3 \times 3$ en **forme échelonnée réduite** (RREF).
 
 > [!success]- Correction détaillée — Exercice 2
 > Il existe exactement **8 types** de matrices $3 \times 3$ en RREF (selon les positions des pivots, $2^3 = 8$ sous-ensembles de colonnes pivots), où $a, b, c, d, e, f \in \mathbb{R}$ sont quelconques :
@@ -61,7 +64,7 @@ tags:
 ---
 
 ### Exercice 3 — Système $3 \times 3$ à paramètre $a$ `[HW1 Ex 4]`
-- [ ] Déterminer les valeurs du réel $a$ pour lesquelles le système linéaire ci-dessous admet au moins une solution, et donner les solutions dans chaque cas :
+- [x] Déterminer les valeurs du réel $a$ pour lesquelles le système linéaire ci-dessous admet au moins une solution, et donner les solutions dans chaque cas :
 $$\begin{cases} x + 2y + 3z = a \\ 2x + ay + 4z = -4 \\ -x + y + az = 2 \end{cases}$$
 
 > [!success]- Correction détaillée — Exercice 3
@@ -82,7 +85,7 @@ $$\begin{cases} x + 2y + 3z = a \\ 2x + ay + 4z = -4 \\ -x + y + az = 2 \end{cas
 ---
 
 ### Exercice 4 — Mise en EF / RREF & nombre de solutions `[HW1 Ex 5]`
-- [ ] a) Mettre les matrices suivantes en forme échelonnée (EF) puis en forme échelonnée réduite (RREF).
+- [x] a) Mettre les matrices suivantes en forme échelonnée (EF) puis en forme échelonnée réduite (RREF).
   b) En supposant que ce sont des matrices **augmentées** de systèmes linéaires, déterminer dans chaque cas si le système a une solution unique, une infinité de solutions ou aucune solution.
 $$A = \begin{pmatrix} 1 & 2 & 3 & 4 \\ 4 & 5 & 6 & 7 \\ 6 & 7 & 8 & 9 \end{pmatrix}, \qquad B = \begin{pmatrix} 1 & 3 \\ -4 & 2 \\ -3 & -2 \end{pmatrix}, \qquad C = \begin{pmatrix} 1 & 3 & 5 & 7 \\ 3 & 5 & 7 & 9 \\ 5 & 7 & 9 & 1 \end{pmatrix}$$
 
@@ -100,7 +103,7 @@ $$A = \begin{pmatrix} 1 & 2 & 3 & 4 \\ 4 & 5 & 6 & 7 \\ 6 & 7 & 8 & 9 \end{pmatr
 ---
 
 ### Exercice 5 — Résolution complète par Gauss-Jordan (3 cas types) `[HW1 Ex 6 b, d, e]`
-- [ ] Pour chacun des systèmes suivants : (i) écrire la matrice augmentée, (ii) trouver sa RREF, (iii) identifier les variables de base (pivots), les variables libres et écrire la solution générale.
+- [x] Pour chacun des systèmes suivants : (i) écrire la matrice augmentée, (ii) trouver sa RREF, (iii) identifier les variables de base (pivots), les variables libres et écrire la solution générale.
   a) $\begin{cases} 3x_1 + 2x_2 + x_3 = 0 \\ -2x_1 + x_2 - x_3 = 2 \\ 2x_1 - x_2 + 2x_3 = -1 \end{cases}$
   b) $\begin{cases} x_1 + 2x_2 + x_3 = 1 \\ 2x_1 + 4x_2 + 2x_3 = 3 \end{cases}$
   c) $\begin{cases} x_1 + x_2 + x_3 + x_4 + x_5 = 2 \\ x_1 + x_2 + x_3 + 2x_4 + 2x_5 = 3 \\ x_1 + x_2 + x_3 + 2x_4 + 3x_5 = 2 \end{cases}$
@@ -120,7 +123,7 @@ $$A = \begin{pmatrix} 1 & 2 & 3 & 4 \\ 4 & 5 & 6 & 7 \\ 6 & 7 & 8 & 9 \end{pmatr
 ---
 
 ### Exercice 6 — Combinaison linéaire avec paramètre `[HW1 Ex 8]`
-- [ ] On considère les vecteurs :
+- [x] On considère les vecteurs :
 $$\mathbf{a}_1 = \begin{pmatrix} 1 \\ 0 \\ -2 \end{pmatrix}, \qquad \mathbf{a}_2 = \begin{pmatrix} -3 \\ 1 \\ 8 \end{pmatrix}, \qquad \mathbf{b} = \begin{pmatrix} \alpha \\ -5 \\ -3 \end{pmatrix}.$$
 Pour quelle(s) valeur(s) de $\alpha \in \mathbb{R}$ le vecteur $\mathbf{b}$ est-il une combinaison linéaire de $\mathbf{a}_1$ et $\mathbf{a}_2$ ?
 
@@ -132,11 +135,11 @@ Pour quelle(s) valeur(s) de $\alpha \in \mathbb{R}$ le vecteur $\mathbf{b}$ est-
 ---
 
 ### Exercice 7 — Forme matricielle $A\mathbf{x}=\mathbf{b}$ et décomposition $\mathbf{x} = \mathbf{p} + \mathbf{v}$ `[HW2 Ex 1 & 2]`
-- [ ] a) On considère le système :
+- [x] a) On considère le système :
 $$\begin{cases} x_1 + 3x_2 - 5x_3 = 4 \\ x_1 + 4x_2 - 8x_3 = 7 \\ -3x_1 - 7x_2 + 9x_3 = -6 \end{cases}$$
   1. Écrire le système sous la forme matricielle $A\mathbf{x} = \mathbf{b}$ puis comme combinaison linéaire des colonnes de $A$.
   2. Résoudre le système et écrire la solution sous la forme $\mathbf{x} = \mathbf{p} + \mathbf{v}$, où $\mathbf{p}$ est une solution particulière et $\mathbf{v}$ la solution générale du système homogène $A\mathbf{x} = \mathbf{0}$.
-- [ ] b) Même question (forme $\mathbf{x} = \mathbf{p} + \mathbf{v}$) pour le système :
+- [x] b) Même question (forme $\mathbf{x} = \mathbf{p} + \mathbf{v}$) pour le système :
 $$\begin{cases} x_1 + x_2 - x_3 = 2 \\ 3x_1 + 2x_2 + x_3 = 1 \\ 2x_1 + 2x_2 - 2x_3 = 1 \end{cases}$$
 
 > [!success]- Correction détaillée — Exercice 7
@@ -151,7 +154,7 @@ $$\begin{cases} x_1 + x_2 - x_3 = 2 \\ 3x_1 + 2x_2 + x_3 = 1 \\ 2x_1 + 2x_2 - 2x
 ---
 
 ### Exercice 8 — Ensemble des seconds membres compatibles `[HW2 Ex 6]`
-- [ ] Soit $A = \begin{pmatrix} -3 & 1 \\ 6 & -2 \end{pmatrix}$.
+- [x] Soit $A = \begin{pmatrix} -3 & 1 \\ 6 & -2 \end{pmatrix}$.
   Montrer que l'équation $A\mathbf{x} = \mathbf{b}$ n'est pas compatible pour tout $\mathbf{b} \in \mathbb{R}^2$. Trouver et décrire géométriquement l'ensemble des vecteurs $\mathbf{b} = \begin{pmatrix} b_1 \\ b_2 \end{pmatrix}$ pour lesquels $A\mathbf{x} = \mathbf{b}$ est compatible.
 
 > [!success]- Correction détaillée — Exercice 8
@@ -165,13 +168,13 @@ $$\begin{cases} x_1 + x_2 - x_3 = 2 \\ 3x_1 + 2x_2 + x_3 = 1 \\ 2x_1 + 2x_2 - 2x
 ---
 
 ### Exercice 9 — Vrai / Faux & QCM style Examen `[HW1 Ex 10 & HW2 Ex 10]`
-- [ ] **Partie A — QCM** `[HW1 Ex 10]` :
+- [x] **Partie A — QCM** `[HW1 Ex 10]` :
   1. Pour quelle valeur de $h$ la matrice $\begin{pmatrix} 1 & -3 & \mid & h \\ -2 & 6 & \mid & -5 \end{pmatrix}$ est-elle la matrice augmentée d'un système compatible ?
      - [ ] $h = 5$ · [ ] $h = 5/2$ · [ ] $h \neq 5/2$ · [ ] $h = -5/2$
   2. Même question pour $\begin{pmatrix} 1 & h & \mid & 4 \\ 3 & 6 & \mid & 8 \end{pmatrix}$ :
      - [ ] $h = 2$ · [ ] $h = -2$ · [ ] $h \neq 2$ · [ ] $h \neq -2$
 
-- [ ] **Partie B — Vrai / Faux** *(justifier brièvement)* `[HW2 Ex 10]` :
+- [x] **Partie B — Vrai / Faux** *(justifier brièvement)* `[HW2 Ex 10]` :
   a) En appliquant différentes suites d'opérations élémentaires sur les lignes d'une matrice, on peut obtenir différentes formes échelonnées réduites (RREF).
   b) Une variable de base d'un système linéaire correspond à une colonne contenant un pivot.
   c) La dernière colonne d'une matrice augmentée peut être une colonne de pivot.

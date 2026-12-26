@@ -5,6 +5,7 @@ course_name: "Physique Générale I (Mécanique)"
 instructor: "Dr. Ph. Müllhaupt"
 semester: "BA1 — Automne 2026"
 weeks: "4"
+planning: "2026-12-27"
 type: "exercices"
 status: "a-faire"
 tags:
@@ -18,6 +19,7 @@ tags:
 
 # Module 3 — Énergie & Stabilité
 
+**Au planning :** dim. 27 déc. · [[Suivi_Revisions|Suivi]]
 **S'appuie sur :** le module 2 (petites oscillations).
 
 | Ex | Sujet | Niveau |

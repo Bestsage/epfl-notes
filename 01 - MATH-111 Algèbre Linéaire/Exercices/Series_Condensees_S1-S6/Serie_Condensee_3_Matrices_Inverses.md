@@ -5,6 +5,7 @@ course_name: "Algèbre Linéaire (Linear Algebra)"
 instructor: "Dr. Aline Zanardini"
 semester: "BA1 — Automne 2026"
 weeks: "4-5"
+planning: "fait"
 type: "exercices"
 status: "fait"
 tags:
@@ -20,6 +21,8 @@ tags:
 
 # Série Condensée 3 — Produit Matriciel, Inverse & Matrices Élémentaires
 
+**Au planning :** fait · [[Suivi_Revisions|Suivi]]
+
 > [!info] Couverture & Sélection (HW4 + début HW5)
 > - **Inclus (7 exercices)** : `HW4` Ex 1, 2, 3, 8, 9+10+11 (condensé), 12 (a, b, c, e, f, g) · `HW5` Ex 2.
 > - **Skippés (redondants ou déplacés)** : `HW4` Ex 4 (remplacé par `HW5` Ex 2 qui couvre matrices élémentaires + inverses + déterminants), `HW4` Ex 5 (calcul direct $MN=MT$, déjà illustré par Ex 1a), `HW4` Ex 6 & 7 (doublons exacts de `HW6` Ex 8 & 9, placés en **Série Condensée 4**), `HW4` Ex 12d (trivial), `HW5` Ex 1 (preuves élémentaires de distributivité).
@@ -27,11 +30,11 @@ tags:
 ---
 
 ### Exercice 1 — Diviseurs de zéro, commutation & matrice nilpotente `[HW4 Ex 1]`
-- [ ] a) Soit $A = \begin{pmatrix} 1 & 2 \\ 3 & 6 \end{pmatrix}$. Trouver une matrice $2 \times 2$ non nulle $B$ (si elle existe) telle que $AB = 0$.
+- [x] a) Soit $A = \begin{pmatrix} 1 & 2 \\ 3 & 6 \end{pmatrix}$. Trouver une matrice $2 \times 2$ non nulle $B$ (si elle existe) telle que $AB = 0$.
   *Indice : écrire $AB = (A\mathbf{b}_1\;\; A\mathbf{b}_2)$.*
-- [ ] b) Même question pour $A = \begin{pmatrix} 1 & 1 \\ 3 & 2 \end{pmatrix}$.
-- [ ] c) Soient $A = \begin{pmatrix} 3 & -4 \\ -5 & 1 \end{pmatrix}$ et $B = \begin{pmatrix} 7 & 4 \\ 5 & k \end{pmatrix}$. Pour quelle(s) valeur(s) de $k \in \mathbb{R}$ a-t-on $AB = BA$ ?
-- [ ] d) Trouver une matrice non nulle $A$ telle que $A^2 = 0$.
+- [x] b) Même question pour $A = \begin{pmatrix} 1 & 1 \\ 3 & 2 \end{pmatrix}$.
+- [x] c) Soient $A = \begin{pmatrix} 3 & -4 \\ -5 & 1 \end{pmatrix}$ et $B = \begin{pmatrix} 7 & 4 \\ 5 & k \end{pmatrix}$. Pour quelle(s) valeur(s) de $k \in \mathbb{R}$ a-t-on $AB = BA$ ?
+- [x] d) Trouver une matrice non nulle $A$ telle que $A^2 = 0$.
 
 > [!success]- Correction détaillée — Exercice 1
 > a) On cherche $\mathbf{b}_1 \neq \mathbf{0}$ tel que $A\mathbf{b}_1 = \mathbf{0}$. La RREF de $A$ est $\begin{pmatrix} 1 & 2 \\ 0 & 0 \end{pmatrix}$, donc $x_1 = -2x_2$. En prenant $x_2 = 1$, on a $\mathbf{b}_1 = \begin{pmatrix} -2 \\ 1 \end{pmatrix}$, d'où par exemple :
@@ -45,7 +48,7 @@ tags:
 ---
 
 ### Exercice 2 — Composition de transformations & produit matriciel `[HW4 Ex 2]`
-- [ ] Soient $T_1 : \mathbb{R}^2 \to \mathbb{R}^3$ et $T_2 : \mathbb{R}^3 \to \mathbb{R}$ définies par :
+- [x] Soient $T_1 : \mathbb{R}^2 \to \mathbb{R}^3$ et $T_2 : \mathbb{R}^3 \to \mathbb{R}$ définies par :
 $$T_1\begin{pmatrix} x_1 \\ x_2 \end{pmatrix} = \begin{pmatrix} x_1 \\ x_2 \\ x_1 \end{pmatrix}, \qquad T_2\begin{pmatrix} x_1 \\ x_2 \\ x_3 \end{pmatrix} = x_1 + x_2 + x_3.$$
   a) Écrire les matrices standard de $T_1$, de $T_2$, puis le produit matriciel associé à la composition $T_2 \circ T_1$ (telle que $(T_2 \circ T_1)(\mathbf{x}) = T_2(T_1(\mathbf{x}))$).
   b) Quels sont le domaine et le codomaine de $T_2 \circ T_1$ ?
@@ -61,10 +64,10 @@ $$T_1\begin{pmatrix} x_1 \\ x_2 \end{pmatrix} = \begin{pmatrix} x_1 \\ x_2 \\ x_
 ---
 
 ### Exercice 3 — Calcul d'inverses ($2 \times 2$ et $3 \times 3$) `[HW4 Ex 3]`
-- [ ] a) Calculer l'inverse de $A = \begin{pmatrix} 2 & 2 \\ 2 & 4 \end{pmatrix}$ :
+- [x] a) Calculer l'inverse de $A = \begin{pmatrix} 2 & 2 \\ 2 & 4 \end{pmatrix}$ :
   (i) par la formule générale d'une matrice $2 \times 2$ ;
   (ii) en réduisant $(A \mid I_2)$ en RREF.
-- [ ] b) Calculer l'inverse de $B = \begin{pmatrix} 1 & 0 & -2 \\ -3 & 1 & 4 \\ 2 & -3 & 4 \end{pmatrix}$ en réduisant $(B \mid I_3)$ en RREF.
+- [x] b) Calculer l'inverse de $B = \begin{pmatrix} 1 & 0 & -2 \\ -3 & 1 & 4 \\ 2 & -3 & 4 \end{pmatrix}$ en réduisant $(B \mid I_3)$ en RREF.
 
 > [!success]- Correction détaillée — Exercice 3
 > a) $\det(A) = 2\cdot 4 - 2\cdot 2 = 4 \neq 0$, donc :
@@ -81,7 +84,7 @@ $$T_1\begin{pmatrix} x_1 \\ x_2 \end{pmatrix} = \begin{pmatrix} x_1 \\ x_2 \\ x_
 ---
 
 ### Exercice 4 — Preuve classique d'examen : inverse de $I_n - A$ `[HW4 Ex 8]`
-- [ ] Soit $A \in \mathbb{M}_{n\times n}(\mathbb{R})$ telle que $A^3 = 0$.
+- [x] Soit $A \in \mathbb{M}_{n\times n}(\mathbb{R})$ telle que $A^3 = 0$.
   Prouver que la matrice $I_n - A$ est inversible et que son inverse est donné par :
 $$(I_n - A)^{-1} = I_n + A + A^2.$$
 
@@ -94,12 +97,12 @@ $$(I_n - A)^{-1} = I_n + A + A^2.$$
 ---
 
 ### Exercice 5 — Matrices élémentaires, inverses & déterminants `[HW5 Ex 2]`
-- [ ] 1. Déterminer les matrices élémentaires $3 \times 3$ suivantes :
+- [x] 1. Déterminer les matrices élémentaires $3 \times 3$ suivantes :
      - $E_1$ qui échange les lignes 2 et 3 ;
      - $E_2$ qui multiplie la ligne 2 par $8$ ;
      - $E_3$ qui ajoute $7$ fois la ligne 1 à la ligne 3.
-- [ ] 2. Les matrices $E_1, E_2, E_3$ sont-elles inversibles ? Si oui, déterminer $E_1^{-1}, E_2^{-1}, E_3^{-1}$ et **$(E_1 E_2 E_3)^{-1}$**.
-- [ ] 3. Calculer les déterminants des matrices élémentaires suivantes et préciser l'opération de ligne correspondante :
+- [x] 2. Les matrices $E_1, E_2, E_3$ sont-elles inversibles ? Si oui, déterminer $E_1^{-1}, E_2^{-1}, E_3^{-1}$ et **$(E_1 E_2 E_3)^{-1}$**.
+- [x] 3. Calculer les déterminants des matrices élémentaires suivantes et préciser l'opération de ligne correspondante :
 $$F_1 = \begin{pmatrix} 1 & 0 & 0 \\ 0 & 1 & 0 \\ 0 & k & 1 \end{pmatrix}, \quad F_2 = \begin{pmatrix} 1 & 0 & 0 \\ 0 & k & 0 \\ 0 & 0 & 1 \end{pmatrix}, \quad F_3 = \begin{pmatrix} 0 & 1 & 0 \\ 1 & 0 & 0 \\ 0 & 0 & 1 \end{pmatrix}, \quad F_4 = \begin{pmatrix} 0 & 0 & 1 \\ 0 & 1 & 0 \\ 1 & 0 & 0 \end{pmatrix}.$$
 
 > [!success]- Correction détaillée — Exercice 5
@@ -118,7 +121,7 @@ $$F_1 = \begin{pmatrix} 1 & 0 & 0 \\ 0 & 1 & 0 \\ 0 & k & 1 \end{pmatrix}, \quad
 ---
 
 ### Exercice 6 — Vrai / Faux : Algèbre matricielle `[HW4 Ex 9, 10, 11 sélection]`
-- [ ] Indiquer si chaque affirmation est Vraie ou Fausse et justifier brièvement :
+- [x] Indiquer si chaque affirmation est Vraie ou Fausse et justifier brièvement :
   a) Si $A$ et $B$ sont deux matrices $2 \times 2$ de colonnes $\mathbf{a}_1, \mathbf{a}_2$ et $\mathbf{b}_1, \mathbf{b}_2$, alors $AB = (\mathbf{a}_1 \cdot \mathbf{b}_1 \;\; \mathbf{a}_2 \cdot \mathbf{b}_2)$.
   b) Pour $A, B, C \in \mathbb{M}_{3\times 3}$, on a $AB + AC = (B + C)A$.
   c) La transposée d'un produit de matrices est égale au produit de leurs transposées dans le même ordre.
@@ -141,7 +144,7 @@ $$F_1 = \begin{pmatrix} 1 & 0 & 0 \\ 0 & 1 & 0 \\ 0 & k & 1 \end{pmatrix}, \quad
 ---
 
 ### Exercice 7 — QCM style Examen : Propriétés avancées `[HW4 Ex 12 a, b, c, e, f, g]`
-- [ ] Pour chaque point, cocher l'unique affirmation **vraie** :
+- [x] Pour chaque point, cocher l'unique affirmation **vraie** :
 
   **a)** Toutes les matrices sont de taille $n \times n$.
   - [ ] Si $A$ ou $B$ n'est pas inversible, alors $AB$ n'est pas inversible.

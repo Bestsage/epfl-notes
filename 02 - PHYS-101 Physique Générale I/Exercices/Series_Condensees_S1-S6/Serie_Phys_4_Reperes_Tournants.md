@@ -5,6 +5,7 @@ course_name: "Physique Générale I (Mécanique)"
 instructor: "Dr. Ph. Müllhaupt"
 semester: "BA1 — Automne 2026"
 weeks: "6"
+planning: "2026-12-28"
 type: "exercices"
 status: "a-faire"
 tags:
@@ -14,10 +15,11 @@ tags:
 ---
 
 > [!note] Navigation
-> [[README|Accueil]] · [[_MOC - Physique Générale I|MOC]] · [[Formulaire_Physique_I|Formulaire]] · [[Serie_Phys_3_Energie_Stabilite|← Module 3]]
+> [[README|Accueil]] · [[_MOC - Physique Générale I|MOC]] · [[Formulaire_Physique_I|Formulaire]] · [[Serie_Phys_3_Energie_Stabilite|← Module 3]] · [[Serie_Phys_5_Corps_Solide|Module 5 →]]
 
 # Module 4 — Repères tournants
 
+**Au planning :** lun. 28 déc. (Ex 1 à 3), mar. 29 déc. (Ex 4 et 5) · [[Suivi_Revisions|Suivi]]
 **S'appuie sur :** les modules 1 et 3 (Poisson, stabilité).
 
 | Ex | Sujet | Niveau |

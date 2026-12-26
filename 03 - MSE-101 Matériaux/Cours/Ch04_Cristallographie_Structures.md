@@ -16,7 +16,7 @@ tags: [epfl/ba1, epfl/mse-101, type/cours]
 **Direction** $[uvw]$ : composantes du vecteur, réduites aux plus petits entiers. Famille $\langle uvw\rangle$.
 **Plan** $(hkl)$ : intersections avec les axes ($p,q,r$) → inverses (∞ → 0) → entiers. Famille $\{hkl\}$. Le plan ne doit pas passer par l'origine. Indice négatif : barre au-dessus.
 
-En cubique seulement : $[hkl]\perp(hkl)$. Angle entre directions : voir [[Formulaire_Examen_annote]] §1.3.
+En cubique seulement : $[hkl]\perp(hkl)$. Angle entre directions : voir [[Formulaire_Examen_MSE]] §1.3.
 
 ## 2. Structures
 | | CS | CC | CFC | HC |

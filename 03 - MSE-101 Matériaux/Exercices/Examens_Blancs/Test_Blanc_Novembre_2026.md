@@ -6,7 +6,7 @@ tags: [epfl/ba1, epfl/mse-101, type/examen]
 ---
 
 > [!note] Navigation
-> [[_MOC - MSE-101 Matériaux|MOC MSE-101]] · PDF : [[Testblanc_automne2026_énoncé.pdf|énoncé]], [[Testblanc_automne2026_corrigé.pdf|corrigé officiel]] · [[Formulaire_Examen_annote|Formulaire]]
+> [[_MOC - MSE-101 Matériaux|MOC MSE-101]] · PDF : [[Testblanc_automne2026_énoncé.pdf|énoncé]], [[Testblanc_automne2026_corrigé.pdf|corrigé officiel]] · [[Formulaire_Examen_MSE|Formulaire]]
 
 50 points, 7 questions, formulaire et calculatrice non programmable seulement. Fais-le sans ouvrir les corrigés.
 

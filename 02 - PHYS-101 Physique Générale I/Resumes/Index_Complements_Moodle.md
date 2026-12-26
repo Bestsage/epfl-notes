@@ -7,6 +7,8 @@ tags: [epfl/ba1, epfl/phys-101]
 > [!note] Navigation
 > [[_MOC - Physique Générale I|MOC PHYS-101]]
 
+Examens et collection : [[Annales_PG1|Annales PHYS-101]]. Les exercices en classe du 18 nov., du 9 déc. et le cadre sur équerre sont repris dans les modules [[Serie_Phys_5_Corps_Solide|5]] et [[Serie_Phys_7_Statique_Frottement|7]].
+
 PDF copiés du Moodle, **non retranscrits**. Coche ceux que tu as travaillés.
 
 ## Exercices en classe

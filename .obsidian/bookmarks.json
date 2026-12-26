@@ -7,6 +7,18 @@
       "title": "Accueil EPFL BA1"
     },
     {
+      "type": "file",
+      "ctime": 1798000000000,
+      "path": "Avancement.md",
+      "title": "Avancement"
+    },
+    {
+      "type": "file",
+      "ctime": 1798000000000,
+      "path": "Suivi_Revisions.md",
+      "title": "Suivi des révisions"
+    },
+    {
       "type": "group",
       "ctime": 1765465201000,
       "items": [

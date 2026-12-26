@@ -11,16 +11,18 @@ tags: [epfl/ba1, epfl/math-111, type/index]
 # Anciens examens (partie commune, en anglais)
 À faire en temps limité, sans document.
 
-| Année | Énoncé | Corrigé | Fait |
+| Année | Énoncé | Corrigé | Au planning |
 |---|---|---|---|
-| 2022 | [[A22_common_part_questions.pdf\|énoncé]] | [[A22_common_part_answers.pdf\|corrigé]] | [ ] |
-| 2023 | [[A23_common_part_questions.pdf\|énoncé]] | [[A23_common_part_answers.pdf\|corrigé]] | [ ] |
-| 2024 | [[A24_common_part_questions.pdf\|énoncé]] | [[A24_common_part_answers.pdf\|corrigé]] | [ ] |
-| 2025 | [[A25_common_part_questions.pdf\|énoncé]] | [[A25_common_part_answers.pdf\|corrigé]] | [ ] |
+| 2022 | [[A22_common_part_questions.pdf\|énoncé]] | [[A22_common_part_answers.pdf\|corrigé]] | 26–28 déc. (diagnostic) |
+| 2023 | [[A23_common_part_questions.pdf\|énoncé]] | [[A23_common_part_answers.pdf\|corrigé]] | 7–8 janv. |
+| 2024 | [[A24_common_part_questions.pdf\|énoncé]] | [[A24_common_part_answers.pdf\|corrigé]] | 11–12 janv. |
+| 2025 | [[A25_common_part_questions.pdf\|énoncé]] | [[A25_common_part_answers.pdf\|corrigé]] | 16 janv., chronométré |
 
 Entraînement en plus : [[ReviewProblems.pdf|problèmes de révision]].
 
 # Séries
+Version triée et corrigée en français : séries condensées 1 à 8, dans le [[_MOC - Algèbre Linéaire|MOC]].
+
 | HW | Énoncé | Corrigé |
 |---|---|---|
 | 1 | [[HW1.pdf\|série]] | [[HW1sol.pdf\|corrigé]] |

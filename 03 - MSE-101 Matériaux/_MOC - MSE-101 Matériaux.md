@@ -18,6 +18,12 @@ tags:
 
 # MSE-101 — Matériaux : De la chimie aux propriétés (Prof. Véronique Michaud)
 
+> [!important] Où j'en suis
+> **Module 1 fait, module 2 Ex 1 en cours.** Avant le 15 janvier, seulement les modules 6 à 10 (thèmes d'examen, une session chacun). Le reste à partir du 19. Détail : [[Suivi_Revisions|Suivi]] · [[Avancement|Tableau de bord]].
+
+> [!tip] Ce qui rapporte
+> Diagrammes de phases, redox, acide-base, thermo et thermique : **une question chacun à presque chaque examen**, toujours sur le même modèle. Les modules 6 à 11 utilisent les annales 2022 et 2023 ; **2024, 2025 et 2026 restent fermées** jusqu'au 19 janvier.
+
 > [!abstract] Le cœur de la Science des Matériaux (Paradigme Structure $\leftrightarrow$ Propriétés)
 > Tout le cours repose sur un lien logique continu :
 > **Liaisons atomiques** $\longrightarrow$ **Structure (cristalline / amorphe / défauts)** $\longrightarrow$ **Propriétés mécaniques ($E, \sigma_e, K_{Ic}$, fatigue)** $\longrightarrow$ **Choix & dimensionnement en ingénierie**.
@@ -70,7 +76,7 @@ flowchart TD
 | **S14** | [[Ch14_Proprietes_Electriques_Magnetiques]] | Propriétés électriques et magnétiques |
 
 ### Examen (vendredi 22 janvier 2027, 9h15)
-- [[Formulaire_Examen_annote|Formulaire d'examen annotable]]
+- [[Formulaire_Examen_MSE|Formulaire d'examen annotable]]
 - [[Test_Blanc_Novembre_2026|Test blanc du 5 novembre 2026]] (corrigé masqué)
 - [[Index_Examens_Complements|Anciens examens 2022–2026, séries 7–14]]
 
@@ -84,14 +90,20 @@ flowchart TD
 | :---: | :--- | :--- |
 | **S1–S8** | [[Fiche_Memo_Ordres_Grandeur_et_Pieges]] | Conversions d'unités piégeuses ($HV \leftrightarrow \text{MPa}$, $K_{Ic}$), tableaux comparatifs express (CC/CFC/HC, 4 durcissements, TP/TD/Élastomères, indices de choix LBB) et pièges conceptuels classiques |
 
-### Exercices Corrigés — Séries Condensées (Séries 1–6, un module par thème)
-| Série | Note | Couverture (Séries originales + Schémas & Théorie brute) |
-| :---: | :--- | :--- |
-| **1** | [[Serie_Mat_1_Atomes_Reactions]] | Atomes & Réactions (4 exercices, semaines 1-3) |
-| **2** | [[Serie_Mat_2_Liaisons]] | Liaisons & Potentiel interatomique (3 exercices, semaines 3) |
-| **3** | [[Serie_Mat_3_Cristaux]] | Cristaux : réseaux, Miller, sites, diffraction (7 exercices, semaines 4-5) |
-| **4** | [[Serie_Mat_4_Polymeres_Elasticite]] | Polymères & Élasticité (5 exercices, semaines 5-6) |
-| **5** | [[Serie_Mat_5_Plasticite_Durcissement]] | Plasticité & Durcissement (4 exercices, semaines 6) |
+### Exercices Corrigés — Séries Condensées (un module par thème)
+| Module | Note | Couverture | Au planning |
+| :---: | :--- | :--- | :---: |
+| **1** | [[Serie_Mat_1_Atomes_Reactions]] | Atomes & Réactions (4 exercices, semaines 1-3) | fait |
+| **2** | [[Serie_Mat_2_Liaisons]] | Liaisons & Potentiel interatomique (3 exercices, semaine 3) | Ex 1 : 26 déc., Ex 2 : 19 janv. |
+| **3** | [[Serie_Mat_3_Cristaux]] | Cristaux : réseaux, Miller, sites, diffraction (7 exercices, semaines 4-5) | Ex 2, 4, 5 : 19 janv. |
+| **4** | [[Serie_Mat_4_Polymeres_Elasticite]] | Polymères & Élasticité (5 exercices, semaines 5-6) | bonus (voir M11) |
+| **5** | [[Serie_Mat_5_Plasticite_Durcissement]] | Plasticité & Durcissement (4 exercices, semaine 6) | bonus (voir M11) |
+| **6** | [[Serie_Mat_6_Diagrammes_Phases]] | Invariants, leviers, conversions (Fe–W 2022, Li–Sn 2023) | 28 déc. |
+| **7** | [[Serie_Mat_7_Piles_Redox]] | Piles, Nernst, équilibrage, électrolyse | 2 janv. |
+| **8** | [[Serie_Mat_8_Acide_Base]] | pH fort, faible, dilué, tampon, neutralisation | 5 janv. |
+| **9** | [[Serie_Mat_9_Thermodynamique]] | $\Delta H$, $\Delta S$, $\Delta G$, $K$, Le Châtelier | 8 janv. |
+| **10** | [[Serie_Mat_10_Thermique]] | Température d'interface, contraintes thermiques | 11 janv. |
+| **11** | [[Serie_Mat_11_Mecanique_Examen]] | Traction, rupture, Goodman, Miner façon examen | 19 janv. |
 
 ### Visualisations (Python)
 - [[mse101_potentiel_interatomique.png|Potentiel interatomique U(r), force F(r) & dilatation thermique]]

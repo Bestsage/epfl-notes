@@ -5,8 +5,9 @@ course_name: "Matériaux : De la chimie aux propriétés"
 instructor: "Prof. Véronique Michaud"
 semester: "BA1 — Automne 2026"
 weeks: "1-3"
+planning: "fait"
 type: "exercices"
-status: "a-faire"
+status: "fait"
 tags:
   - epfl/ba1
   - epfl/mse-101
@@ -18,6 +19,7 @@ tags:
 
 # Module 1 — Atomes & Réactions
 
+**Au planning :** fait · [[Suivi_Revisions|Suivi]]
 **S'appuie sur :** rien, c'est le point de départ.
 
 | Ex | Sujet | Niveau |
@@ -70,13 +72,13 @@ tags:
 ---
 
 ### Exercice 2 — Construction des atomes : Nombres quantiques, Klechkowski, Pauli/Hund & Isotopes `[Série 2 Ex 4 & Ex 5]`
-- [ ] a) Parmi les sous-couches suivantes, lesquelles **ne peuvent pas exister** dans un atome (et pourquoi) : **$2d$**, **$4d$**, **$4g$**, **$6f$** ? Donner les valeurs de $(n, \ell, m_\ell)$ associées aux orbitales **$3s$** et **$4d$**.
-- [ ] b) Écrire la configuration électronique complète à l'état fondamental du **Sodium** ($\text{Na}, Z = 11$), du **Silicium** ($\text{Si}, Z = 14$), du **Nickel** ($\text{Ni}, Z = 28$) et du **Chrome** ($\text{Cr}, Z = 24$, en expliquant son exception à la règle de Klechkowski).
-- [ ] c) En appliquant le principe d'exclusion de Pauli et la règle de Hund, déterminer laquelle (ou lesquelles) des 4 configurations en cases quantiques ci-dessous représente un atome neutre à l'**état fondamental** :
+- [x] a) Parmi les sous-couches suivantes, lesquelles **ne peuvent pas exister** dans un atome (et pourquoi) : **$2d$**, **$4d$**, **$4g$**, **$6f$** ? Donner les valeurs de $(n, \ell, m_\ell)$ associées aux orbitales **$3s$** et **$4d$**.
+- [x] b) Écrire la configuration électronique complète à l'état fondamental du **Sodium** ($\text{Na}, Z = 11$), du **Silicium** ($\text{Si}, Z = 14$), du **Nickel** ($\text{Ni}, Z = 28$) et du **Chrome** ($\text{Cr}, Z = 24$, en expliquant son exception à la règle de Klechkowski).
+- [x] c) En appliquant le principe d'exclusion de Pauli et la règle de Hund, déterminer laquelle (ou lesquelles) des 4 configurations en cases quantiques ci-dessous représente un atome neutre à l'**état fondamental** :
 
 ![[mse101_sc1_cases_quantiques.png|460]]
 
-- [ ] d) Un élément possède la configuration $1s^2\,2s^2\,2p^6\,3s^2$. Identifier son numéro atomique $Z$, estimer sa masse molaire si son isotope principal a autant de neutrons que de protons, puis calculer sa masse molaire exacte sachant que ses trois isotopes naturels sont à $12$ neutrons ($79\%$), $13$ neutrons ($10\%$) et $14$ neutrons ($11\%$) ($m_{\text{nucléon}} \approx 1.66 \times 10^{-24}\text{ g}$). Calculer aussi la masse d'un seul atome de Néodyme ($M_{\text{Nd}} = 144.24\text{ g/mol}$).
+- [x] d) Un élément possède la configuration $1s^2\,2s^2\,2p^6\,3s^2$. Identifier son numéro atomique $Z$, estimer sa masse molaire si son isotope principal a autant de neutrons que de protons, puis calculer sa masse molaire exacte sachant que ses trois isotopes naturels sont à $12$ neutrons ($79\%$), $13$ neutrons ($10\%$) et $14$ neutrons ($11\%$) ($m_{\text{nucléon}} \approx 1.66 \times 10^{-24}\text{ g}$). Calculer aussi la masse d'un seul atome de Néodyme ($M_{\text{Nd}} = 144.24\text{ g/mol}$).
 
 > [!tip]- Indice
 > Rappelle-toi la condition stricte $0 \le \ell \le n - 1$ ($\ell = 0,1,2,3,4 \leftrightarrow s,p,d,f,g$). Pour le Chrome ($Z = 24$), une sous-couche $3d^5$ exactement à moitié remplie abaisse l'énergie totale !
@@ -123,7 +125,7 @@ tags:
 ---
 
 ### Exercice 3 — Formation du $\text{CO}_2$ & Calcul d'une énergie de liaison par thermochimie `[Série 3 Ex 3]`
-- [ ] L'oxydation naturelle du monoxyde de carbone en dioxyde de carbone dans l'atmosphère s'écrit :
+- [x] L'oxydation naturelle du monoxyde de carbone en dioxyde de carbone dans l'atmosphère s'écrit :
   $$2\,\text{CO}(g) + \text{O}_2(g) \longrightarrow 2\,\text{CO}_2(g), \qquad \Delta H = -566\text{ kJ}$$
   On donne les énergies de dissociation de liaison $E(\text{O}=\text{O}) = 498\text{ kJ/mol}$ dans $\text{O}_2$ et $E(\text{C}\equiv\text{O}) = 1079\text{ kJ/mol}$ dans $\text{CO}$.
   Estimer à partir de ces données l'énergie d'une liaison double $E(\text{C}=\text{O})$ dans la molécule $\text{CO}_2$.
@@ -150,7 +152,7 @@ tags:
 ---
 
 ### Exercice 4 — Coût énergétique & bilan carbone de l'Aluminium : Primaire vs Recyclage `[Série 1 Ex 2]`
-- [ ] L'aluminium métallique est produit industriellement à partir de l'alumine ($\text{Al}_2\text{O}_3$), dont la réaction naturelle de formation s'écrit :
+- [x] L'aluminium métallique est produit industriellement à partir de l'alumine ($\text{Al}_2\text{O}_3$), dont la réaction naturelle de formation s'écrit :
   $$2\,\text{Al} + \frac{3}{2}\,\text{O}_2 \longrightarrow \text{Al}_2\text{O}_3, \qquad \Delta H_f(\text{Al}_2\text{O}_3) = -16\,196\text{ J/g}$$
   *Données : $M_{\text{Al}} = 27\text{ g/mol}$, $M_{\text{O}} = 16\text{ g/mol}$, $M_{\text{C}} = 12\text{ g/mol}$.*
   a) Calculer l'énergie minimale nécessaire pour produire **$1\text{ kg}$ d'$\text{Al}$** à partir d'$\text{Al}_2\text{O}_3$ (en $\text{MJ}$ puis en $\text{kWh}$, avec $1\text{ J} = 1\text{ W}\cdot\text{s}$).

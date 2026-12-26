@@ -5,6 +5,7 @@ course_name: "Algèbre Linéaire (Linear Algebra)"
 instructor: "Dr. Aline Zanardini"
 semester: "BA1 — Automne 2026"
 weeks: "5-6"
+planning: "fait"
 type: "exercices"
 status: "fait"
 tags:
@@ -16,9 +17,11 @@ tags:
 ---
 
 > [!note] Navigation
-> [[README|Accueil]] · [[_MOC - Algèbre Linéaire|MOC MATH-111]] · [[Serie_Condensee_3_Matrices_Inverses|← Série Condensée 3]] · [[Exos_S7-S12_Bases_Diag_Orthogonalite_SVD|Exos S7–S12 →]]
+> [[README|Accueil]] · [[_MOC - Algèbre Linéaire|MOC MATH-111]] · [[Serie_Condensee_3_Matrices_Inverses|← Série Condensée 3]] · [[Serie_Condensee_5_Bases_Changement_Rang|Série Condensée 5 →]]
 
 # Série Condensée 4 — Déterminants, Espaces Vectoriels, Noyau & Image
+
+**Au planning :** fait · [[Suivi_Revisions|Suivi]]
 
 > [!info] Couverture & Sélection (reste HW5 + tout HW6)
 > - **Inclus (10 exercices)** : `HW5` Ex 3, 4, 7, 8+9 (combinés), 10+11 (condensé) · `HW6` Ex 2, 3, 4, 5, 6, 8, 9, 10.
@@ -28,7 +31,7 @@ tags:
 ---
 
 ### Exercice 1 — Calcul rapide de déterminants par propriétés `[HW5 Ex 3]`
-- [ ] Calculer les déterminants des 4 matrices suivantes en utilisant les propriétés du déterminant pour éviter les calculs longs :
+- [x] Calculer les déterminants des 4 matrices suivantes en utilisant les propriétés du déterminant pour éviter les calculs longs :
 $$A = \begin{pmatrix} 1 & 2 & 3 \\ 0 & 4 & 1 \\ 1 & 3 & 1 \end{pmatrix}, \quad B = \begin{pmatrix} 2 & 4 & 6 \\ 0 & 4 & 1 \\ 1 & 3 & 1 \end{pmatrix}, \quad C = \begin{pmatrix} 0 & 4 & 1 \\ 1 & 2 & 3 \\ 1 & 3 & 1 \end{pmatrix}, \quad D = \begin{pmatrix} 1 & 6 & 4 \\ 0 & 4 & 1 \\ 1 & 3 & 1 \end{pmatrix}.$$
 
 > [!success]- Correction détaillée — Exercice 1
@@ -41,7 +44,7 @@ $$A = \begin{pmatrix} 1 & 2 & 3 \\ 0 & 4 & 1 \\ 1 & 3 & 1 \end{pmatrix}, \quad B
 ---
 
 ### Exercice 2 — Déterminant de Vandermonde ($3 \times 3$ et $4 \times 4$) `[HW5 Ex 4]`
-- [ ] Soient $a, b, c \in \mathbb{R}$ et $A = \begin{pmatrix} 1 & 1 & 1 \\ a & b & c \\ a^2 & b^2 & c^2 \end{pmatrix}$.
+- [x] Soient $a, b, c \in \mathbb{R}$ et $A = \begin{pmatrix} 1 & 1 & 1 \\ a & b & c \\ a^2 & b^2 & c^2 \end{pmatrix}$.
   1. Prouver que $\det(A) = (b - a)(c - a)(c - b)$. Pour quels triplets $(a, b, c)$ la matrice $A$ est-elle inversible ?
   2. Par la même méthode, trouver la formule analogue pour la matrice $4 \times 4$ :
      $$V_4 = \begin{pmatrix} 1 & 1 & 1 & 1 \\ a & b & c & d \\ a^2 & b^2 & c^2 & d^2 \\ a^3 & b^3 & c^3 & d^3 \end{pmatrix}.$$
@@ -57,7 +60,7 @@ $$A = \begin{pmatrix} 1 & 2 & 3 \\ 0 & 4 & 1 \\ 1 & 3 & 1 \end{pmatrix}, \quad B
 ---
 
 ### Exercice 3 — Preuves algébriques sur le déterminant `[HW5 Ex 7]`
-- [ ] Prouver les quatre propriétés suivantes :
+- [x] Prouver les quatre propriétés suivantes :
   a) Si $A$ est inversible, alors $\det(A^{-1}) = \dfrac{1}{\det A}$.
   b) Si $A$ et $Q$ sont deux matrices $n \times n$ inversibles, alors $\det(Q A Q^{-1}) = \det A$.
   c) Si $U$ est une matrice $n \times n$ telle que $U^T U = I_n$, alors $\det(U) = \pm 1$.
@@ -72,9 +75,9 @@ $$A = \begin{pmatrix} 1 & 2 & 3 \\ 0 & 4 & 1 \\ 1 & 3 & 1 \end{pmatrix}, \quad B
 ---
 
 ### Exercice 4 — Opérations de lignes & volume d'un parallélépipède `[HW5 Ex 8 & 9]`
-- [ ] a) Sachant que $\begin{vmatrix} a & b & c \\ d & e & f \\ g & h & i \end{vmatrix} = 7$, calculer :
+- [x] a) Sachant que $\begin{vmatrix} a & b & c \\ d & e & f \\ g & h & i \end{vmatrix} = 7$, calculer :
 $$t = \begin{vmatrix} a + d & b + e & c + f \\ d & e & f \\ g & h & i \end{vmatrix}, \qquad s = \begin{vmatrix} a & b & c \\ 2d + a & 2e + b & 2f + c \\ g & h & i \end{vmatrix}.$$
-- [ ] b) Calculer le volume du parallélépipède ayant un sommet à l'origine et ses sommets adjacents en $(1, 4, 0)$, $(-2, -5, 2)$ et $(-1, 2, -1)$.
+- [x] b) Calculer le volume du parallélépipède ayant un sommet à l'origine et ses sommets adjacents en $(1, 4, 0)$, $(-2, -5, 2)$ et $(-1, 2, -1)$.
 
 > [!success]- Correction détaillée — Exercice 4
 > a) - $t$ s'obtient par $L_1 \leftarrow L_1 + L_2 \implies \mathbf{t = 7}$.
@@ -88,7 +91,7 @@ $$t = \begin{vmatrix} a + d & b + e & c + f \\ d & e & f \\ g & h & i \end{vmatr
 ---
 
 ### Exercice 5 — Preuve théorique : image d'un sous-espace `[HW6 Ex 2]`
-- [ ] Soient $V$ et $W$ deux espaces vectoriels et $T : V \to W$ une transformation linéaire.
+- [x] Soient $V$ et $W$ deux espaces vectoriels et $T : V \to W$ une transformation linéaire.
   Montrer que si $U \subset V$ est un sous-espace vectoriel de $V$, alors son image $T(U) = \{T(\mathbf{u}) \mid \mathbf{u} \in U\}$ est un sous-espace vectoriel de $W$.
 
 > [!success]- Correction détaillée — Exercice 5
@@ -103,7 +106,7 @@ $$t = \begin{vmatrix} a + d & b + e & c + f \\ d & e & f \\ g & h & i \end{vmatr
 ---
 
 ### Exercice 6 — Appartenance à $\operatorname{Im}(A)$ et $\operatorname{Ker}(A)$ `[HW6 Ex 3]`
-- [ ] Soient $\mathbf{w} = \begin{pmatrix} 2 \\ 1 \\ 2 \end{pmatrix}$ et $A = \begin{pmatrix} 1 & 3 & -5/2 \\ -3 & -2 & 4 \\ 2 & 4 & -4 \end{pmatrix}$.
+- [x] Soient $\mathbf{w} = \begin{pmatrix} 2 \\ 1 \\ 2 \end{pmatrix}$ et $A = \begin{pmatrix} 1 & 3 & -5/2 \\ -3 & -2 & 4 \\ 2 & 4 & -4 \end{pmatrix}$.
   Déterminer si $\mathbf{w} \in \operatorname{Im}(A)$ et si $\mathbf{w} \in \operatorname{Ker}(A)$.
 
 > [!success]- Correction détaillée — Exercice 6
@@ -116,7 +119,7 @@ $$t = \begin{vmatrix} a + d & b + e & c + f \\ d & e & f \\ g & h & i \end{vmatr
 ---
 
 ### Exercice 7 — Noyau, Image & inversibilité à paramètre `[HW6 Ex 4]`
-- [ ] Soit $A = \begin{pmatrix} 1 & a - 1 \\ a & 6 \end{pmatrix}$, où $a \in \mathbb{R}$.
+- [x] Soit $A = \begin{pmatrix} 1 & a - 1 \\ a & 6 \end{pmatrix}$, où $a \in \mathbb{R}$.
   Déterminer $\operatorname{Ker}(A)$ et $\operatorname{Im}(A)$ en fonction de la valeur du paramètre $a$. Pour quelles valeurs de $a$ la matrice $A$ est-elle inversible ?
 
 > [!success]- Correction détaillée — Exercice 7
@@ -133,13 +136,13 @@ $$t = \begin{vmatrix} a + d & b + e & c + f \\ d & e & f \\ g & h & i \end{vmatr
 ---
 
 ### Exercice 8 — Sous-espaces & Span dans les polynômes `[HW6 Ex 5 & 6]`
-- [ ] a) Parmi les sous-ensembles suivants de $\mathbb{R}[x]_{\le 2}$, lesquels sont des sous-espaces vectoriels de $\mathbb{R}[x]_{\le 2}$ ?
+- [x] a) Parmi les sous-ensembles suivants de $\mathbb{R}[x]_{\le 2}$, lesquels sont des sous-espaces vectoriels de $\mathbb{R}[x]_{\le 2}$ ?
   - $E_1 = \{p(t) = a_0 + a_1 t + a_2 t^2 \mid a_0 = a_2^2\}$
   - $E_2 = \{p(t) = a_0 + a_1 t + a_2 t^2 \mid p(0) = 1\}$
   - $E_3 = \{p(t) = a_0 + a_1 t + a_2 t^2 \mid p(0) = p(1)\}$
   - $E_4 = \{p(t) = a_0 + a_1 t + a_2 t^2 \mid a_0 = a_1 = a_2\}$
 
-- [ ] b) Soient $p_1(t) = 1 - t$, $p_2(t) = t^3$, $p_3(t) = t^2 - t + 1$ dans $\mathbb{R}[t]$.
+- [x] b) Soient $p_1(t) = 1 - t$, $p_2(t) = t^3$, $p_3(t) = t^2 - t + 1$ dans $\mathbb{R}[t]$.
   Le polynôme $q(t) = t^3 - 2t + 1$ appartient-il à $\operatorname{Span}\{p_1(t), p_2(t), p_3(t)\}$ ?
 
 > [!success]- Correction détaillée — Exercice 8
@@ -156,13 +159,13 @@ $$t = \begin{vmatrix} a + d & b + e & c + f \\ d & e & f \\ g & h & i \end{vmatr
 ---
 
 ### Exercice 9 — Transformations linéaires sur $\mathbb{M}_{2\times 2}(\mathbb{R})$ `[HW6 Ex 8 & 9 (= HW4 Ex 6 & 7)]`
-- [ ] **Partie A** `[HW6 Ex 8]` — Soit $T : \mathbb{M}_{2\times 2}(\mathbb{R}) \to \mathbb{M}_{2\times 2}(\mathbb{R})$ définie par $T(A) = A + A^T$.
+- [x] **Partie A** `[HW6 Ex 8]` — Soit $T : \mathbb{M}_{2\times 2}(\mathbb{R}) \to \mathbb{M}_{2\times 2}(\mathbb{R})$ définie par $T(A) = A + A^T$.
   1. $T$ est-elle linéaire ?
   2. $T$ est-elle surjective ?
   3. $T$ est-elle injective ?
   4. Déterminer l'ensemble $W = \{A \in \mathbb{M}_{2\times 2}(\mathbb{R}) \mid T(A) = 0\}$ et montrer que c'est un sous-espace vectoriel de $\mathbb{M}_{2\times 2}(\mathbb{R})$.
 
-- [ ] **Partie B** `[HW6 Ex 9]` — Soit $h \in \mathbb{R}$ et $D = \begin{pmatrix} 1 & -2 \\ 2 & h \end{pmatrix}$. On définit $T : \mathbb{M}_{2\times 2}(\mathbb{R}) \to \mathbb{M}_{2\times 2}(\mathbb{R})$ par $T(A) = D \cdot A$.
+- [x] **Partie B** `[HW6 Ex 9]` — Soit $h \in \mathbb{R}$ et $D = \begin{pmatrix} 1 & -2 \\ 2 & h \end{pmatrix}$. On définit $T : \mathbb{M}_{2\times 2}(\mathbb{R}) \to \mathbb{M}_{2\times 2}(\mathbb{R})$ par $T(A) = D \cdot A$.
   1. Déterminer si $T$ est linéaire (discuter selon $h$ si nécessaire).
   2. Déterminer si $T$ est surjective selon $h$.
   3. Déterminer si $T$ est injective selon $h$.
@@ -187,7 +190,7 @@ $$t = \begin{vmatrix} a + d & b + e & c + f \\ d & e & f \\ g & h & i \end{vmatr
 ---
 
 ### Exercice 10 — Vrai / Faux : Déterminants & Espaces Vectoriels `[HW5 Ex 10-11 & HW6 Ex 10]`
-- [ ] Indiquer si chaque affirmation est Vraie ou Fausse et justifier brièvement :
+- [x] Indiquer si chaque affirmation est Vraie ou Fausse et justifier brièvement :
   a) Si une matrice carrée $B$ est obtenue à partir de $A$ en échangeant deux lignes, alors $\det(B) = \det(A)$.
   b) Si les colonnes de $A$ sont linéairement dépendantes, alors $\det(A) = 0$.
   c) Le déterminant de $A$ est toujours égal au produit des éléments diagonaux de $A$.

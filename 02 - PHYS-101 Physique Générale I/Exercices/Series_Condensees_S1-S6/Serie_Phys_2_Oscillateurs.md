@@ -5,6 +5,7 @@ course_name: "Physique Générale I (Mécanique)"
 instructor: "Dr. Ph. Müllhaupt"
 semester: "BA1 — Automne 2026"
 weeks: "3-5"
+planning: "2026-12-26"
 type: "exercices"
 status: "en-cours"
 tags:
@@ -18,6 +19,7 @@ tags:
 
 # Module 2 — Oscillateurs : libre, couplé, forcé, amorti
 
+**Au planning :** Ex 1 à 5 faits, Ex 6 sam. 26 déc. · [[Suivi_Revisions|Suivi]]
 **S'appuie sur :** le module 1 (repère, forces, projection).
 
 | Ex | Sujet | Niveau |
@@ -125,7 +127,7 @@ tags:
 ---
 
 ### Exercice 3 — Palan à deux poulies couplé à un ressort `[Série 3 Ex 3]`
-- [ ] Un palan vertical est fixé au plafond $O$ (situé à une hauteur $H$ au-dessus du sol $B$). Une masse $M$ est accrochée à la chape de la poulie mobile inférieure $P$. Une corde inextensible de longueur totale $L$ et de masse négligeable est attachée à la chape de la poulie supérieure fixe en $O$, descend sous la poulie mobile $P$, remonte sur la poulie fixe en $O$, puis redescend jusqu'à son extrémité $A$ qui est reliée au sol $B$ par un ressort vertical de raideur $k$ et longueur à vide $l_0$ (poulies de rayon, masse et inertie négligeables). On oriente l'axe $\hat{x}$ **vers le bas** depuis le plafond $O$ ($\vec{OP} = x\hat{x}$, $\vec{OB} = H\hat{x}$).
+- [x] Un palan vertical est fixé au plafond $O$ (situé à une hauteur $H$ au-dessus du sol $B$). Une masse $M$ est accrochée à la chape de la poulie mobile inférieure $P$. Une corde inextensible de longueur totale $L$ et de masse négligeable est attachée à la chape de la poulie supérieure fixe en $O$, descend sous la poulie mobile $P$, remonte sur la poulie fixe en $O$, puis redescend jusqu'à son extrémité $A$ qui est reliée au sol $B$ par un ressort vertical de raideur $k$ et longueur à vide $l_0$ (poulies de rayon, masse et inertie négligeables). On oriente l'axe $\hat{x}$ **vers le bas** depuis le plafond $O$ ($\vec{OP} = x\hat{x}$, $\vec{OB} = H\hat{x}$).
   1. Faire le bilan des for**42.50**ces sur la poulie mobile $P$ (masse $M$) et sur le nœud sans masse $A$ reliant la corde au ressort.
   2. Exprimer la contrainte géométrique de la corde reliant $x_A$ à $x$, puis établir l'équation différentielle du mouvement en $x(t)$.
   3. Déterminer la position d'équilibre $\bar{x}$ de la masse $M$ ainsi que l'allongement $\Delta l$ du ressort à l'équilibre. Quel est l'effet mécanique du palan ?
@@ -183,7 +185,7 @@ tags:
 ---
 
 ### Exercice 4 — Deux points matériels reliés par un ressort & rupture en vol `[Série 3 Ex 4]`
-- [ ] Deux points matériels de masses $m_1 = 3\text{ kg}$ et $m_2 = 1\text{ kg}$ sont reliés par un ressort de raideur $k = 100\text{ N/m}$ et de longueur à vide $l_0 = 0.5\text{ m}$, dans le plan vertical $(O, \hat{x}, \hat{y})$ où agit la pesanteur $\vec{g} = -g\hat{y}$ (on prendra $g = 10\text{ m/s}^2$).
+- [x] Deux points matériels de masses $m_1 = 3\text{ kg}$ et $m_2 = 1\text{ kg}$ sont reliés par un ressort de raideur $k = 100\text{ N/m}$ et de longueur à vide $l_0 = 0.5\text{ m}$, dans le plan vertical $(O, \hat{x}, \hat{y})$ où agit la pesanteur $\vec{g} = -g\hat{y}$ (on prendra $g = 10\text{ m/s}^2$).
   a) Écrire les équations différentielles vectorielles et scalaires 2D du système. Expliquer pourquoi un mouvement absolu purement horizontal ($\dot{y}_1(t) = \dot{y}_2(t) = 0, \forall t$) est **impossible**, tandis qu'un mouvement purement vertical est possible sous des conditions initiales que l'on précisera.
   b) Établir l'équation du mouvement du **centre de masse** $G$ du système.
   c) Dans le cas d'un mouvement purement vertical ($x_1 = x_2 = 0$), montrer que la coordonnée relative $z(t) = y_1(t) - y_2(t)$ (en supposant $z(t) > 0$) obéit à un oscillateur harmonique de masse réduite $\mu = \frac{m_1 m_2}{m_1 + m_2}$, et calculer la fréquence d'oscillation $f$.
@@ -241,7 +243,7 @@ tags:
 ---
 
 ### Exercice 5 — Champ de bosses (« Le salaire de la peur ») : excitation cinématique `[Série 5 Ex 1]`
-- [ ] On modélise un camion chargé de nitroglycérine roulant à vitesse horizontale constante $v$ sur une piste ondulée (« tôle ondulée »). La caisse supérieure (point matériel de masse $M$) est suspendue verticalement par un ressort de raideur $k$ (masse négligeable, longueur à vide prise nulle pour simplifier) à une roue sans masse qui épouse parfaitement le profil sinusoïdal de la route, de longueur d'onde spatiale $L$ et de hauteur crête-à-creux $H$.
+- [x] On modélise un camion chargé de nitroglycérine roulant à vitesse horizontale constante $v$ sur une piste ondulée (« tôle ondulée »). La caisse supérieure (point matériel de masse $M$) est suspendue verticalement par un ressort de raideur $k$ (masse négligeable, longueur à vide prise nulle pour simplifier) à une roue sans masse qui épouse parfaitement le profil sinusoïdal de la route, de longueur d'onde spatiale $L$ et de hauteur crête-à-creux $H$.
 
 ![[phys101_sc3_champ_bosses.png|440]]
 

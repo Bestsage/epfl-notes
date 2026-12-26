@@ -18,11 +18,15 @@ tags:
 
 # MATH-111 — Algèbre Linéaire (Dr. Aline Zanardini)
 
+> [!important] Où j'en suis
+> **SC1 à SC4 faites.** Ensuite : A22 en diagnostic, puis SC5 → SC8 jusqu'au 6 janvier, puis A23, A24 et A25 chronométrés. Détail : [[Suivi_Revisions|Suivi]] · [[Avancement|Tableau de bord]].
+
 > [!info] Format d'examen EPFL (MATH-111)
 > Les examens combinent généralement :
-> - **QCM** ($+3 / 0 / -1$) : attention aux points négatifs, ne jamais deviner au hasard !
-> - **Vrai / Faux** ($+1 / 0 / -1$) : tester immédiatement sur des contre-exemples simples ($0$, $I_n$, $\begin{pmatrix} 1 & 1 \\ 0 & 1 \end{pmatrix}$, matrices non carrées).
-> - **Questions ouvertes** : rédaction propre, pivots clairs, vérification rapide du résultat ($A\mathbf{x} = \mathbf{b}$, $P^T P = I$, $A\mathbf{v} = \lambda\mathbf{v}$).
+> - **QCM** ($+3 / 0 / -1$) : répondre dès qu'**une** option est éliminée, jamais au hasard complet.
+> - **Vrai / Faux** ($+1 / 0 / -1$) : répondre seulement si tu penches d'un côté. Tester immédiatement sur des contre-exemples simples ($0$, $I_n$, $\begin{pmatrix} 1 & 1 \\ 0 & 1 \end{pmatrix}$, matrices non carrées).
+> - **Preuves** (2 ou 3, 3 points chacune) et questions ouvertes : rédaction propre, pivots clairs, vérification rapide du résultat ($A\mathbf{x} = \mathbf{b}$, $P^T P = I$, $A\mathbf{v} = \lambda\mathbf{v}$).
+> - **Tombe chaque année (A22 à A25)** : déterminant, inverse ou système, valeurs propres, moindres carrés, projection / Gram-Schmidt / QR, base ou matrice de $T$. **Jamais dans ces parties communes, mais au programme 2026** : SVD et systèmes différentiels ([[Serie_Condensee_8_Symetriques_SVD_Systemes_Diff|SC8]]).
 
 ---
 
@@ -36,7 +40,8 @@ flowchart TD
     S6 --> S7["S7-S8 : Bases, Coordonnées, Chgt de base, Rang"]
     S7 --> S9["S9-S10 : Valeurs propres, Diagonalisation, Complexes"]
     S9 --> S11["S11 : Produit scalaire, Orthogonalité, Projections"]
-    S11 --> S12["S12 : Gram-Schmidt, QR, Moindres carrés, Spectral & SVD"]
+    S11 --> S12["S12-S13 : Gram-Schmidt, QR, Moindres carrés, Spectral & SVD"]
+    S12 --> S14["S14 : Systèmes différentiels"]
 ```
 
 ---
@@ -85,13 +90,17 @@ flowchart TD
 | **S1–S6** | [[Exos_S1-S6_Systemes_Determinants_Espaces]] | 8 Vrai/Faux piégeux + 6 exercices progressifs (Gauss à paramètre, Span/indépendance, matrices d'applications, déterminants, IMT, sous-espaces & $\text{Nul}$/$\text{Col}$) |
 | **S7–S12** | [[Exos_S7-S12_Bases_Diag_Orthogonalite_SVD]] | 10 Vrai/Faux style examen + 8 exercices complets (Bases & polynômes, changement de base, diagonalisation & $A^k$, valeurs propres complexes, projections, Gram-Schmidt & $QR$, régression linéaire, spectral & SVD complète) |
 
-#### Séries Condensées (HW 1–6 → 4 séries complètes)
-| Série | Note | Couverture (HW originaux) |
-| :---: | :--- | :--- |
-| **1** | [[Serie_Condensee_1_Systemes_Gauss]] | Systèmes linéaires, Gauss-Jordan, paramètres, $\mathbf{p}+\mathbf{v}$, combinaisons linéaires *(HW1 + début HW2)* |
-| **2** | [[Serie_Condensee_2_Span_Independance_Transformations]] | Span, indépendance linéaire, matrices standard, rotation, injectivité/surjectivité *(fin HW2 + HW3)* |
-| **3** | [[Serie_Condensee_3_Matrices_Inverses]] | Produit matriciel, composition, inverses, $I_n-A$, matrices élémentaires *(HW4 + début HW5)* |
-| **4** | [[Serie_Condensee_4_Determinants_Espaces_Vectoriels]] | Déterminants, Vandermonde, volume, sous-espaces, polynômes, $\operatorname{Ker}/\operatorname{Im}$ *(fin HW5 + HW6)* |
+#### Séries Condensées (HW 1–13 → 8 séries)
+| Série | Note | Couverture (HW originaux) | Au planning |
+| :---: | :--- | :--- | :---: |
+| **1** | [[Serie_Condensee_1_Systemes_Gauss]] | Systèmes linéaires, Gauss-Jordan, paramètres, $\mathbf{p}+\mathbf{v}$, combinaisons linéaires *(HW1 + début HW2)* | fait |
+| **2** | [[Serie_Condensee_2_Span_Independance_Transformations]] | Span, indépendance linéaire, matrices standard, rotation, injectivité/surjectivité *(fin HW2 + HW3)* | fait |
+| **3** | [[Serie_Condensee_3_Matrices_Inverses]] | Produit matriciel, composition, inverses, $I_n-A$, matrices élémentaires *(HW4 + début HW5)* | fait |
+| **4** | [[Serie_Condensee_4_Determinants_Espaces_Vectoriels]] | Déterminants, Vandermonde, volume, sous-espaces, polynômes, $\operatorname{Ker}/\operatorname{Im}$ *(fin HW5 + HW6)* | fait |
+| **5** | [[Serie_Condensee_5_Bases_Changement_Rang]] | Bases, coordonnées, changement de base, matrice de $T$, rang *(HW7 + HW8)* | 29–30 déc. |
+| **6** | [[Serie_Condensee_6_Valeurs_Propres_Diagonalisation]] | Valeurs propres, diagonalisation, $A^n$ *(HW9)* | 31 déc., 2 janv. |
+| **7** | [[Serie_Condensee_7_Orthogonalite_Moindres_Carres]] | Projection, Gram-Schmidt, QR, moindres carrés, régression *(HW10 + HW11)* | 3–4 janv. |
+| **8** | [[Serie_Condensee_8_Symetriques_SVD_Systemes_Diff]] | Théorème spectral, SVD, $x'=Ax$, ordre 2 *(HW12 + HW13)* | 5–6 janv. |
 
 ### Visualisations (Python)
 - [[math111_vecteurs_propres_diag.png|Action géométrique : valeurs propres réelles vs complexes]]

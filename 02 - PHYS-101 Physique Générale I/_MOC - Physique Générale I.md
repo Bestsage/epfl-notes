@@ -18,6 +18,12 @@ tags:
 
 # PHYS-101 — Physique Générale I : Mécanique (Dr. Ph. Müllhaupt)
 
+> [!important] Où j'en suis
+> **Module 1 fait, module 2 jusqu'à l'Ex 5.** Ensuite : modules 3 à 9 jusqu'au 6 janvier, puis les [[Annales_PG1|annales]]. Priorité absolue : **modules 5 (solides) et 6 (Lagrange)**. Détail : [[Suivi_Revisions|Suivi]] · [[Avancement|Tableau de bord]].
+
+> [!info] Examen : vendredi 15 janvier 2027
+> Formulaire officiel autorisé ([[Formulaire_Examen_annote|version à annoter]]), pas de calculatrice : tout se fait en littéral. Une mise en équation propre rapporte même si le calcul final cale. Lagrange est accepté.
+
 > [!important] Les deux méthodes reines du cours
 > 1. **Approche Newtonienne (S1–S8)** : Suivre strictement la **méthode en 7 étapes** (Référentiel/Repère $\to$ Liaisons $\to$ Bilan des forces $\to$ Lois de la dynamique $\to$ Projection/EDM $\to$ Intégration/Constantes $\to$ Réponse).
 > 2. **Approche Analytique (Ch. X–XI)** : Suivre la **méthode de Lagrange en 9 étapes** pour éliminer automatiquement les forces de liaison parfaites et repérer immédiatement les **variables cycliques** !
@@ -33,6 +39,8 @@ flowchart TD
     S6 --> S7["S7-S8 : Corps Solide, RSG, Inertie, Angles d'Euler & Gyroscopes"]
     S7 --> C10["Ch. X-XI : Lagrange I & II, Principe de d'Alembert"]
     C10 --> C12["Ch. XII : Coniques, Binet, Lois de Kepler, 2 Corps, Coriolis & Foucault"]
+    S7 --> C9["Ch. IX : Chocs"]
+    C12 --> C13["Ch. XIII-XIV : Frottement, Forces généralisées, Statique"]
 ```
 
 ---
@@ -71,21 +79,29 @@ flowchart TD
 | **S1–S8** | [[Exos_S1-S8_Mecanique_Solide_Euler]] | 7 problèmes complets type Müllhaupt (Balistique/frottement, Oscillateur avec poulie, Stabilité & petites oscillations, Forcé/Résonance $2\times 2$, Tube tournant/Poisson, Cylindre RSG par 2 méthodes, Tenseur d'inertie & Gyroscope) |
 | **Ch. X–XII** | [[Exos_Ch10-12_Lagrange_Kepler_Coriolis]] | 7 problèmes complets (Pendule sur chariot mobile par Lagrange + variable cyclique, Barre/Disque roulant par Lagrange, d'Alembert sur coin mobile, Orbite elliptique & vitesse de libération, Formule de Binet en $1/\rho^3$, Système binaire à 2 corps, Chute libre vers l'Est & Foucault) |
 
-#### Tests blancs, assimilation, compléments
+#### Examens, tests blancs, assimilation, compléments
 | Note | Contenu |
 | :--- | :--- |
+| **[[Annales_PG1]]** | Examens 2019, 2021, STI 2022, 2015 et collection avant 2018 : quoi faire, quand, avec quelles conditions |
 | [[Test_Blanc_Octobre_2026]] | Perles sur rail + 2 QCM, corrigé repliable |
 | [[Test_Blanc_Decembre_2026]] | Cylindre « demi-lune » en statique, corrigé repliable |
 | [[Exos_Assimilation_Theorie]] | Séries d'assimilation 1, 2, 4–8 et 13 |
 | [[Index_Complements_Moodle]] | Exercices en classe, indications et compléments (PDF) |
 
-#### Séries Condensées (Séries 1–6, un module par thème)
-| Série | Note | Couverture (Séries originales) |
-| :---: | :--- | :--- |
-| **1** | [[Serie_Phys_1_Cinematique_Balistique]] | Cinématique & Balistique (7 exercices, semaines 1-2) |
-| **2** | [[Serie_Phys_2_Oscillateurs]] | Oscillateurs : libre, couplé, forcé, amorti (6 exercices, semaines 3-5) |
-| **3** | [[Serie_Phys_3_Energie_Stabilite]] | Énergie & Stabilité (3 exercices, semaines 4) |
-| **4** | [[Serie_Phys_4_Reperes_Tournants]] | Repères tournants (5 exercices, semaines 6) |
+#### Séries Condensées (un module par thème)
+| Module | Note | Couverture | Au planning |
+| :---: | :--- | :--- | :---: |
+| **1** | [[Serie_Phys_1_Cinematique_Balistique]] | Cinématique & Balistique (7 exercices, semaines 1-2) | fait |
+| **2** | [[Serie_Phys_2_Oscillateurs]] | Oscillateurs : libre, couplé, forcé, amorti (6 exercices, semaines 3-5) | Ex 6 : 26 déc. |
+| **3** | [[Serie_Phys_3_Energie_Stabilite]] | Énergie & Stabilité (3 exercices, semaine 4) | 27 déc. |
+| **4** | [[Serie_Phys_4_Reperes_Tournants]] | Repères tournants (5 exercices, semaine 6) | 28–29 déc. |
+| **5** | [[Serie_Phys_5_Corps_Solide]] | Inertie, Steiner, roulement sans glissement, énergie | 30–31 déc. |
+| **6** | [[Serie_Phys_6_Lagrange]] | Lagrange, variables cycliques, forces généralisées | 2 et 4 janv. |
+| **7** | [[Serie_Phys_7_Statique_Frottement]] | Statique, travaux virtuels, frottement sec | 4 janv. |
+| **8** | [[Serie_Phys_8_Chocs_Gyroscopes]] | Chocs, percussions, gyroscopes | 5 janv. |
+| **9** | [[Serie_Phys_9_Kepler_Coriolis]] | Orbites, transferts, manège, Coriolis | 6 janv. |
+
+Les modules 1 à 4 reprennent les séries officielles 1 à 6. Le Moodle n'a pas de série au-delà : les modules 5 à 9 mélangent exercices en classe, assimilation, collection et exercices écrits pour ce coffre (marqués « maison »).
 
 ### Visualisations (Python)
 - [[phys101_potentiel_stabilite_anneau.png|Potentiel effectif, stabilité & bifurcation (anneau tournant)]]
@@ -101,4 +117,6 @@ flowchart TD
 - [ ] **Corps solide** : RSG ($\vec{v}_C = \vec{v}_G + \vec{\omega} \wedge \vec{GC}$), Steiner ($I_O = I_G + Md^2$), choix judicieux du repère intermédiaire $\hat{x}''_i$ pour un gyroscope
 - [ ] **Lagrange** : Compter les ddl, écrire $T$ proprement (point + solide), repérer les variables cycliques ($\frac{\partial L}{\partial q_k} = 0$)
 - [ ] **Kepler** : Maîtriser $\frac{p}{\rho} = 1 + e\cos\phi$, $C = \rho^2\dot{\phi}$, Binet, signe de $K = \frac{1}{2}v^2 - \frac{\chi}{\rho}$, $T = 2\pi\sqrt{a^3/\chi}$, masse réduite $\mu$
+- [ ] **Chocs** : Choisir le bon point pour conserver $\vec L$, restitution, centre de percussion
+- [ ] **Frottement & statique** : $|F|\le\mu_sN$ vérifié à la fin, basculement contre glissement, travaux virtuels, $Q_i$
 - [ ] **Coriolis** : Poser le repère Sud–Est–Zénith, calculer $-2\vec{\omega}\wedge\vec{v}_r$, intégrer au 1ᵉʳ ordre en $\omega$

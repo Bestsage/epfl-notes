@@ -5,6 +5,7 @@ course_name: "Matériaux : De la chimie aux propriétés"
 instructor: "Prof. Véronique Michaud"
 semester: "BA1 — Automne 2026"
 weeks: "5-6"
+planning: "2027-01-19"
 type: "exercices"
 status: "a-faire"
 tags:
@@ -18,6 +19,7 @@ tags:
 
 # Module 4 — Polymères & Élasticité
 
+**Au planning :** remplacé par le [[Serie_Mat_11_Mecanique_Examen|module 11]], à piocher en bonus · [[Suivi_Revisions|Suivi]]
 **S'appuie sur :** les modules 2 et 3 (Lennard-Jones, mailles).
 
 | Ex | Sujet | Niveau |

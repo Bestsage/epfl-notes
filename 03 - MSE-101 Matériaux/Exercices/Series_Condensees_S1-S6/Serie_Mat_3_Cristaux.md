@@ -5,6 +5,7 @@ course_name: "Matériaux : De la chimie aux propriétés"
 instructor: "Prof. Véronique Michaud"
 semester: "BA1 — Automne 2026"
 weeks: "4-5"
+planning: "2027-01-19"
 type: "exercices"
 status: "a-faire"
 tags:
@@ -18,6 +19,7 @@ tags:
 
 # Module 3 — Cristaux : réseaux, Miller, sites, diffraction
 
+**Au planning :** mar. 19 janv. (Ex 2, 4 et 5), le reste en bonus · [[Suivi_Revisions|Suivi]]
 **S'appuie sur :** le module 2 (liaisons).
 
 | Ex | Sujet | Niveau |

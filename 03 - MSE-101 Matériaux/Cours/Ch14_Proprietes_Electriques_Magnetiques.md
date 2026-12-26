@@ -44,4 +44,4 @@ $$\vec M=\chi_M\vec H\qquad B=\mu_0(H+M)=\mu_0\mu_rH\qquad\mu_r=1+\chi_M$$
 Structure ↔ propriétés ↔ mise en œuvre ↔ performance. Lennard-Jones est le fil rouge ($E=72\varepsilon_0/r_0^3$). Les slides sur le ski (14.2) **ne sont pas à l'examen**.
 
 > [!important] Examen
-> **Vendredi 22 janvier 2027, 9h15–12h15.** Seul le formulaire fourni ([[Formulaire_Examen_annote]]), calculatrice non programmable ou en mode examen. Réponses à l'encre, sur le questionnaire ; prendre une règle.
+> **Vendredi 22 janvier 2027, 9h15–12h15.** Seul le formulaire fourni ([[Formulaire_Examen_MSE]]), calculatrice non programmable ou en mode examen. Réponses à l'encre, sur le questionnaire ; prendre une règle.

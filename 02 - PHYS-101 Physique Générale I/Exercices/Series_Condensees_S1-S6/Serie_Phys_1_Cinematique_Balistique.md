@@ -5,6 +5,7 @@ course_name: "Physique Générale I (Mécanique)"
 instructor: "Dr. Ph. Müllhaupt"
 semester: "BA1 — Automne 2026"
 weeks: "1-2"
+planning: "fait"
 type: "exercices"
 status: "fait"
 tags:
@@ -18,6 +19,7 @@ tags:
 
 # Module 1 — Cinématique & Balistique
 
+**Au planning :** fait · [[Suivi_Revisions|Suivi]]
 **S'appuie sur :** les bases de vecteurs.
 
 | Ex | Sujet | Niveau |
