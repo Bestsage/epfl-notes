@@ -40,8 +40,8 @@ Algèbre + physique ≥ **10.25**.
 
 | Session | Branche   | À faire                                                            | Résultat | Temps |
 | :-----: | :-------- | :----------------------------------------------------------------- | :------: | :---: |
-|    1    | Physique  | [[Serie_Phys_2_Oscillateurs\|Module 2]] : Ex 2 (rapide), Ex 3      |          |       |
-|    2    | Matériaux | [[Serie_Mat_1_Atomes_Reactions\|Module 1]] : Ex 1 (rapide), 2 et 3 |          |       |
+|    1    | Physique  | [[Serie_Phys_2_Oscillateurs\|Module 2]] : Ex 2 (rapide), Ex 3      |  |       |
+|    2    | Matériaux | [[Serie_Mat_1_Atomes_Reactions\|Module 1]] : Ex 1 (rapide), 2 et 3 | x |       |
 
 ## Vendredi 25 décembre : off
 

@@ -126,7 +126,7 @@ tags:
 
 ### Exercice 3 — Palan à deux poulies couplé à un ressort `[Série 3 Ex 3]`
 - [ ] Un palan vertical est fixé au plafond $O$ (situé à une hauteur $H$ au-dessus du sol $B$). Une masse $M$ est accrochée à la chape de la poulie mobile inférieure $P$. Une corde inextensible de longueur totale $L$ et de masse négligeable est attachée à la chape de la poulie supérieure fixe en $O$, descend sous la poulie mobile $P$, remonte sur la poulie fixe en $O$, puis redescend jusqu'à son extrémité $A$ qui est reliée au sol $B$ par un ressort vertical de raideur $k$ et longueur à vide $l_0$ (poulies de rayon, masse et inertie négligeables). On oriente l'axe $\hat{x}$ **vers le bas** depuis le plafond $O$ ($\vec{OP} = x\hat{x}$, $\vec{OB} = H\hat{x}$).
-  1. Faire le bilan des forces sur la poulie mobile $P$ (masse $M$) et sur le nœud sans masse $A$ reliant la corde au ressort.
+  1. Faire le bilan des for**42.50**ces sur la poulie mobile $P$ (masse $M$) et sur le nœud sans masse $A$ reliant la corde au ressort.
   2. Exprimer la contrainte géométrique de la corde reliant $x_A$ à $x$, puis établir l'équation différentielle du mouvement en $x(t)$.
   3. Déterminer la position d'équilibre $\bar{x}$ de la masse $M$ ainsi que l'allongement $\Delta l$ du ressort à l'équilibre. Quel est l'effet mécanique du palan ?
   4. À $t = 0$, on écarte la masse de $d$ à partir de $\bar{x}$ sans vitesse initiale. Exprimer $x(t)$ et calculer numériquement $x(1\text{ s})$.
