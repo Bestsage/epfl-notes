@@ -62,7 +62,7 @@ Algèbre + physique ≥ **10.25**.
 | Session | Branche | À faire | Résultat | Temps | Ce qui a bloqué |
 | :-: | :--- | :--- | :-: | :-: | :--- |
 | 1 | Physique | [[Serie_Phys_2_Oscillateurs\|Module 2]] : Ex 4, Ex 5 (rapide) | x |  |  |
-| 2 | Matériaux | [[Serie_Mat_2_Liaisons\|Module 2]] : finir l'Ex 1 (en cours) |  |  |  |
+| 2 | Matériaux | [[Serie_Mat_2_Liaisons\|Module 2]] : finir l'Ex 1 (en cours) | x |  |  |
 | 3 | Physique | [[Serie_Phys_2_Oscillateurs\|Module 2]] : Ex 6 |  |  |  |
 | 4 | Algèbre | [[A22_common_part_questions.pdf\|A22]] : Vrai/Faux, sans notes |  |  |  |
 
