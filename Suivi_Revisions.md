@@ -63,8 +63,8 @@ Algèbre + physique ≥ **10.25**.
 | :-: | :--- | :--- | :-: | :-: | :--- |
 | 1 | Physique | [[Serie_Phys_2_Oscillateurs\|Module 2]] : Ex 4, Ex 5 (rapide) | x |  |  |
 | 2 | Matériaux | [[Serie_Mat_2_Liaisons\|Module 2]] : finir l'Ex 1 (en cours) | x |  |  |
-| 3 | Physique | [[Serie_Phys_2_Oscillateurs\|Module 2]] : Ex 6 |  |  |  |
-| 4 | Algèbre | [[A22_common_part_questions.pdf\|A22]] : Vrai/Faux, sans notes |  |  |  |
+| 3 | Physique | [[Serie_Phys_2_Oscillateurs\|Module 2]] : Ex 6 | x |  |  |
+| 4 | Algèbre | [[A22_common_part_questions.pdf\|A22]] : Vrai/Faux, sans notes | x |  |  |
 
 ## Dimanche 27 décembre
 
@@ -151,12 +151,13 @@ Rien. Ni session, ni « juste un petit truc ». Eau, soupe, canapé.
 | 2 | Algèbre | [[Serie_Condensee_8_Symetriques_SVD_Systemes_Diff\|SC8]] : Ex 6 à 9 (systèmes différentiels) |  |  |  |
 | 3 | Physique | [[Serie_Phys_9_Kepler_Coriolis\|Module 9]] : Ex 3 et 4 (Coriolis) |  |  |  |
 
-## Jeudi 7 janvier (demi-journée)
+## Jeudi 7 janvier
 
 | Session | Branche | À faire | Résultat | Temps | Ce qui a bloqué |
 | :-: | :--- | :--- | :-: | :-: | :--- |
 | 1 | Physique | Examen 2015, problèmes 2 et 3 ([[Annales_PG1\|Annales]]) |  |  |  |
 | 2 | Algèbre | [[A23_common_part_questions.pdf\|A23]] : QCM chronométré |  |  |  |
+| 3 | Physique | Reprendre les ratés des modules [[Serie_Phys_5_Corps_Solide\|5]] et [[Serie_Phys_6_Lagrange\|6]], ou rattraper le retard |  |  |  |
 
 ## Vendredi 8 janvier
 
