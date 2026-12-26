@@ -189,6 +189,8 @@ tags:
   c) Dans le cas d'un mouvement purement vertical ($x_1 = x_2 = 0$), montrer que la coordonnée relative $z(t) = y_1(t) - y_2(t)$ (en supposant $z(t) > 0$) obéit à un oscillateur harmonique de masse réduite $\mu = \frac{m_1 m_2}{m_1 + m_2}$, et calculer la fréquence d'oscillation $f$.
   d) À $t = 0$, on comprime complètement le ressort à l'origine ($y_1(0) = y_2(0) = 0$, avec $y_1$ tendant à partir au-dessus de $y_2$) et on lance l'ensemble verticalement vers le haut à la vitesse initiale commune $\dot{y}_1(0) = \dot{y}_2(0) = v_0 = 3\text{ m/s}$. À l'instant $\bar{t}$ où le ressort atteint son **extension maximale**, il se rompt net. Déterminer $\bar{t}$ ainsi que les positions $y_1(20\text{ s})$ et $y_2(20\text{ s})$.
 
+![[phys101_sc2_ex4_enonce.png|700]]
+
 > [!tip]- Indice
 > Découple totalement le problème en $\{y_G(t),\; z(t) = y_1(t) - y_2(t)\}$ : les forces internes du ressort s'annulent par action-réaction dans $\ddot{\vec{OG}} = \vec{g}$, tandis que la gravité disparaît de l'équation relative en $\ddot{z}$ !
 
@@ -219,6 +221,8 @@ tags:
 >    - Comme $\dot{z}(\bar{t}) = 0$, les deux masses ont **exactement la même vitesse** $\dot{y}_1(\bar{t}) = \dot{y}_2(\bar{t}) = \dot{y}_G(\bar{t})$ au moment où le ressort casse ! Après rupture ($t \ge \bar{t}$), elles tombent en chute libre à la même vitesse, donc leur écart reste figé à $y_1(t) - y_2(t) = 2l_0 = 1.0\text{ m}$ pour tout $t \ge \bar{t}$, tandis que $y_G(t) = -5t^2 + 3t$ poursuit sa parabole !
 >    - À $t = 20\text{ s}$, $y_G(20) = -5(20)^2 + 3(20) = -1940.0\text{ m}$. Avec $\frac{3y_1 + y_2}{4} = y_G$ et $y_1 - y_2 = 1\text{ m}$ ($y_1 = y_G + \frac{m_2}{m_1+m_2}\cdot 1 = y_G + 0.25$ et $y_2 = y_G - 0.75$) :
 >      $$y_1(20\text{ s}) = \mathbf{-1939.75\text{ m}}, \qquad y_2(20\text{ s}) = \mathbf{-1940.75\text{ m}}$$
+>
+> ![[phys101_sc2_ex4_trajectoires.png|600]]
 
 > [!abstract]- Théorie brute (Rappel de cours) — Problème à Deux Corps, Centre de Masse & Masse Réduite
 > Soient deux points matériels $P_1(m_1)$ et $P_2(m_2)$ en interaction mutuelle ($\vec{F}_{1\to 2} = -\vec{F}_{2\to 1}$, 3ᵉ loi de Newton) et soumis à des forces extérieures $\vec{F}_{\text{ext},1}$ et $\vec{F}_{\text{ext},2}$ :
