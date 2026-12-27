@@ -70,7 +70,7 @@ Algèbre + physique ≥ **10.25**.
 
 | Session | Branche | À faire | Résultat | Temps | Ce qui a bloqué |
 | :-: | :--- | :--- | :-: | :-: | :--- |
-| 1 | Physique | [[Serie_Phys_3_Energie_Stabilite\|Module 3]] : Ex 1 et 2 |  |  |  |
+| 1 | Physique | [[Serie_Phys_3_Energie_Stabilite\|Module 3]] : Ex 1 et 2 | x |  |  |
 | 2 | Physique | [[Serie_Phys_3_Energie_Stabilite\|Module 3]] : Ex 3, puis les ratés du module 2 |  |  |  |
 | 3 | Algèbre | [[A22_common_part_questions.pdf\|A22]] : QCM chronométré (diagnostic, ne pas viser le score) |  |  |  |
 
