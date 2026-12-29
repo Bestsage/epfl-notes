@@ -37,6 +37,51 @@ tags:
 
 ---
 
+## Test de 5 min
+
+> [!question] Avant de commencer
+> Réponds de tête ou au brouillon, puis ouvre la réponse. **Juste** : tu passes. **Faux** : lis le rappel juste en dessous. Tout juste : va directement aux exercices.
+
+> [!abstract]- Le schéma de la théorie (il donne une partie des réponses : essaie d'abord sans)
+> ![[mse101_gal_acide_base.png|760]]
+
+**1.** Quelle est la différence entre un acide fort et un acide **concentré** ?
+
+> [!success]- Réponse 1
+> Fort : il se dissocie totalement dans l'eau. Concentré : il y en a beaucoup par litre. Ce sont deux choses indépendantes.
+>
+> *Rappel.* Un acide faible ne se dissocie que partiellement, mesuré par $K_a=\frac{[A^-][H_3O^+]}{[HA]}$. Plus $pK_a$ est petit, plus l'acide est fort.
+
+**2.** pH d'une solution de $NaOH$ à $10^{-2}$ M, à 25 °C ?
+
+> [!success]- Réponse 2
+> $pOH=2$, donc $pH=\mathbf{12}$.
+>
+> *Rappel.* $pH=-\log[H_3O^+]$ et, à 25 °C, $pH+pOH=14$. Pour une base forte, $[OH^-]=c$.
+
+**3.** $pK_a(HF)=3.2$. Quelle est la base conjuguée, et son $pK_b$ ?
+
+> [!success]- Réponse 3
+> $F^-$, $pK_b=14-3.2=\mathbf{10.8}$.
+>
+> *Rappel.* Acide et base conjugués diffèrent d'un seul $H^+$. À 25 °C, $pK_a+pK_b=14$.
+
+**4.** De quoi est fait un tampon, et à quoi sert-il ?
+
+> [!success]- Réponse 4
+> D'un acide faible **et** de sa base conjuguée, en quantités comparables. Il limite les variations de pH.
+>
+> *Rappel.* L'acide ajouté est absorbé par $A^-$, la base ajoutée par $HA$. $pH=pK_a+\log\frac{[A^-]}{[HA]}$.
+
+**5.** On mélange 20 mL d'acide fort à 0.10 M et 10 mL de base forte à 0.10 M. Que reste-t-il ?
+
+> [!success]- Réponse 5
+> 2 mmol d'acide contre 1 mmol de base : il reste 1 mmol d'acide dans 30 mL, soit $0.033$ M et $pH\approx\mathbf{1.5}$.
+>
+> *Rappel.* Mélange : toujours compter en **moles**, faire réagir jusqu'au bout, puis diviser par le volume **total**.
+
+---
+
 ### Exercice 1 — Ammoniac et acide chlorhydrique `[Examen 2022 Q10]`
 - [ ]   a) Ammoniac 0.1 M, $pK_b=4.78$ : équation avec l'eau, expression de $K_b$, pH.
   b) Une solution de HCl a un pH de 1.5 : concentration ?

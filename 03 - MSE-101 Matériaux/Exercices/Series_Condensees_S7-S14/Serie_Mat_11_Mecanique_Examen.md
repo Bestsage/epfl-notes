@@ -38,6 +38,53 @@ tags:
 
 ---
 
+## Test de 5 min
+
+> [!question] Avant de commencer
+> Réponds de tête ou au brouillon, puis ouvre la réponse. **Juste** : tu passes. **Faux** : lis le rappel juste en dessous. Tout juste : va directement aux exercices.
+
+> [!abstract]- Le schéma de la théorie (il donne une partie des réponses : essaie d'abord sans)
+> ![[mse101_courbe_traction_ecrouissage.png|760]]
+>
+> ![[mse101_gal_rupture_fatigue.png|760]]
+
+**1.** Une force de 1000 N sur une section de 10 mm². Contrainte ? Et déformation élastique si $E=200$ GPa ?
+
+> [!success]- Réponse 1
+> $\sigma=\mathbf{100\ MPa}$, $\varepsilon=\frac{100}{200\,000}=\mathbf{0.05\ \%}$.
+>
+> *Rappel.* $\sigma=\frac FS$, $\varepsilon=\frac{\Delta l}{l}=\frac\sigma E$. Pratique : 1 N/mm² = 1 MPa.
+
+**2.** Différence entre limite d'élasticité $\sigma_e$ et résistance maximale $\sigma_m$ ?
+
+> [!success]- Réponse 2
+> Au-delà de $\sigma_e$, la déformation devient permanente. $\sigma_m$ est la contrainte maximale supportée.
+>
+> *Rappel.* $\sigma_{0.2}$ est la limite d'élasticité mesurée à 0.2 % de déformation permanente.
+
+**3.** On tire une barre dans sa longueur. Que devient sa largeur ?
+
+> [!success]- Réponse 3
+> Elle **diminue** : $\varepsilon_{lat}=-\nu\varepsilon$.
+>
+> *Rappel.* $\nu$ est le coefficient de Poisson, environ 0.3 pour un métal. Avec plusieurs contraintes, on additionne les effets.
+
+**4.** Fissure de surface de 1 mm sous 100 MPa. Valeur de $K$ ?
+
+> [!success]- Réponse 4
+> $K=100\sqrt{\pi\cdot10^{-3}}=\mathbf{5.6\ MPa\sqrt m}$.
+>
+> *Rappel.* $K=\sigma\sqrt{\pi l}$ avec $l$ en **mètres**. Rupture brutale si $K\ge K_{1c}$, la ténacité du matériau.
+
+**5.** Une contrainte varie entre 20 et 100 MPa. Moyenne et amplitude ?
+
+> [!success]- Réponse 5
+> $\sigma_{moy}=\mathbf{60}$ MPa, $\sigma_a=\mathbf{40}$ MPa.
+>
+> *Rappel.* L'amplitude est la **moitié** de l'écart. En fatigue, on peut casser sous $\sigma_e$ ; la courbe de Wöhler donne le nombre de cycles à rupture.
+
+---
+
 ### Exercice 1 — Lire une courbe de traction `[Examen 2022 Q7]`
 - [ ] ![[mse101_sc11_traction_pp.png|430]]
 

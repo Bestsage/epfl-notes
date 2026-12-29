@@ -12,6 +12,9 @@ tags: [epfl/ba1, epfl/mse-101, type/cours]
 
 # 9. Thermodynamique et équilibre chimique
 
+> [!example]+ En images
+> ![[mse101_gal_thermo.png|900]]
+
 ## 1. Enthalpie
 $W=-p\Delta V$. À $V$ constant $\Delta U=Q_V$ ; à $p$ constant, avec $H=U+pV$ : $\boxed{\Delta H=Q_p}$.
 $\Delta H<0$ exothermique, $>0$ endothermique.

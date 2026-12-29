@@ -11,12 +11,12 @@ tags: [epfl/ba1, epfl/math-111, type/index]
 # Anciens examens (partie commune, en anglais)
 À faire en temps limité, sans document.
 
-| Année | Énoncé | Corrigé | Au planning |
-|---|---|---|---|
-| 2022 | [[A22_common_part_questions.pdf\|énoncé]] | [[A22_common_part_answers.pdf\|corrigé]] | 26–28 déc. (diagnostic) |
-| 2023 | [[A23_common_part_questions.pdf\|énoncé]] | [[A23_common_part_answers.pdf\|corrigé]] | 7–8 janv. |
-| 2024 | [[A24_common_part_questions.pdf\|énoncé]] | [[A24_common_part_answers.pdf\|corrigé]] | 11–12 janv. |
-| 2025 | [[A25_common_part_questions.pdf\|énoncé]] | [[A25_common_part_answers.pdf\|corrigé]] | 16 janv., chronométré |
+| Année | En français, corrigé détaillé | PDF énoncé | PDF réponses | Au planning |
+|---|---|---|---|---|
+| 2022 | [[Examen_A22]] | [[A22_common_part_questions.pdf\|énoncé]] | [[A22_common_part_answers.pdf\|corrigé]] | Vrai/Faux 28 déc., QCM 7 janv. |
+| 2023 | [[Examen_A23]] | [[A23_common_part_questions.pdf\|énoncé]] | [[A23_common_part_answers.pdf\|corrigé]] | Vrai/Faux 4 janv., QCM 8 janv., preuves 9 janv. |
+| 2024 | [[Examen_A24]] | [[A24_common_part_questions.pdf\|énoncé]] | [[A24_common_part_answers.pdf\|corrigé]] | 11–12 janv. |
+| 2025 | [[Examen_A25]] | [[A25_common_part_questions.pdf\|énoncé]] | [[A25_common_part_answers.pdf\|corrigé]] | 16 janv., chronométré |
 
 Entraînement en plus : [[ReviewProblems.pdf|problèmes de révision]].
 

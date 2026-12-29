@@ -37,6 +37,50 @@ tags:
 
 ---
 
+## À lire avant
+
+> [!tip] Mode d'emploi
+> Lis seulement la partie du jour (25 min max) et refais chaque mini-exemple à la main. Ensuite : premier exercice avec cette page ouverte, les suivants sans.
+
+> [!abstract]+ Partie 1 — Valeurs propres, diagonalisable ou pas (avant Ex 1 à 3)
+> **1. Valeur propre, vecteur propre**
+> - *L'idée.* En général $A$ change la direction d'un vecteur. Un vecteur propre garde la sienne : $Av=\lambda v$ avec $v\neq0$, et $\lambda$ dit de combien il est étiré.
+> - *La recette.* Résoudre $\det(A-\lambda I)=0$ pour trouver les $\lambda$. Puis, pour chaque $\lambda$, $E_\lambda=\operatorname{Nul}(A-\lambda I)$.
+> - *Mini-exemple.* $A=\begin{pmatrix}4&1\\2&3\end{pmatrix}$ : $(4-\lambda)(3-\lambda)-2=\lambda^2-7\lambda+10=(\lambda-5)(\lambda-2)$.
+>   $\lambda=5$ : $A-5I=\begin{pmatrix}-1&1\\2&-2\end{pmatrix}$, $E_5=\operatorname{Span}\{(1,1)^T\}$.
+>   $\lambda=2$ : $A-2I=\begin{pmatrix}2&1\\2&1\end{pmatrix}$, $E_2=\operatorname{Span}\{(1,-2)^T\}$.
+> - *Contrôle.* Somme des $\lambda$ = trace ($5+2=7$), produit = déterminant ($10$).
+> - *Raccourci.* « $v$ est-il propre ? » : calculer $Av$. « $\lambda$ est-elle valeur propre ? » : regarder si $A-\lambda I$ a un noyau non nul. Pas besoin du polynôme.
+> - *Le piège.* $\lambda=0$ est permis, $v=0$ jamais. Et échelonner $A$ change ses valeurs propres.
+>
+> **2. Diagonalisable ou pas**
+> - *L'idée.* $A$ est diagonalisable s'il y a assez de vecteurs propres indépendants pour former une base.
+> - *Le vocabulaire.* Multiplicité algébrique : combien de fois $\lambda$ est racine. Multiplicité géométrique : $\dim E_\lambda$. Toujours $1\le$ géom. $\le$ alg.
+> - *La recette, dans l'ordre.* Symétrique ? oui, diagonalisable. $n$ valeurs propres réelles distinctes ? oui. Sinon, comparer géom. et alg. pour chaque $\lambda$ **répétée** : il faut l'égalité partout, et toutes les racines réelles.
+> - *Mini-exemple.* $\begin{pmatrix}2&1\\0&2\end{pmatrix}$ : $\lambda=2$ double, mais $A-2I=\begin{pmatrix}0&1\\0&0\end{pmatrix}$ a un noyau de dimension 1. $1<2$ : **pas** diagonalisable.
+> - *Le piège.* Une valeur propre répétée n'interdit rien : $2I$ est diagonale.
+
+> [!abstract]- Partie 2 — Diagonaliser et s'en servir (avant Ex 4 à 7)
+> **1. $A=PDP^{-1}$ et les puissances**
+> - *L'idée.* Dans la base des vecteurs propres, $A$ ne fait que multiplier chaque axe par un nombre. Une puissance devient donc facile : $A^n=PD^nP^{-1}$.
+> - *La recette.* $P$ : vecteurs propres en colonnes. $D$ : les $\lambda$ sur la diagonale, **dans le même ordre**.
+> - *Mini-exemple* (la matrice de la partie 1). $P=\begin{pmatrix}1&1\\1&-2\end{pmatrix}$, $D=\begin{pmatrix}5&0\\0&2\end{pmatrix}$, $P^{-1}=\frac13\begin{pmatrix}2&1\\1&-1\end{pmatrix}$ :
+>   $$A^n=\frac13\begin{pmatrix}2\cdot5^n+2^n&5^n-2^n\\2\cdot5^n-2\cdot2^n&5^n+2\cdot2^n\end{pmatrix}$$
+>   Test $n=1$ : $\frac13\begin{pmatrix}12&3\\6&9\end{pmatrix}=A$.
+> - *Le piège.* Oublier $P^{-1}$, ou les parenthèses autour d'un $\lambda$ négatif : $(-1)^n$.
+>
+> **2. Valeurs propres d'une application $T:V\to V$**
+> - *L'idée.* Même définition, $T(v)=\lambda v$, mais $v$ peut être un polynôme ou une matrice.
+> - *La recette.* Choisir une base simple, écrire $[T]$, trouver ses valeurs et vecteurs propres, retraduire dans $V$.
+> - *Mini-exemple.* $T(a+bt)=b+at$ : $[T]=\begin{pmatrix}0&1\\1&0\end{pmatrix}$, $\lambda=\pm1$. Vecteurs propres : $1+t$ pour $1$, et $1-t$ pour $-1$, car $T(1-t)=-1+t$.
+> - *Astuce puissances.* Décomposer $v$ en vecteurs propres : $T^k(c_1v_1+c_2v_2)=c_1\lambda_1^kv_1+c_2\lambda_2^kv_2$.
+>
+> **3. Pour les Vrai/Faux**
+> - $A$ et $B$ **semblables** : $A=PBP^{-1}$. Même polynôme caractéristique, donc mêmes valeurs propres, trace et déterminant.
+> - Inversible et diagonalisable sont deux questions sans rapport.
+
+---
+
 ### Exercice 1 — Tester une valeur propre ou un vecteur propre `[HW9 Ex 5]`
 - [ ]   a) $\lambda=4$ est-elle valeur propre de $A=\begin{pmatrix}3&0&-1\\2&3&1\\-3&4&5\end{pmatrix}$ ? Si oui, donner un vecteur propre.
   b) $(4,-3,1)^T$ est-il vecteur propre de $B=\begin{pmatrix}3&7&9\\-4&-5&1\\2&4&4\end{pmatrix}$ ?

@@ -12,6 +12,11 @@ tags: [epfl/ba1, epfl/mse-101, type/cours]
 
 # 4. Cristallographie et structures
 
+> [!example]+ En images
+> ![[mse101_structures_cristallines.png|900]]
+>
+> ![[mse101_gal_polymeres.png|900]]
+
 ## 1. Indices de Miller (cubique)
 **Direction** $[uvw]$ : composantes du vecteur, réduites aux plus petits entiers. Famille $\langle uvw\rangle$.
 **Plan** $(hkl)$ : intersections avec les axes ($p,q,r$) → inverses (∞ → 0) → entiers. Famille $\{hkl\}$. Le plan ne doit pas passer par l'origine. Indice négatif : barre au-dessus.

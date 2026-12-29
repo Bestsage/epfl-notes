@@ -12,6 +12,9 @@ tags: [epfl/ba1, epfl/mse-101, type/cours]
 
 # 10. Acides et bases
 
+> [!example]+ En images
+> ![[mse101_gal_acide_base.png|900]]
+
 ## 1. Brønsted-Lowry
 **Acide** = donneur de H⁺, **base** = accepteur. $AH+B\to A^-+BH^+$ ; couples conjugués AH/A⁻ et BH⁺/B. Possible hors de l'eau (HCl + NH₃). L'eau est **amphotère**.
 **Fort** : dissociation totale ; **faible** : équilibre.

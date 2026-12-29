@@ -38,6 +38,53 @@ tags:
 
 ---
 
+## Test de 5 min
+
+> [!question] Avant de commencer
+> Réponds de tête ou au brouillon, puis ouvre la réponse. **Juste** : tu passes. **Faux** : lis le rappel juste en dessous. Tout juste : va directement aux exercices.
+
+> [!abstract]- Le schéma de la théorie (il donne une partie des réponses : essaie d'abord sans)
+> ![[mse101_gal_pile.png|760]]
+>
+> ![[mse101_gal_corrosion.png|760]]
+
+**1.** Un oxydant gagne ou perd des électrons ? Et que se passe-t-il à l'anode ?
+
+> [!success]- Réponse 1
+> L'oxydant **gagne** des électrons (il est réduit). À l'anode a lieu l'**oxydation**.
+>
+> *Rappel.* Oxydation = perte d'électrons, réduction = gain. Anode/oxydation (voyelles), cathode/réduction (consonnes).
+
+**2.** Degré d'oxydation du soufre dans $H_2SO_4$ ?
+
+> [!success]- Réponse 2
+> $2\cdot(+1)+x+4\cdot(-2)=0$, donc $x=\mathbf{+VI}$.
+>
+> *Rappel.* En général H vaut $+$I et O vaut $-$II. La somme est égale à la charge totale ; un corps simple vaut 0.
+
+**3.** $E^0(Cu^{2+}/Cu)=+0.34$ V et $E^0(Zn^{2+}/Zn)=-0.76$ V. Réaction spontanée et f.e.m. standard ?
+
+> [!success]- Réponse 3
+> $Zn+Cu^{2+}\to Zn^{2+}+Cu$, $\Delta E^0=0.34-(-0.76)=\mathbf{1.10\ V}$.
+>
+> *Rappel.* Le couple au plus grand $E^0$ prend les électrons (cathode). $\Delta E^0=E^0_{cath}-E^0_{an}$, positif si c'est spontané.
+
+**4.** Quand la pile débite, $Q$ augmente. Que devient la f.e.m. ?
+
+> [!success]- Réponse 4
+> Elle **baisse**, jusqu'à 0 quand $Q=K$.
+>
+> *Rappel.* Nernst : $\Delta E=\Delta E^0-\frac{RT}{nF}\ln Q$, avec $n$ le nombre d'électrons échangés. Solides et solvant ne figurent pas dans $Q$.
+
+**5.** Un courant de 2 A pendant 10 min : combien de moles de $Cu$ déposées à partir de $Cu^{2+}$ ?
+
+> [!success]- Réponse 5
+> $q=1200$ C, soit $\frac{1200}{96485}=0.0124$ mol d'électrons, donc $\mathbf{6.2\cdot10^{-3}}$ mol de Cu.
+>
+> *Rappel.* Faraday : $n=\frac{It}{zF}$, temps en **secondes**, $z$ = électrons par ion.
+
+---
+
 ### Exercice 1 — Pile Fe / H⁺ et pH `[Examen 2023 Q5]`
 - [ ] Couples $Fe^{2+}/Fe$ ($E^0=-0.45$ V) et $H^+/H_2$. Compartiment 1 : $[Fe^{2+}]=10^{-3}$ M. Compartiment 2 : $H_2$ à 1 bar, électrode de Pt, acide faible. 25 °C.
   a) Réaction spontanée et équation. b) f.e.m. standard. c) Anode, cathode.

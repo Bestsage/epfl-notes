@@ -12,6 +12,11 @@ tags: [epfl/ba1, epfl/mse-101, type/cours]
 
 # 12. Diagrammes de phases
 
+> [!example]+ En images
+> ![[mse101_sc6_theorie_lecture.png|900]]
+>
+> ![[mse101_sc6_theorie_invariants.png|900]]
+
 ## 1. Définitions
 **Constituant** : espèce chimique (unaire, binaire, ternaire). **Phase** : même état et même structure (Fe CC et Fe CFC sont deux phases). **Solvant** : majoritaire ; **soluté** : le reste.
 $$X_A=\frac{N_A}{N_A+N_B}\qquad C_A=\frac{m_A}{m_A+m_B}$$

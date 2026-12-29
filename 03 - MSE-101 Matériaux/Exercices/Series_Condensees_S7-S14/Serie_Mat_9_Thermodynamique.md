@@ -38,6 +38,51 @@ tags:
 
 ---
 
+## Test de 5 min
+
+> [!question] Avant de commencer
+> Réponds de tête ou au brouillon, puis ouvre la réponse. **Juste** : tu passes. **Faux** : lis le rappel juste en dessous. Tout juste : va directement aux exercices.
+
+> [!abstract]- Le schéma de la théorie (il donne une partie des réponses : essaie d'abord sans)
+> ![[mse101_gal_thermo.png|760]]
+
+**1.** $\Delta_rH<0$ : la réaction dégage ou absorbe de la chaleur ?
+
+> [!success]- Réponse 1
+> Elle en **dégage** : exothermique.
+>
+> *Rappel.* $\Delta_rH^0=\sum\nu\Delta H_f^0(\text{produits})-\sum\nu\Delta H_f^0(\text{réactifs})$, avec les coefficients.
+
+**2.** Que valent $\Delta H_f^0$ et $S^0$ pour $O_2(g)$ ?
+
+> [!success]- Réponse 2
+> $\Delta H_f^0=0$, mais $S^0\neq0$.
+>
+> *Rappel.* $\Delta H_f^0$ est nul pour un corps simple dans son état standard. L'entropie, elle, n'est nulle qu'à 0 K pour un cristal parfait.
+
+**3.** $\Delta H=-100$ kJ/mol et $\Delta S=-200$ J/K/mol. Spontané à 300 K ? Jusqu'à quelle température ?
+
+> [!success]- Réponse 3
+> $\Delta G=-100+300\cdot0.200=\mathbf{-40\ kJ/mol}$ : oui. Limite : $T=\frac{100}{0.200}=\mathbf{500\ K}$.
+>
+> *Rappel.* $\Delta G=\Delta H-T\Delta S$, spontané si $\Delta G<0$. Mets $\Delta H$ et $\Delta S$ dans la même unité, et $T$ en kelvins.
+
+**4.** Expression de $K$ pour $C(s)+CO_2(g)\rightleftharpoons2CO(g)$ ?
+
+> [!success]- Réponse 4
+> $K=\frac{P_{CO}^2}{P_{CO_2}}$ (pressions rapportées à 1 bar) : le carbone solide n'apparaît pas.
+>
+> *Rappel.* Produits sur réactifs, coefficients en exposant. Solides et liquides purs ont une activité de 1. Lien avec $\Delta G$ : $\Delta_rG^0=-RT\ln K$.
+
+**5.** Si $Q>K$, dans quel sens évolue la réaction ?
+
+> [!success]- Réponse 5
+> Vers les **réactifs**.
+>
+> *Rappel.* $Q$ a la même formule que $K$, avec les valeurs du moment. Le système évolue toujours pour ramener $Q$ vers $K$.
+
+---
+
 ### Exercice 1 — Décomposition du calcaire `[Examen 2022 Q4]`
 - [ ] $CaCO_3(s)\rightleftharpoons CO_2(g)+CaO(s)$.
 

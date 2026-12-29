@@ -12,6 +12,11 @@ tags: [epfl/ba1, epfl/mse-101, type/cours]
 
 # 3. Liaisons et état cristallin
 
+> [!example]+ En images
+> ![[mse101_gal_liaisons.png|900]]
+>
+> ![[mse101_potentiel_interatomique.png|900]]
+
 ## 1. Lennard-Jones
 $$E(r)=\varepsilon_0\left[\left(\frac{r_0}{r}\right)^{12}-2\left(\frac{r_0}{r}\right)^6\right]\qquad F_{int}=-\frac{dE}{dr}$$
 En $r_0$ : force nulle, $E=-\varepsilon_0$ (énergie de liaison). $r_0$ est une distance **entre centres**, pas le rayon atomique.

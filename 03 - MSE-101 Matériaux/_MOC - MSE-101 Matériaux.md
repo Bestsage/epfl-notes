@@ -30,6 +30,14 @@ tags:
 
 ---
 
+## Le cours en une image
+
+![[mse101_gal_vue_ensemble.png|900]]
+
+Toutes les autres illustrations : [[#Galerie illustrée]].
+
+---
+
 ## Architecture du Cours (Semaines 1 à 14)
 
 ```mermaid
@@ -105,11 +113,67 @@ flowchart TD
 | **10** | [[Serie_Mat_10_Thermique]] | Température d'interface, contraintes thermiques | 11 janv. |
 | **11** | [[Serie_Mat_11_Mecanique_Examen]] | Traction, rupture, Goodman, Miner façon examen | 19 janv. |
 
-### Visualisations (Python)
-- [[mse101_potentiel_interatomique.png|Potentiel interatomique U(r), force F(r) & dilatation thermique]]
-- [[mse101_structures_cristallines.png|Mailles cristallines métalliques (CC, CFC, HC) & sites interstitiels]]
-- [[mse101_courbe_traction_ecrouissage.png|Courbe de traction nominale vs vraie, écrouissage & classes de matériaux]]
-- [[mse101_rupture_fatigue_paris.png|Fatigue (courbe de Wöhler S–N) & loi de Paris]]
+### Galerie illustrée
+
+Clique sur un titre pour replier ou ouvrir un thème.
+
+> [!example]+ De l'atome au cristal
+> **Niveaux d'énergie et ordre de remplissage** · [[Ch01_Intro_Structure_Atome]], [[Ch02_Tableau_Periodique_Interactions]], [[Serie_Mat_1_Atomes_Reactions|module 1]]
+> ![[mse101_gal_atome.png|900]]
+>
+> **Les liaisons** · [[Ch03_Liaisons_Etat_Cristallin]], [[Serie_Mat_2_Liaisons|module 2]]
+> ![[mse101_gal_liaisons.png|900]]
+>
+> **Potentiel interatomique, force et dilatation** · [[Ch03_Liaisons_Etat_Cristallin]], [[Serie_Mat_2_Liaisons|module 2]]
+> ![[mse101_potentiel_interatomique.png|900]]
+>
+> **Mailles CC, CFC et HC** · [[Ch04_Cristallographie_Structures]], [[Serie_Mat_3_Cristaux|module 3]]
+> ![[mse101_structures_cristallines.png|900]]
+>
+> **Les polymères** · [[Ch04_Cristallographie_Structures]], [[Serie_Mat_4_Polymeres_Elasticite|module 4]]
+> ![[mse101_gal_polymeres.png|900]]
+
+> [!example]+ Mécanique
+> **Courbe de traction et classes de matériaux** · [[Ch05_Elasticite]], modules [[Serie_Mat_5_Plasticite_Durcissement|5]] et [[Serie_Mat_11_Mecanique_Examen|11]]
+> ![[mse101_courbe_traction_ecrouissage.png|900]]
+>
+> **Les 4 durcissements** · [[Ch06_Plasticite_Durete_Usure]], [[Serie_Mat_5_Plasticite_Durcissement|module 5]]
+> ![[mse101_gal_durcissements.png|900]]
+>
+> **Fissure, cycle, Goodman et Miner** · [[Ch07_Tenacite_Fatigue]], [[Ch08_Fatigue_Dimensionnement_Thermo]], [[Serie_Mat_11_Mecanique_Examen|module 11]]
+> ![[mse101_gal_rupture_fatigue.png|900]]
+>
+> **Courbe de Wöhler et loi de Paris** · [[Ch07_Tenacite_Fatigue]], [[Ch08_Fatigue_Dimensionnement_Thermo]]
+> ![[mse101_rupture_fatigue_paris.png|900]]
+
+> [!example]+ Réactions chimiques
+> **Enthalpie, enthalpie libre, équilibre, Le Châtelier** · [[Ch09_Thermodynamique_Equilibre]], [[Serie_Mat_9_Thermodynamique|module 9]]
+> ![[mse101_gal_thermo.png|900]]
+>
+> **Acide faible et tampon** · [[Ch10_Acides_Bases]], [[Serie_Mat_8_Acide_Base|module 8]]
+> ![[mse101_gal_acide_base.png|900]]
+>
+> **Pile et électrolyse** · [[Ch11_Redox_Electrochimie_Corrosion]], [[Serie_Mat_7_Piles_Redox|module 7]]
+> ![[mse101_gal_pile.png|900]]
+>
+> **Corrosion et protection** · [[Ch11_Redox_Electrochimie_Corrosion]], [[Serie_Mat_7_Piles_Redox|module 7]]
+> ![[mse101_gal_corrosion.png|900]]
+
+> [!example]+ Transformations et propriétés
+> **Lire un diagramme de phases** · [[Ch12_Diagrammes_Phases]], [[Serie_Mat_6_Diagrammes_Phases|module 6]]
+> ![[mse101_sc6_theorie_lecture.png|900]]
+>
+> **Les 4 invariants** · [[Ch12_Diagrammes_Phases]], [[Serie_Mat_6_Diagrammes_Phases|module 6]]
+> ![[mse101_sc6_theorie_invariants.png|900]]
+>
+> **Diffusion** · [[Ch13_Diffusion_Proprietes_Thermiques]]
+> ![[mse101_gal_diffusion.png|900]]
+>
+> **Température d'interface et contrainte thermique** · [[Ch13_Diffusion_Proprietes_Thermiques]], [[Serie_Mat_10_Thermique|module 10]]
+> ![[mse101_gal_thermique.png|900]]
+>
+> **Bandes d'énergie et hystérèse** · [[Ch14_Proprietes_Electriques_Magnetiques]]
+> ![[mse101_gal_elec_magn.png|900]]
 
 ---
 

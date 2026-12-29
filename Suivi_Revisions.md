@@ -25,7 +25,7 @@ Algèbre + physique ≥ **10.25**.
 
 | Branche | Fait | Ensuite |
 | :--- | :--- | :--- |
-| **Algèbre** | SC1 à SC4 | A22 en diagnostic, puis SC5 à SC8 |
+| **Algèbre** | SC1 à SC4, A22 tenté | Corriger les Vrai/Faux de A22, puis SC5 à SC8. QCM à partir du 7 janv. |
 | **Physique** | Module 1, module 2 Ex 1 à 5 | Module 2 Ex 6, puis modules 3 à 9 |
 | **Matériaux** | Module 1 | Module 2 Ex 1, puis modules 6 à 11 |
 
@@ -35,8 +35,15 @@ Algèbre + physique ≥ **10.25**.
 > 1. 1h30, puis une vraie pause. 3 ou 4 sessions par jour, la physique le matin.
 > 2. Commencer sans corrigé. Bloqué : l'indice après 5 min, mais **10 à 15 min en physique**.
 > 3. Première session du jour : 10 min pour reposer les équations d'un ancien raté.
-> 4. Colonne Résultat : **S** = seul, **I** = avec indice, **R** = raté. Et une ligne sur ce qui a bloqué.
-> 5. Chaque **R** revient 2 ou 3 jours plus tard, sur feuille blanche.
+> 4. Colonne Résultat : **S** = seul, **I** = avec indice, **R** = raté, **N** = pas encore vu. Et une ligne sur ce qui a bloqué.
+> 5. Chaque **R** revient 2 ou 3 jours plus tard, sur feuille blanche. Un **N** n'est pas un raté : il attend la théorie.
+
+> [!abstract] La théorie, selon la branche
+> - **Algèbre (SC5 à SC8)** : « À lire avant » en haut de la série, 25 min max, puis les exos dans la même session.
+> - **Matériaux (modules 2, 3 et 6 à 11)** : « Test de 5 min » en haut du module. Ne lire que les rappels des questions ratées.
+> - **Physique** : directement les exos.
+> - **Vrai/Faux d'algèbre** : dès maintenant, en réécrivant les définitions à la main. **QCM d'algèbre** : seulement après SC8.
+> - Si une session déborde, les exos « Rapide » sautent en premier.
 
 > [!warning] Si je prends du retard
 > - Couper dans cet ordre : collection de physique, STI 2022, module 9, module 8.
@@ -71,30 +78,31 @@ Algèbre + physique ≥ **10.25**.
 | Session | Branche | À faire | Résultat | Temps | Ce qui a bloqué |
 | :-: | :--- | :--- | :-: | :-: | :--- |
 | 1 | Physique | [[Serie_Phys_3_Energie_Stabilite\|Module 3]] : Ex 1 et 2 | x |  |  |
-| 2 | Physique | [[Serie_Phys_3_Energie_Stabilite\|Module 3]] : Ex 3, puis les ratés du module 2 |  |  |  |
-| 3 | Algèbre | [[A22_common_part_questions.pdf\|A22]] : QCM chronométré (diagnostic, ne pas viser le score) |  |  |  |
+| 2 | Physique | [[Serie_Phys_3_Energie_Stabilite\|Module 3]] : Ex 3, puis les ratés du module 2 | x |  |  |
+| 3 | Algèbre | [[A22_common_part_questions.pdf\|A22]] : QCM chronométré (diagnostic, ne pas viser le score) | x |  |  |
 
 ## Lundi 28 décembre
 
 | Session | Branche | À faire | Résultat | Temps | Ce qui a bloqué |
 | :-: | :--- | :--- | :-: | :-: | :--- |
-| 1 | Physique | [[Serie_Phys_4_Reperes_Tournants\|Module 4]] : Ex 1, 2 et 3 (rapides) |  |  |  |
-| 2 | Algèbre | [[A22_common_part_questions.pdf\|A22]] avec le [[A22_common_part_answers.pdf\|corrigé]] : corriger et lister les trous |  |  |  |
-| 3 | Matériaux | [[Serie_Mat_6_Diagrammes_Phases\|Module 6]] : diagrammes de phases |  |  |  |
+| 1 | Physique | [[Serie_Phys_4_Reperes_Tournants\|Module 4]] : Ex 1, 2 et 3 (rapides) | x |  |  |
+| 2 | Algèbre | [[A22_common_part_questions.pdf#page=6\|A22]] : corriger **seulement les Vrai/Faux** ([[Examen_A22#Vrai ou faux\|corrigé détaillé]]), définitions à la main. S'arrêter avant les QCM, tout en bas | x |  |  |
+| 3 | Matériaux | [[Serie_Mat_6_Diagrammes_Phases\|Module 6]] : test de 5 min, puis diagrammes de phases | x |  |  |
 
 ## Mardi 29 décembre
 
 | Session | Branche | À faire | Résultat | Temps | Ce qui a bloqué |
 | :-: | :--- | :--- | :-: | :-: | :--- |
 | 1 | Physique | [[Serie_Phys_4_Reperes_Tournants\|Module 4]] : Ex 4, Ex 5 (rapide), puis un raté |  |  |  |
-| 2 | Algèbre | [[Serie_Condensee_5_Bases_Changement_Rang\|SC5]] : Ex 1 à 4 (bases, coordonnées, changement de base) |  |  |  |
+| 2 | Algèbre | [[Serie_Condensee_5_Bases_Changement_Rang\|SC5]] : théorie partie 1, puis Ex 1 et 2 (bases, coordonnées) |  |  |  |
+| 3 | Algèbre | [[Serie_Condensee_5_Bases_Changement_Rang\|SC5]] : Ex 3 et 4 (polynômes, changement de base) |  |  |  |
 
 ## Mercredi 30 décembre
 
 | Session | Branche | À faire | Résultat | Temps | Ce qui a bloqué |
 | :-: | :--- | :--- | :-: | :-: | :--- |
 | 1 | Physique | [[Serie_Phys_5_Corps_Solide\|Module 5]] : Ex 1 et 2 (inertie, Steiner, roulement) |  |  |  |
-| 2 | Algèbre | [[Serie_Condensee_5_Bases_Changement_Rang\|SC5]] : Ex 5 à 8 (matrice de T, noyau, image, rang) |  |  |  |
+| 2 | Algèbre | [[Serie_Condensee_5_Bases_Changement_Rang\|SC5]] : théorie partie 2, puis Ex 5 à 8 (matrice de T, noyau, image, rang) |  |  |  |
 | 3 | Physique | [[Serie_Phys_5_Corps_Solide\|Module 5]] : Ex 3 (poulie à deux masses) |  |  |  |
 
 ## Jeudi 31 décembre (matin)
@@ -102,7 +110,7 @@ Algèbre + physique ≥ **10.25**.
 | Session | Branche | À faire | Résultat | Temps | Ce qui a bloqué |
 | :-: | :--- | :--- | :-: | :-: | :--- |
 | 1 | Physique | [[Serie_Phys_5_Corps_Solide\|Module 5]] : Ex 4 (rapide) et 5 |  |  |  |
-| 2 | Algèbre | [[Serie_Condensee_6_Valeurs_Propres_Diagonalisation\|SC6]] : Ex 1 à 3 (valeurs propres) |  |  |  |
+| 2 | Algèbre | [[Serie_Condensee_6_Valeurs_Propres_Diagonalisation\|SC6]] : théorie partie 1, puis Ex 1 à 3 (valeurs propres) |  |  |  |
 
 ## Vendredi 1er janvier : off
 
@@ -113,7 +121,7 @@ Rien. Ni session, ni « juste un petit truc ». Eau, soupe, canapé.
 | Session | Branche | À faire | Résultat | Temps | Ce qui a bloqué |
 | :-: | :--- | :--- | :-: | :-: | :--- |
 | 1 | Physique | [[Serie_Phys_6_Lagrange\|Module 6]] : la recette, Ex 1 et 2 (Lagrange) |  |  |  |
-| 2 | Algèbre | [[Serie_Condensee_6_Valeurs_Propres_Diagonalisation\|SC6]] : Ex 4 à 7 (diagonalisation) |  |  |  |
+| 2 | Algèbre | [[Serie_Condensee_6_Valeurs_Propres_Diagonalisation\|SC6]] : théorie partie 2, puis Ex 4 à 7 (diagonalisation) |  |  |  |
 | 3 | Physique | [[Serie_Phys_6_Lagrange\|Module 6]] : Ex 3 et 4 |  |  |  |
 | 4 | Matériaux | [[Serie_Mat_7_Piles_Redox\|Module 7]] : piles et redox |  |  |  |
 
@@ -123,22 +131,23 @@ Rien. Ni session, ni « juste un petit truc ». Eau, soupe, canapé.
 | :-: | :--- | :--- | :-: | :-: | :--- |
 | 1 | Physique | [[PG1_blanc_2021.pdf\|Blanc 2021]] : 1re moitié du chrono de 3 h |  |  |  |
 | 2 | Physique | [[PG1_blanc_2021.pdf\|Blanc 2021]] : 2e moitié |  |  |  |
-| 3 | Algèbre | [[Serie_Condensee_7_Orthogonalite_Moindres_Carres\|SC7]] : Ex 1 à 4 (projection, Gram-Schmidt, QR) |  |  |  |
+| 3 | Algèbre | [[Serie_Condensee_7_Orthogonalite_Moindres_Carres\|SC7]] : théorie partie 1, puis Ex 1 à 4 (projection, Gram-Schmidt, QR) |  |  |  |
 
 ## Lundi 4 janvier
 
 | Session | Branche | À faire | Résultat | Temps | Ce qui a bloqué |
 | :-: | :--- | :--- | :-: | :-: | :--- |
 | 1 | Physique | Corriger 2021 ([[PG1_blanc_2021_corrige.pdf\|corrigé 2021]], coquilles listées dans [[Annales_PG1\|Annales]]) |  |  |  |
-| 2 | Algèbre | [[Serie_Condensee_7_Orthogonalite_Moindres_Carres\|SC7]] : Ex 5 à 8 (moindres carrés, régression, preuves) |  |  |  |
+| 2 | Algèbre | [[Serie_Condensee_7_Orthogonalite_Moindres_Carres\|SC7]] : théorie partie 2, puis Ex 5 à 8 (moindres carrés, régression, preuves) |  |  |  |
 | 3 | Physique | [[Serie_Phys_7_Statique_Frottement\|Module 7]] : statique, frottement, et [[Serie_Phys_6_Lagrange\|Module 6]] Ex 5 |  |  |  |
+| 4 | Algèbre | [[Examen_A23#Vrai ou faux\|A23]] : Vrai/Faux, définitions à la main, corrigé détaillé sous chaque question. S'arrêter avant les QCM, tout en bas |  |  |  |
 
 ## Mardi 5 janvier
 
 | Session | Branche | À faire | Résultat | Temps | Ce qui a bloqué |
 | :-: | :--- | :--- | :-: | :-: | :--- |
 | 1 | Physique | [[Serie_Phys_8_Chocs_Gyroscopes\|Module 8]] : chocs et gyroscopes |  |  |  |
-| 2 | Algèbre | [[Serie_Condensee_8_Symetriques_SVD_Systemes_Diff\|SC8]] : Ex 1 à 5 (symétriques, SVD) |  |  |  |
+| 2 | Algèbre | [[Serie_Condensee_8_Symetriques_SVD_Systemes_Diff\|SC8]] : théorie partie 1, puis Ex 1 à 5 (symétriques, SVD) |  |  |  |
 | 3 | Matériaux | [[Serie_Mat_8_Acide_Base\|Module 8]] : acides et bases |  |  |  |
 
 ## Mercredi 6 janvier
@@ -148,7 +157,7 @@ Rien. Ni session, ni « juste un petit truc ». Eau, soupe, canapé.
 | Session | Branche | À faire | Résultat | Temps | Ce qui a bloqué |
 | :-: | :--- | :--- | :-: | :-: | :--- |
 | 1 | Physique | [[Serie_Phys_9_Kepler_Coriolis\|Module 9]] : Ex 1 et 2 (Kepler) |  |  |  |
-| 2 | Algèbre | [[Serie_Condensee_8_Symetriques_SVD_Systemes_Diff\|SC8]] : Ex 6 à 9 (systèmes différentiels) |  |  |  |
+| 2 | Algèbre | [[Serie_Condensee_8_Symetriques_SVD_Systemes_Diff\|SC8]] : théorie partie 2, puis Ex 6 à 9 (systèmes différentiels) |  |  |  |
 | 3 | Physique | [[Serie_Phys_9_Kepler_Coriolis\|Module 9]] : Ex 3 et 4 (Coriolis) |  |  |  |
 
 ## Jeudi 7 janvier
@@ -156,7 +165,7 @@ Rien. Ni session, ni « juste un petit truc ». Eau, soupe, canapé.
 | Session | Branche | À faire | Résultat | Temps | Ce qui a bloqué |
 | :-: | :--- | :--- | :-: | :-: | :--- |
 | 1 | Physique | Examen 2015, problèmes 2 et 3 ([[Annales_PG1\|Annales]]) |  |  |  |
-| 2 | Algèbre | [[A23_common_part_questions.pdf\|A23]] : QCM chronométré |  |  |  |
+| 2 | Algèbre | [[Examen_A22#QCM\|A22]] : QCM refait en entier, corrigé sous chaque question |  |  |  |
 | 3 | Physique | Reprendre les ratés des modules [[Serie_Phys_5_Corps_Solide\|5]] et [[Serie_Phys_6_Lagrange\|6]], ou rattraper le retard |  |  |  |
 
 ## Vendredi 8 janvier
@@ -165,7 +174,7 @@ Rien. Ni session, ni « juste un petit truc ». Eau, soupe, canapé.
 | :-: | :--- | :--- | :-: | :-: | :--- |
 | 1 | Physique | [[PG1_examen_STI_2022.pdf\|STI 2022]] : 1re moitié |  |  |  |
 | 2 | Physique | [[PG1_examen_STI_2022.pdf\|STI 2022]] : 2e moitié |  |  |  |
-| 3 | Algèbre | [[A23_common_part_questions.pdf\|A23]] : Vrai/Faux et preuves, puis [[A23_common_part_answers.pdf\|corrigé]] |  |  |  |
+| 3 | Algèbre | [[Examen_A23#QCM\|A23]] : QCM chronométré, corrigé sous chaque question |  |  |  |
 | 4 | Matériaux | [[Serie_Mat_9_Thermodynamique\|Module 9]] : thermodynamique |  |  |  |
 
 ## Samedi 9 janvier
@@ -173,7 +182,7 @@ Rien. Ni session, ni « juste un petit truc ». Eau, soupe, canapé.
 | Session | Branche | À faire | Résultat | Temps | Ce qui a bloqué |
 | :-: | :--- | :--- | :-: | :-: | :--- |
 | 1 | Physique | Examen 2015, problèmes 1, 4 (rapide) et 5 ([[Annales_PG1\|Annales]]) |  |  |  |
-| 2 | Algèbre | Refaire les ratés de A22 et A23 sur feuille blanche |  |  |  |
+| 2 | Algèbre | [[Examen_A23#Questions ouvertes\|A23]] : preuves, puis les ratés de A22 et A23 sur feuille blanche |  |  |  |
 | 3 | Physique | Refaire les ratés des modules 5 et 6 |  |  |  |
 
 ## Dimanche 10 janvier
@@ -192,7 +201,7 @@ Rien. Ni session, ni « juste un petit truc ». Eau, soupe, canapé.
 | :-: | :--- | :--- | :-: | :-: | :--- |
 | 1 | Physique | Corriger 2019 (envoyer les solutions à Claude) |  |  |  |
 | 2 | Physique | Point faible n° 1 révélé par 2019 |  |  |  |
-| 3 | Algèbre | [[A24_common_part_questions.pdf\|A24]] : QCM chronométré |  |  |  |
+| 3 | Algèbre | [[Examen_A24#QCM\|A24]] : QCM chronométré |  |  |  |
 | 4 | Matériaux | [[Serie_Mat_10_Thermique\|Module 10]] : thermique |  |  |  |
 
 ## Mardi 12 janvier
@@ -200,7 +209,7 @@ Rien. Ni session, ni « juste un petit truc ». Eau, soupe, canapé.
 | Session | Branche | À faire | Résultat | Temps | Ce qui a bloqué |
 | :-: | :--- | :--- | :-: | :-: | :--- |
 | 1 | Physique | Collection : 2 problèmes ciblés ([[Annales_PG1\|Annales]]) |  |  |  |
-| 2 | Algèbre | [[A24_common_part_questions.pdf\|A24]] : Vrai/Faux et preuves, puis [[A24_common_part_answers.pdf\|corrigé]] |  |  |  |
+| 2 | Algèbre | [[Examen_A24#Vrai ou faux\|A24]] : Vrai/Faux et preuves, corrigé détaillé sous chaque question |  |  |  |
 | 3 | Physique | Collection : 2 autres problèmes ciblés |  |  |  |
 
 ## Mercredi 13 janvier
@@ -227,7 +236,7 @@ Après l'examen : repos. On ne refait pas le sujet dans sa tête.
 | Session | Branche | À faire | Résultat | Temps | Ce qui a bloqué |
 | :-: | :--- | :--- | :-: | :-: | :--- |
 | 1 | Algèbre | [[A25_common_part_questions.pdf\|A25]] : chronométré, sans document |  |  |  |
-| 2 | Algèbre | [[A25_common_part_answers.pdf\|Corriger A25]] et refaire ce qui a raté |  |  |  |
+| 2 | Algèbre | [[Examen_A25\|Corriger A25]] et refaire ce qui a raté |  |  |  |
 | 3 | Algèbre | [[Serie_Condensee_8_Symetriques_SVD_Systemes_Diff\|SC8]] : Ex 2 à 4 (SVD), feuille blanche |  |  |  |
 
 ## Dimanche 17 janvier : stop à 17h

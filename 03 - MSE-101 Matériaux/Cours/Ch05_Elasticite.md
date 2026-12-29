@@ -12,6 +12,9 @@ tags: [epfl/ba1, epfl/mse-101, type/cours]
 
 # 5. Élasticité
 
+> [!example]+ En images
+> ![[mse101_courbe_traction_ecrouissage.png|900]]
+
 ## 1. Contraintes et déformations
 $$\sigma_{xx}=\frac{F_x}{S_x}\ \text{[Pa]}\qquad\sigma_{xy}=\frac{F_x}{S_y}\qquad\varepsilon_{xx}=\frac{\Delta L_x}{L_{0x}}\qquad\varepsilon_{xy}=\frac\gamma2=\frac12\frac{\Delta L_x}{L_{0y}}$$
 

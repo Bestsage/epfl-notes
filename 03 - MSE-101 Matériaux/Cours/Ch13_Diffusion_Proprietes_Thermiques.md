@@ -12,6 +12,11 @@ tags: [epfl/ba1, epfl/mse-101, type/cours]
 
 # 13. Diffusion et propriétés thermiques
 
+> [!example]+ En images
+> ![[mse101_gal_diffusion.png|900]]
+>
+> ![[mse101_gal_thermique.png|900]]
+
 ## 1. Diffusion atomique
 Sauts aléatoires activés par $T$ : $\langle(r-r_0)^2\rangle\propto Dt$, $D$ [m²/s].
 $$D(T)=D_0\,e^{-Q/RT}\quad\text{(complément, pas dans le texte des slides)}$$

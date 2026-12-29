@@ -19,7 +19,7 @@ tags:
 # MATH-111 — Algèbre Linéaire (Dr. Aline Zanardini)
 
 > [!important] Où j'en suis
-> **SC1 à SC4 faites.** Ensuite : A22 en diagnostic, puis SC5 → SC8 jusqu'au 6 janvier, puis A23, A24 et A25 chronométrés. Détail : [[Suivi_Revisions|Suivi]] · [[Avancement|Tableau de bord]].
+> **SC1 à SC4 faites.** Ensuite : Vrai/Faux de A22, puis SC5 → SC8 (théorie en haut de chaque série) jusqu'au 6 janvier, puis les QCM de A22, A23, A24 et A25. Détail : [[Suivi_Revisions|Suivi]] · [[Avancement|Tableau de bord]].
 
 > [!info] Format d'examen EPFL (MATH-111)
 > Les examens combinent généralement :
@@ -68,6 +68,7 @@ flowchart TD
 ### Examen (lundi 18 janvier 2027, 9h15, sans aucun document)
 - [[A_Connaitre_Examen_annote|À connaître par cœur (à annoter)]]
 - [[Midterm_Blanc_A26|Midterm blanc 2026]] (corrigé masqué)
+- Examens transcrits, Vrai/Faux corrigés propriété par propriété : [[Examen_A22|2022]] · [[Examen_A23|2023]] · [[Examen_A24|2024]] · [[Examen_A25|2025]]
 - [[Index_Examens_Documents|Anciens examens 2022–2025, séries 1–13, PDF du cours]]
 
 ### Anciennes synthèses

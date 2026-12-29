@@ -37,6 +37,34 @@ tags:
 
 ---
 
+## Test de 5 min
+
+> [!question] Avant de commencer
+> Réponds de tête ou au brouillon, puis ouvre la réponse. **Juste** : tu passes. **Faux** : lis le rappel juste en dessous. Tout juste : va directement aux exercices.
+
+**1.** Combien d'atomes par maille en CC et en CFC, et où se touchent-ils ?
+
+> [!success]- Réponse 1
+> CC : **2**, contact sur la grande diagonale ($4r=a\sqrt3$). CFC : **4**, contact sur la diagonale d'une face ($4r=a\sqrt2$).
+>
+> *Rappel.* Un atome au sommet compte pour $\frac18$, sur une face pour $\frac12$, au centre pour 1.
+
+**2.** Un plan coupe les axes en $\frac12$, $1$ et $\infty$. Indices de Miller ?
+
+> [!success]- Réponse 2
+> Inverses : $2,1,0$, donc $\mathbf{(210)}$.
+>
+> *Rappel.* Intersections, puis inverses, puis entiers. Crochets $[uvw]$ : direction. Parenthèses $(hkl)$ : plan.
+
+**3.** Un pic de diffraction est lu à 40° sur l'axe $2\theta$. Quel angle mettre dans la loi de Bragg ?
+
+> [!success]- Réponse 3
+> $\theta=\mathbf{20°}$.
+>
+> *Rappel.* $\lambda=2d\sin\theta$ et, en cubique, $d_{hkl}=\frac{a}{\sqrt{h^2+k^2+l^2}}$.
+
+---
+
 ### Exercice 1 — Réseaux 2D/3D, Motifs & Défauts ponctuels `[Série 4 Ex 2]`
 - [ ] a) Sur le cristal bidimensionnel ci-dessous, identifier le **motif**, dessiner une **maille élémentaire** et déterminer le type de réseau de Bravais 2D (carré, rectangulaire ou hexagonal).
 - [ ] b) Ce réseau 2D contient **trois défauts ponctuels** fondamentaux : les localiser et nommer chacun d'eux.

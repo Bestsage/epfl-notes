@@ -12,6 +12,9 @@ tags: [epfl/ba1, epfl/mse-101, type/cours]
 
 # 6. Plasticité, dureté, usure
 
+> [!example]+ En images
+> ![[mse101_gal_durcissements.png|900]]
+
 ## 1. Dislocations
 La limite élastique réelle est bien inférieure à la théorique à cause des **dislocations** (défauts linéaires) : faire glisser un pli de tapis demande moins de force que tout le tapis. La déformation se fait par **cisaillement**.
 

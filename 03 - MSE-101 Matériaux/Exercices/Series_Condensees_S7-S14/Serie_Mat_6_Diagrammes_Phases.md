@@ -40,6 +40,54 @@ tags:
 
 ---
 
+## Test de 5 min
+
+> [!question] Avant de commencer
+> Réponds de tête ou au brouillon, puis ouvre la réponse. **Juste** : tu passes. **Faux** : lis le rappel juste en dessous. Tout juste : va directement aux exercices.
+
+> [!abstract]- Le schéma de la théorie (il donne une partie des réponses : essaie d'abord sans)
+> ![[mse101_sc6_theorie_lecture.png|760]]
+>
+> - **À gauche.** Au-dessus du liquidus, tout est liquide ; sous le solidus, tout est solide. Entre les deux, on trace l'horizontale à la température $T$ : elle touche le solidus en $x_S$ (composition du solide) et le liquidus en $x_L$ (composition du liquide).
+> - **À droite.** Pour savoir ce que contient une zone blanche, regarde les deux zones colorées qu'on touche en partant à l'horizontale, à gauche et à droite.
+
+**1.** Sur un diagramme binaire, que veulent dire *liquidus* et *solidus* ?
+
+> [!success]- Réponse 1
+> Au-dessus du liquidus : tout est liquide. En dessous du solidus : tout est solide. Entre les deux : liquide + solide.
+>
+> *Rappel.* Un corps pur fond à une seule température ; un alliage fond en général sur un intervalle, d'où les deux courbes.
+
+**2.** Tu es dans une zone à deux phases, à une température donnée. Comment trouver la composition de chaque phase ?
+
+> [!success]- Réponse 2
+> On trace l'horizontale à cette température : ses deux extrémités, sur les bords de la zone, donnent les deux compositions.
+>
+> *Rappel.* La composition globale $x_0$ ne donne pas la composition des phases. Elle sert seulement à calculer leurs proportions.
+
+**3.** Alliage $x_0=0.30$, avec un solide à $x_S=0.20$ et un liquide à $x_L=0.60$. Fraction de liquide ?
+
+> [!success]- Réponse 3
+> $f_{liq}=\frac{0.30-0.20}{0.60-0.20}=\mathbf{25\ \%}$.
+>
+> *Rappel.* Règle des leviers : le bras **opposé** divisé par la longueur totale. Contrôle : $x_0$ est proche du solide, donc il y a surtout du solide.
+
+**4.** Alliage à 50 at% de B, avec $M_A=50$ et $M_B=150$ g/mol. Pourcentage en poids de B ?
+
+> [!success]- Réponse 4
+> $\frac{0.5\cdot150}{0.5\cdot150+0.5\cdot50}=\mathbf{75\ \%pds}$.
+>
+> *Rappel.* Imagine une mole d'alliage : convertis chaque part en grammes, puis divise par la masse totale.
+
+**5.** À quoi reconnaît-on un invariant sur le dessin, et combien de phases y coexistent ?
+
+> [!success]- Réponse 5
+> Une ligne **horizontale**, où **3 phases** coexistent.
+>
+> *Rappel.* À pression fixée, $V=1+N_C-N_P$. Avec 2 constituants et 3 phases, $V=0$ : température et compositions sont imposées.
+
+---
+
 ### Exercice 1 — Nommer un invariant en 5 secondes `[Méthode]`
 - [ ] Pour chaque transformation **au refroidissement**, donner le nom : a) $L\to\alpha+\beta$, b) $\gamma\to\alpha+\beta$, c) $L+\alpha\to\beta$, d) $\alpha+\beta\to\gamma$.
 
@@ -52,6 +100,8 @@ tags:
 > Sur le dessin : au-dessus de la ligne horizontale, un « V » qui pointe **vers le bas** sur la ligne = eutec-. Une phase qui **s'arrête** sous la ligne (pointe vers le haut) = péritec-.
 
 > [!abstract]- Théorie brute (Rappel de cours) — Lecture d'un diagramme binaire
+> ![[mse101_sc6_theorie_invariants.png|760]]
+>
 > - Variance à pression fixée : $V=1+N_C-N_P$. Invariant : 3 phases, $V=0$.
 > - Leviers en composition $x$ : $f_{sol}=\dfrac{x_L-x_0}{x_L-x_S}$, $f_{liq}=\dfrac{x_0-x_S}{x_L-x_S}$ : le bras **opposé** sur la longueur totale.
 > - Conversion : $C_B=\dfrac{x_BM_B}{x_BM_B+(1-x_B)M_A}$ et $x_B=\dfrac{C_B/M_B}{C_B/M_B+(1-C_B)/M_A}$.

@@ -33,6 +33,37 @@ tags:
 
 ---
 
+## Test de 5 min
+
+> [!question] Avant de commencer
+> Réponds de tête ou au brouillon, puis ouvre la réponse. **Juste** : tu passes. **Faux** : lis le rappel juste en dessous. Tout juste : va directement aux exercices.
+
+> [!abstract]- Le schéma de la théorie (il donne une partie des réponses : essaie d'abord sans)
+> ![[mse101_gal_liaisons.png|760]]
+
+**1.** Sur la courbe $E(r)$, où se trouve la distance d'équilibre $r_0$ ?
+
+> [!success]- Réponse 1
+> Au **minimum** de l'énergie, au fond du puits.
+>
+> *Rappel.* Trop près, les atomes se repoussent ; trop loin, ils s'attirent. Au minimum, la force est nulle.
+
+**2.** Comment passe-t-on de l'énergie à la force entre atomes ?
+
+> [!success]- Réponse 2
+> $F=-\frac{dE}{dr}$.
+>
+> *Rappel.* La force pousse vers les énergies plus basses. Pour maintenir les atomes en place, il faut exercer l'opposé, $+\frac{dE}{dr}$.
+
+**3.** Un puits de potentiel plus profond : quel effet sur la température de fusion ?
+
+> [!success]- Réponse 3
+> Elle est **plus haute** : il faut plus d'énergie pour casser les liaisons.
+>
+> *Rappel.* Profondeur : énergie de liaison. Courbure au fond : rigidité $E$. Asymétrie : dilatation thermique.
+
+---
+
 ### Exercice 1 — Polarité des liaisons, Hybridation du Carbone ($sp^3, sp^2, sp$) & Diamant vs Graphite `[Série 3 Ex 2]`
 - [ ] a) Qualifier la nature et la polarité des liaisons dans chacun des systèmes suivants : **$\text{HBr}$**, **$\text{Al}$**, **$\text{KF}$**, la liaison $\text{C}-\text{C}$ dans le propane **$\text{CH}_3\text{CH}_2\text{CH}_3$**, **$\text{BaCl}_2$**, **$\text{CO}$**, **$\text{O}_2$**, et l'ion **$\text{Cl}^-_{(aq)}$** dissous dans l'eau. *(Électronégativités : $\text{K }0.8$, $\text{Ba }0.9$, $\text{H }2.1$, $\text{C }2.5$, $\text{Br }2.8$, $\text{Cl }3.0$, $\text{O }3.5$, $\text{F }4.0$.)*
 - [ ] b) Déterminer le type d'hybridation ($sp^3$, $sp^2$ ou $sp$) des atomes de carbone dans : l'**éthylène** ($\text{C}_2\text{H}_4$), le **méthane** ($\text{CH}_4$), le **benzène** ($\text{C}_6\text{H}_6$) et l'**acétylène** ($\text{C}_2\text{H}_2$).

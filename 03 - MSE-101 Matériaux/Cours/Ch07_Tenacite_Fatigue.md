@@ -12,6 +12,11 @@ tags: [epfl/ba1, epfl/mse-101, type/cours]
 
 # 7. Ténacité et fatigue
 
+> [!example]+ En images
+> ![[mse101_gal_rupture_fatigue.png|900]]
+>
+> ![[mse101_rupture_fatigue_paris.png|900]]
+
 ## 1. Concentration de contrainte
 Entaille arrondie (rayon $\rho_{sc}$) : $\sigma_{max}=K_{sc}\sigma_0$ avec $K_{sc}=1+\alpha\sqrt{l/\rho_{sc}}$ (sans unité).
 Fissure pointue : $\sigma(x)$ diverge en $1/\sqrt x$ ; **facteur d'intensité** $K_1=\sigma_0\sqrt{\pi l}$ [Pa·m^½].

@@ -42,6 +42,52 @@ tags:
 
 ---
 
+## À lire avant
+
+> [!tip] Mode d'emploi
+> Lis seulement la partie du jour (25 min max) et refais chaque mini-exemple à la main. Ensuite : premier exercice avec cette page ouverte, les suivants sans.
+
+> [!abstract]+ Partie 1 — Matrices symétriques et SVD (avant Ex 1 à 5)
+> **1. Diagonalisation orthogonale**
+> - *L'idée.* Une matrice symétrique ($A=A^T$) est le cas idéal : toujours diagonalisable, valeurs propres réelles, et on peut choisir des vecteurs propres orthonormés. Alors $P^{-1}=P^T$ et $A=PDP^T$.
+> - *La recette.* Valeurs propres, base de chaque $E_\lambda$, Gram-Schmidt **dans** chaque $E_\lambda$ de dimension $\ge2$, normaliser, ranger dans $P$.
+> - *Mini-exemple.* $A=\begin{pmatrix}3&1\\1&3\end{pmatrix}$ : $\lambda=4$ avec $(1,1)^T$, $\lambda=2$ avec $(1,-1)^T$. $P=\frac1{\sqrt2}\begin{pmatrix}1&1\\1&-1\end{pmatrix}$, $D=\begin{pmatrix}4&0\\0&2\end{pmatrix}$.
+> - *Décomposition spectrale.* La même chose écrite en somme de projections : $A=\lambda_1u_1u_1^T+\lambda_2u_2u_2^T$. Ici $4\cdot\frac12\begin{pmatrix}1&1\\1&1\end{pmatrix}+2\cdot\frac12\begin{pmatrix}1&-1\\-1&1\end{pmatrix}=A$.
+> - *Le piège.* Oublier de normaliser : sans longueur 1, $P^{-1}\neq P^T$.
+>
+> **2. SVD : $A=U\Sigma V^T$**
+> - *L'idée.* Une diagonalisation qui marche pour **toute** matrice, même rectangulaire. On prend une base orthonormée au départ ($v_i$) et une autre à l'arrivée ($u_i$), choisies pour que $Av_i=\sigma_iu_i$.
+> - *La recette.*
+>   1. Diagonaliser $A^TA$ (symétrique) : $\lambda_i$ en ordre **décroissant**, $v_i$ normés, d'où $V$.
+>   2. $\sigma_i=\sqrt{\lambda_i}$, d'où $\Sigma$, de la même taille que $A$.
+>   3. $u_i=\frac1{\sigma_i}Av_i$ pour $\sigma_i\neq0$.
+>   4. S'il manque des colonnes à $U$, compléter en base orthonormée.
+> - *Mini-exemple.* $A=\begin{pmatrix}3&0\\4&5\end{pmatrix}$, $A^TA=\begin{pmatrix}25&20\\20&25\end{pmatrix}$ : $\lambda=45$ et $5$.
+>   $\sigma_1=3\sqrt5$, $v_1=\frac1{\sqrt2}(1,1)^T$, $u_1=\frac1{\sqrt{10}}(1,3)^T$.
+>   $\sigma_2=\sqrt5$, $v_2=\frac1{\sqrt2}(1,-1)^T$, $u_2=\frac1{\sqrt{10}}(3,-1)^T$.
+>   Test : $\sigma_1\sigma_2=15=|\det A|$.
+> - *Le piège.* Écrire $V$ au lieu de $V^T$, et confondre valeurs singulières (ici $3\sqrt5,\sqrt5$) et valeurs propres (ici $3,5$).
+
+> [!abstract]- Partie 2 — Systèmes différentiels (avant Ex 6 à 9)
+> **1. $x'=Ax$**
+> - *L'idée.* Pour une seule équation, $x'=ax$ donne $x=ce^{at}$. Pour un système, les vecteurs propres séparent le problème : le long de $v_i$, la solution est simplement $e^{\lambda_it}v_i$.
+> - *La recette.* Valeurs et vecteurs propres, puis $x(t)=c_1e^{\lambda_1t}v_1+c_2e^{\lambda_2t}v_2$. Les $c_i$ se trouvent en posant $t=0$ : $c_1v_1+c_2v_2=x(0)$.
+> - *Mini-exemple.* $A=\begin{pmatrix}1&2\\3&2\end{pmatrix}$, $x(0)=(3,2)^T$. $\lambda=4$ avec $(2,3)^T$, $\lambda=-1$ avec $(1,-1)^T$. On trouve $c_1=c_2=1$ :
+>   $$x(t)=e^{4t}\begin{pmatrix}2\\3\end{pmatrix}+e^{-t}\begin{pmatrix}1\\-1\end{pmatrix}$$
+> - *Le piège.* Diagonaliser puis oublier la condition initiale, ou se tromper d'ordre entre $\lambda_i$ et $v_i$.
+>
+> **2. Que fait la solution près de l'origine ?**
+> - Tous les $\lambda<0$ : tout revient vers $0$, **attracteur**. Tous $>0$ : tout s'éloigne, **répulseur** (ou source). Signes opposés : **col** (ou point selle).
+> - *Dans l'exemple.* $4$ et $-1$ : col.
+>
+> **3. Équation d'ordre 2**
+> - *L'idée.* On pose $x=(y,y')^T$ et $y''+py'+qy=0$ devient un système avec $A=\begin{pmatrix}0&1\\-q&-p\end{pmatrix}$.
+> - *La recette rapide.* Résoudre $\lambda^2+p\lambda+q=0$. Racines réelles distinctes : $y=c_1e^{\lambda_1t}+c_2e^{\lambda_2t}$, puis utiliser $y(0)$ et $y'(0)$.
+> - *Mini-exemple.* $y''-3y'+2y=0$, $y(0)=1$, $y'(0)=3$ : $\lambda=1,2$, puis $c_1+c_2=1$ et $c_1+2c_2=3$, donc $y=-e^t+2e^{2t}$.
+> - *Le piège.* Une racine double : la matrice n'est pas diagonalisable et la recette ne donne qu'une solution (voir Ex 8 c).
+
+---
+
 ### Exercice 1 — Diagonalisation orthogonale 2×2 et décomposition spectrale `[HW12 Ex 2 et 4]`
 - [ ]   a) Diagonaliser orthogonalement $A=\begin{pmatrix}6&-2\\-2&9\end{pmatrix}$.
   b) $B=\begin{pmatrix}7&2\\2&4\end{pmatrix}$ : écrire $B=\lambda_1u_1u_1^T+\lambda_2u_2u_2^T$, puis calculer $Bx$ pour $x=(1,1)^T$ avec les projections de $x$.

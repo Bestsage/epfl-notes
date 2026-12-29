@@ -41,6 +41,56 @@ tags:
 
 ---
 
+## À lire avant
+
+> [!tip] Mode d'emploi
+> Lis seulement la partie du jour (25 min max) et refais chaque mini-exemple à la main. Ensuite : premier exercice avec cette page ouverte, les suivants sans.
+
+> [!abstract]+ Partie 1 — Bases et coordonnées (avant Ex 1 à 4)
+> **1. Base et dimension**
+> - *L'idée.* Une base est une famille qui permet de tout construire (génératrice) sans vecteur en trop (libre). Le nombre de vecteurs d'une base ne change jamais : c'est la **dimension**.
+> - *La recette pour une matrice $A$.* Échelonner. $\operatorname{Col}(A)$ : les colonnes pivots, prises dans $A$. $\operatorname{Nul}(A)$ : résoudre $Ax=0$, un vecteur par variable libre.
+> - *Mini-exemple.* $A=\begin{pmatrix}1&2&1\\2&4&3\end{pmatrix}\sim\begin{pmatrix}1&2&0\\0&0&1\end{pmatrix}$ : pivots en colonnes 1 et 3, $x_2$ libre.
+>   $\operatorname{Col}(A)$ a pour base $\begin{pmatrix}1\\2\end{pmatrix},\begin{pmatrix}1\\3\end{pmatrix}$ ; $\operatorname{Nul}(A)$ a pour base $\begin{pmatrix}-2\\1\\0\end{pmatrix}$.
+> - *Le piège.* Prendre les colonnes pivots dans la matrice échelonnée au lieu de $A$.
+>
+> **2. Coordonnées $[v]_{\mathcal B}$**
+> - *L'idée.* Les coordonnées sont les coefficients qu'il faut mettre devant les vecteurs de la base pour fabriquer $v$. Le vecteur ne change pas, c'est sa description qui change.
+> - *La recette.* De $[v]_{\mathcal B}$ vers $v$ : combinaison linéaire. De $v$ vers $[v]_{\mathcal B}$ : résoudre un système.
+> - *Mini-exemple.* $b_1=(1,1)^T$, $b_2=(1,-1)^T$, $v=(5,1)^T$ : $\alpha+\beta=5$ et $\alpha-\beta=1$, donc $[v]_{\mathcal B}=(3,2)^T$.
+> - *Polynômes et matrices.* Même chose, on lit les coefficients : dans $(1,t,t^2)$, $2-t+4t^2$ devient $(2,-1,4)^T$. Ensuite tout se fait dans $\mathbb R^n$.
+> - *Le piège.* L'ordre de la base compte, et $\dim\mathbb R[t]_{\le n}=n+1$ (pas $n$).
+>
+> **3. Changement de base $P_{\mathcal B\to\mathcal C}$**
+> - *L'idée.* Un traducteur : on lui donne les coordonnées dans $\mathcal B$, il rend celles dans $\mathcal C$.
+> - *La recette.* Écrire chaque $b_i$ dans la base $\mathcal C$ et mettre les résultats en colonnes : $P_{\mathcal B\to\mathcal C}=\big([b_1]_{\mathcal C}\cdots[b_n]_{\mathcal C}\big)$. L'autre sens est l'inverse.
+> - *Mini-exemple.* $c_1=(1,1)^T$, $c_2=(1,-1)^T$, $b_1=(3,1)^T=2c_1+c_2$, $b_2=(0,2)^T=c_1-c_2$ : $P_{\mathcal B\to\mathcal C}=\begin{pmatrix}2&1\\1&-1\end{pmatrix}$.
+>   Test : $v=b_1+b_2=(3,3)^T$ donne $P\begin{pmatrix}1\\1\end{pmatrix}=\begin{pmatrix}3\\0\end{pmatrix}$, et $3c_1=(3,3)^T$ : correct.
+> - *Le piège.* Inverser le sens. Relis la flèche : les **anciens** vecteurs, écrits dans la **nouvelle** base.
+
+> [!abstract]- Partie 2 — Matrice de T et rang (avant Ex 5 à 8)
+> **1. Matrice d'une application $[T]_{\mathcal B,\mathcal C}$**
+> - *L'idée.* Une application linéaire est entièrement connue dès qu'on sait où vont les vecteurs de la base. On range ces images en colonnes.
+> - *La recette.* Calculer $T(b_1),T(b_2),\dots$, écrire chaque résultat dans la base d'arrivée $\mathcal C$, mettre en colonnes.
+> - *Mini-exemple.* $T(p)=p'$ de $\mathbb R[t]_{\le2}$ vers $\mathbb R[t]_{\le1}$, bases $(1,t,t^2)$ et $(1,t)$. $T(1)=0$, $T(t)=1$, $T(t^2)=2t$ :
+>   $$[T]=\begin{pmatrix}0&1&0\\0&0&2\end{pmatrix}$$
+>   Test : $p=2-t+4t^2$ donne $[T](2,-1,4)^T=(-1,8)^T$, soit $-1+8t=p'$.
+> - *Le piège.* Oublier de convertir l'image dans la base d'arrivée.
+>
+> **2. Noyau et image**
+> - *L'idée.* $\operatorname{Ker}T$ : tout ce que $T$ écrase sur $0$. $\operatorname{Im}T$ : tout ce que $T$ peut atteindre.
+> - *La recette.* Image : garder une famille libre parmi les $T(b_i)$. Noyau : résoudre $T(v)=0$.
+> - *Mini-exemple.* Pour la dérivée : $\operatorname{Ker}T$ a pour base $(1)$ (les constantes), $\operatorname{Im}T=\mathbb R[t]_{\le1}$.
+> - *Le piège.* Avec la matrice, on obtient des coordonnées : il faut les retraduire en polynômes.
+>
+> **3. Théorème du rang**
+> - *L'idée.* Chaque dimension de départ est soit conservée (rang), soit écrasée (noyau) : $\operatorname{rang}(A)+\dim\operatorname{Nul}(A)=$ nombre de **colonnes**.
+> - *Mini-exemple.* $A$ de taille $4\times6$ et de rang 4 : $\dim\operatorname{Nul}(A)=2$, donc $x\mapsto Ax$ est surjective (4 pivots pour 4 lignes) mais pas injective.
+> - *À savoir aussi.* $\operatorname{rang}(A)=\operatorname{rang}(A^T)\le\min(\text{lignes},\text{colonnes})$.
+> - *Le piège.* Utiliser le nombre de lignes.
+
+---
+
 ### Exercice 1 — Bases de Nul(A) et Col(A) `[HW7 Ex 1, HW8 Ex 1]`
 - [ ] Soit $A=\begin{pmatrix}1&2&3&1\\1&2&3&0\\1&2&3&1\end{pmatrix}$ et $B=\begin{pmatrix}1&0&2&3\\1&1&1&0\\0&0&0&3\end{pmatrix}$.
   a) Donner une base de $\operatorname{Nul}(A)$ et une base de $\operatorname{Col}(A)$.

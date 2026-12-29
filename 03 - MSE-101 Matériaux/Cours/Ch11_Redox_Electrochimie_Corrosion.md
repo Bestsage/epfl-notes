@@ -12,6 +12,11 @@ tags: [epfl/ba1, epfl/mse-101, type/cours]
 
 # 11. Oxydoréduction, électrochimie, corrosion
 
+> [!example]+ En images
+> ![[mse101_gal_pile.png|900]]
+>
+> ![[mse101_gal_corrosion.png|900]]
+
 ## 1. Rédox
 **Oxydation** = perte d'e⁻ ; **réduction** = gain. L'oxydant est réduit, le réducteur est oxydé. Couple noté Ox/Réd (Zn²⁺/Zn).
 

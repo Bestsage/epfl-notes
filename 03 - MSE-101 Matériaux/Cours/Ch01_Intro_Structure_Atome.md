@@ -12,6 +12,9 @@ tags: [epfl/ba1, epfl/mse-101, type/cours]
 
 # 1. Introduction et structure de l'atome
 
+> [!example]+ En images
+> ![[mse101_gal_atome.png|900]]
+
 ## 1. Les matériaux
 | Classe | Liaisons | Propriétés |
 |---|---|---|

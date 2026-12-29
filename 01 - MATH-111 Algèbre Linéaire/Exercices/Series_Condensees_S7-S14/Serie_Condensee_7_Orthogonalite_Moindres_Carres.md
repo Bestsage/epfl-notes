@@ -41,6 +41,60 @@ tags:
 
 ---
 
+## À lire avant
+
+> [!tip] Mode d'emploi
+> Lis seulement la partie du jour (25 min max) et refais chaque mini-exemple à la main. Ensuite : premier exercice avec cette page ouverte, les suivants sans.
+
+> [!abstract]+ Partie 1 — Projection, Gram-Schmidt, QR (avant Ex 1 à 4)
+> **1. Orthogonalité**
+> - *L'idée.* $\langle u,v\rangle=u^Tv$ mesure à quel point deux vecteurs vont dans la même direction. S'il vaut $0$, ils sont perpendiculaires. Longueur : $\|v\|=\sqrt{\langle v,v\rangle}$.
+> - *Vocabulaire.* Base **orthogonale** : vecteurs perpendiculaires deux à deux. **Orthonormée** : en plus, tous de longueur 1. $W^\perp$ : tous les vecteurs perpendiculaires à $W$.
+>
+> **2. Projection sur $W$**
+> - *L'idée.* La projection de $y$ est son ombre sur $W$ : le point de $W$ le plus proche. Ce qui reste, $z=y-\operatorname{proj}_W(y)$, est perpendiculaire à $W$.
+> - *La recette (base orthogonale).* $\operatorname{proj}_W(y)=\frac{\langle y,u_1\rangle}{\langle u_1,u_1\rangle}u_1+\frac{\langle y,u_2\rangle}{\langle u_2,u_2\rangle}u_2+\dots$
+> - *Mini-exemple.* $u_1=(1,0,1)^T$, $u_2=(1,1,-1)^T$ (orthogonaux), $y=(2,3,2)^T$ :
+>   $\operatorname{proj}_W(y)=\frac42u_1+\frac33u_2=(3,1,1)^T$. Reste $z=(-1,2,1)^T$, distance $\|z\|=\sqrt6$.
+> - *Base non orthogonale.* La formule est fausse. On écrit $y-w\perp$ chaque vecteur de la base, et on résout le système.
+> - *Le piège.* Ne pas vérifier $\langle u_1,u_2\rangle=0$ avant d'utiliser la formule.
+>
+> **3. Gram-Schmidt**
+> - *L'idée.* Fabriquer une base orthogonale : à chaque nouveau vecteur, on enlève son ombre sur ceux qu'on a déjà.
+> - *La recette.* $v_1=x_1$, $v_2=x_2-\frac{\langle x_2,v_1\rangle}{\langle v_1,v_1\rangle}v_1$, etc. On normalise à la fin.
+> - *Mini-exemple.* $x_1=(1,1,0)^T$, $x_2=(2,0,1)^T$ : $v_2=x_2-\frac22v_1=(1,-1,1)^T$. Test : $\langle v_1,v_2\rangle=0$.
+> - *Le piège.* Projeter sur les $x_j$ au lieu des $v_j$ déjà calculés.
+>
+> **4. $A=QR$**
+> - *L'idée.* Gram-Schmidt rangé dans deux matrices : $Q$ contient la base orthonormée, $R$ retient les coefficients.
+> - *La recette.* Gram-Schmidt sur les colonnes de $A$, normaliser pour avoir $Q$, puis $R=Q^TA$ (triangulaire supérieure).
+> - *Mini-exemple.* Avec $x_1,x_2$ en colonnes : $q_1=\frac1{\sqrt2}(1,1,0)^T$, $q_2=\frac1{\sqrt3}(1,-1,1)^T$, $R=\begin{pmatrix}\sqrt2&\sqrt2\\0&\sqrt3\end{pmatrix}$.
+> - *Pour l'Ex 4 b.* « Aux moindres carrés » : trouver le $\hat x$ qui rend $A\hat x$ le plus proche possible de $b$. Avec QR, il suffit de résoudre $R\hat x=Q^Tb$. Le pourquoi est dans la partie 2.
+
+> [!abstract]- Partie 2 — Moindres carrés et régression (avant Ex 5 à 8)
+> **1. Moindres carrés**
+> - *L'idée.* $Ax=b$ n'a souvent pas de solution (trop d'équations). On cherche alors le $\hat x$ qui fait la plus petite erreur $\|b-A\hat x\|$. Le meilleur $A\hat x$ possible est la projection de $b$ sur $\operatorname{Col}(A)$.
+> - *D'où vient la formule.* L'erreur $b-A\hat x$ est perpendiculaire à toutes les colonnes de $A$ : $A^T(b-A\hat x)=0$, donc
+>   $$A^TA\hat x=A^Tb$$
+> - *La recette.* Calculer $A^TA$ et $A^Tb$, résoudre le petit système. Erreur : $\|b-A\hat x\|$.
+> - *À savoir.* Il y a toujours une solution. Elle est unique si et seulement si les colonnes de $A$ sont indépendantes.
+>
+> **2. Droite de régression $y=ax+b$**
+> - *L'idée.* Chaque point donne une équation $ax_i+b=y_i$. Trop d'équations pour deux inconnues : moindres carrés.
+> - *La recette.* Une ligne $\begin{pmatrix}x_i&1\end{pmatrix}$ par point, ce qui donne
+>   $$\begin{pmatrix}\sum x_i^2&\sum x_i\\\sum x_i&n\end{pmatrix}\begin{pmatrix}a\\b\end{pmatrix}=\begin{pmatrix}\sum x_iy_i\\\sum y_i\end{pmatrix}$$
+> - *Mini-exemple.* Points $(0,1),(1,1),(2,4)$ : $\begin{pmatrix}5&3\\3&3\end{pmatrix}\begin{pmatrix}a\\b\end{pmatrix}=\begin{pmatrix}9\\6\end{pmatrix}$, donc $a=\frac32$, $b=\frac12$.
+>   Test : la droite passe par le point moyen $(1,2)$.
+> - *Le piège.* L'ordre des colonnes. Le cours écrit parfois $\beta_0+\beta_1x$, avec la colonne de 1 en premier : les inconnues sont alors dans l'autre ordre.
+>
+> **3. Boîte à outils pour les preuves**
+> - $\|x\|^2=x^Tx$ et $(AB)^T=B^TA^T$.
+> - Matrice **orthogonale** : carrée, colonnes orthonormées, $Q^TQ=I$, donc $Q^{-1}=Q^T$.
+> - $\|v\|=0\iff v=0$.
+> - *Le piège.* Si $Q$ n'est pas carrée, $Q^TQ=I$ reste vrai mais $QQ^T\neq I$.
+
+---
+
 ### Exercice 1 — Projection sur une base orthogonale `[HW10 Ex 4]`
 - [ ] $u_1=(1,1,1)^T$, $u_2=(-1,1,0)^T$, $v=(3,0,3)^T$, $W=\operatorname{Span}\{u_1,u_2\}$.
   a) Vérifier $u_1\perp u_2$. b) Calculer $\operatorname{proj}_W(v)$. c) Écrire $v=z+\operatorname{proj}_W(v)$ avec $z\in W^\perp$.

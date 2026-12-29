@@ -37,6 +37,51 @@ tags:
 
 ---
 
+## Test de 5 min
+
+> [!question] Avant de commencer
+> Réponds de tête ou au brouillon, puis ouvre la réponse. **Juste** : tu passes. **Faux** : lis le rappel juste en dessous. Tout juste : va directement aux exercices.
+
+> [!abstract]- Le schéma de la théorie (il donne une partie des réponses : essaie d'abord sans)
+> ![[mse101_gal_thermique.png|760]]
+
+**1.** Un mur d'épaisseur $L$ et de conductivité $k$ a un écart de température $\Delta T$. Flux de chaleur par m² ?
+
+> [!success]- Réponse 1
+> $q=k\frac{\Delta T}{L}$ [W/m²], du chaud vers le froid.
+>
+> *Rappel.* C'est la loi de Fourier en régime stationnaire, quand les températures ne changent plus dans le temps.
+
+**2.** Quelle est la différence entre conductivité $k$ et diffusivité $a$ ?
+
+> [!success]- Réponse 2
+> $k$ : quelle quantité de chaleur passe. $a=\frac{k}{\rho c_p}$ : à quelle **vitesse** la température se propage.
+>
+> *Rappel.* En un temps $t$, le changement de température pénètre sur environ $L_c=\sqrt{at}$.
+
+**3.** À quoi sert l'effusivité $e=\sqrt{k\rho c_p}$ ?
+
+> [!success]- Réponse 3
+> À trouver la température d'interface de deux corps en contact : $T^*=\frac{e_1T_1+e_2T_2}{e_1+e_2}$.
+>
+> *Rappel.* C'est une moyenne pondérée : $T^*$ est plus proche de la température du corps à la plus grande effusivité.
+
+**4.** Une barre d'acier de 1 m chauffe de 100 K ($\alpha=11\cdot10^{-6}$ K⁻¹). Allongement ?
+
+> [!success]- Réponse 4
+> $\Delta L=\alpha L\Delta T=\mathbf{1.1\ mm}$.
+>
+> *Rappel.* La déformation thermique vaut $\varepsilon=\alpha\Delta T$. Si la barre est libre, il n'y a **aucune** contrainte.
+
+**5.** La même barre ($E=200$ GPa) est bloquée aux deux bouts et chauffe de 50 K. Contrainte ?
+
+> [!success]- Réponse 5
+> $\sigma=-E\alpha\Delta T=\mathbf{-110\ MPa}$ : compression.
+>
+> *Rappel.* Bloquée veut dire $\varepsilon_{totale}=0=\alpha\Delta T+\frac\sigma E$. La contrainte vient de la dilatation empêchée.
+
+---
+
 ### Exercice 1 — Pourquoi l'alu paraît froid `[Examen 2022 Q11]`
 - [ ] Main à 35 °C (assimilée à de l'eau), objet à 0 °C. $k$ [W/m/K] et $\rho c_p$ [J/m³/K] : plastique 0.22 et $1.7\cdot10^6$ ; alu 237 et $2.42\cdot10^6$ ; main 0.56 et $4.18\cdot10^6$.
   a) Dessiner le profil de température, les flux et les longueurs caractéristiques.

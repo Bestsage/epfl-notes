@@ -12,6 +12,9 @@ tags: [epfl/ba1, epfl/mse-101, type/cours]
 
 # 14. Propriétés électriques et magnétiques
 
+> [!example]+ En images
+> ![[mse101_gal_elec_magn.png|900]]
+
 ## 1. Charges et dipôles
 $\vec p=q\vec d$ ; $\vec m=\frac12q\,\vec r\wedge\vec v$ (+ spin). $\vec P=\frac1V\sum\vec p_i$, $\vec M=\frac1V\sum\vec m_i$.
 
