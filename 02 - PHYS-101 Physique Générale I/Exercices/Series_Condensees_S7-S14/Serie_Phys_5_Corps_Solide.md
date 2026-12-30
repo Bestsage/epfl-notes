@@ -45,7 +45,27 @@ tags:
 ### Exercice 1 — Inerties de base et pendule pesant `[Maison]`
 - [ ] Barre homogène de masse $M$, longueur $L$.
   a) Calculer $I_G$ par intégration, puis $I_O$ à une extrémité (Steiner).
-  b) La barre oscille autour de $O$. Trouver la pulsation des petites oscillations.
+  b) La barre est suspendue par son extrémité $O$ (pivot fixe, sans frottement) et peut tourner dans un plan vertical. On l'écarte d'un petit angle $\theta$ de la verticale et on la lâche. Trouver la pulsation des petites oscillations.
+
+  <div>
+  <svg viewBox="0 0 320 270" width="320" height="270" role="img" aria-label="Barre suspendue au pivot O, écartée d'un angle theta, poids Mg en G">
+  <line x1="110" y1="30" x2="110" y2="250" stroke="currentColor" stroke-dasharray="5 5" opacity="0.5"/>
+  <line x1="110" y1="30" x2="200" y2="218" stroke="#4a90d9" stroke-width="10" stroke-linecap="round"/>
+  <path d="M110 80 A50 50 0 0 0 131.6 75.1" fill="none" stroke="currentColor" stroke-width="1.5"/>
+  <line x1="155" y1="124" x2="155" y2="180" stroke="#d9534f" stroke-width="3"/>
+  <path d="M149 176 L161 176 L155 189 Z" fill="#d9534f"/>
+  <circle cx="110" cy="30" r="6" fill="currentColor"/>
+  <circle cx="155" cy="124" r="5" fill="currentColor"/>
+  <g fill="currentColor" font-size="14">
+  <text x="30" y="24">O (pivot)</text>
+  <text x="115" y="98">θ</text>
+  <text x="168" y="122">G (à L/2 de O)</text>
+  <text x="163" y="180">Mg</text>
+  <text x="210" y="232">bout libre</text>
+  </g>
+  </svg>
+  </div>
+
   c) On soude à l'autre bout un disque plein (masse $m$, rayon $R$, dans le plan d'oscillation, centre à la distance $L$ de $O$). Nouveau $I_O$ ?
 
 > [!tip]- Indice
