@@ -62,6 +62,14 @@ tags:
 > $I_\Delta=\int d^2\,dm$. Steiner : $I_A=I_G+Md^2$, **toujours depuis $G$**.
 > Disque / cylindre plein $\frac12MR^2$ ; anneau $MR^2$ ; sphère pleine $\frac25MR^2$ ; barre $\frac1{12}ML^2$ en $G$, $\frac13ML^2$ au bout.
 > Énergie : $T=\frac12Mv_G^2+\frac12I_G\omega^2$, ou $T=\frac12I_C\omega^2$ si $C$ est instantanément au repos.
+>
+> **Le cours complet** (idée, tenseur, Steiner, intégrales, pièges, test) :
+>
+> ![[Ch07_Corps_Solide#3. Inertie]]
+>
+> ![[Ch07_Corps_Solide#4. Steiner]]
+>
+> ![[Ch07_Corps_Solide#5. Corps continus]]
 
 ---
 

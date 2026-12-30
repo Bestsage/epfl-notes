@@ -1,7 +1,7 @@
 {
   "showRibbon": true,
   "baseFontSizeAction": true,
-  "theme": "moonstone",
+  "theme": "obsidian",
   "textFontFamily": "Intel One Mono",
   "interfaceFontFamily": "Intel One Mono",
   "monospaceFontFamily": "Intel One Mono"

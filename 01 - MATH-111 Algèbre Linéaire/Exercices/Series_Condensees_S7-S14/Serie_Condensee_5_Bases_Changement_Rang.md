@@ -51,7 +51,12 @@ tags:
 > - *L'idée.* Une base est une famille qui permet de tout construire (génératrice) sans vecteur en trop (libre). Le nombre de vecteurs d'une base ne change jamais : c'est la **dimension**.
 > - *La recette pour une matrice $A$.* Échelonner. $\operatorname{Col}(A)$ : les colonnes pivots, prises dans $A$. $\operatorname{Nul}(A)$ : résoudre $Ax=0$, un vecteur par variable libre.
 > - *Mini-exemple.* $A=\begin{pmatrix}1&2&1\\2&4&3\end{pmatrix}\sim\begin{pmatrix}1&2&0\\0&0&1\end{pmatrix}$ : pivots en colonnes 1 et 3, $x_2$ libre.
->   $\operatorname{Col}(A)$ a pour base $\begin{pmatrix}1\\2\end{pmatrix},\begin{pmatrix}1\\3\end{pmatrix}$ ; $\operatorname{Nul}(A)$ a pour base $\begin{pmatrix}-2\\1\\0\end{pmatrix}$.
+>   $\operatorname{Col}(A)$ a pour base $\begin{pmatrix}1\\2\end{pmatrix},\begin{pmatrix}1\\3\end{pmatrix}$.
+> - *D'où vient $\operatorname{Nul}(A)$.* On relit la forme échelonnée comme un système $Ax=0$ :
+>   $$\begin{cases}x_1+2x_2=0\\x_3=0\end{cases}\quad\Longrightarrow\quad\begin{cases}x_1=-2x_2\\x_2\text{ libre}\\x_3=0\end{cases}$$
+>   Toute solution s'écrit donc
+>   $$x=\begin{pmatrix}x_1\\x_2\\x_3\end{pmatrix}=\begin{pmatrix}-2x_2\\x_2\\0\end{pmatrix}=x_2\begin{pmatrix}-2\\1\\0\end{pmatrix}$$
+>   $\operatorname{Nul}(A)$ a pour base $\begin{pmatrix}-2\\1\\0\end{pmatrix}$.
 > - *Le piège.* Prendre les colonnes pivots dans la matrice échelonnée au lieu de $A$.
 >
 > **2. Coordonnées $[v]_{\mathcal B}$**

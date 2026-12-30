@@ -93,9 +93,9 @@ Algèbre + physique ≥ **10.25**.
 
 | Session | Branche | À faire | Résultat | Temps | Ce qui a bloqué |
 | :-: | :--- | :--- | :-: | :-: | :--- |
-| 1 | Physique | [[Serie_Phys_4_Reperes_Tournants\|Module 4]] : Ex 4, Ex 5 (rapide), puis un raté |  |  |  |
-| 2 | Algèbre | [[Serie_Condensee_5_Bases_Changement_Rang\|SC5]] : théorie partie 1, puis Ex 1 et 2 (bases, coordonnées) |  |  |  |
-| 3 | Algèbre | [[Serie_Condensee_5_Bases_Changement_Rang\|SC5]] : Ex 3 et 4 (polynômes, changement de base) |  |  |  |
+| 1 | Physique | [[Serie_Phys_4_Reperes_Tournants\|Module 4]] : Ex 4, Ex 5 (rapide), puis un raté | x |  |  |
+| 2 | Algèbre | [[Serie_Condensee_5_Bases_Changement_Rang\|SC5]] : théorie partie 1, puis Ex 1 et 2 (bases, coordonnées) | x |  |  |
+| 3 | Algèbre | [[Serie_Condensee_5_Bases_Changement_Rang\|SC5]] : Ex 3 et 4 (polynômes, changement de base) | x |  |  |
 
 ## Mercredi 30 décembre
 

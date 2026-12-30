@@ -237,14 +237,80 @@ tags:
 > ![[phys101_potentiel_stabilite_anneau.png]]
 
 > [!abstract]- Théorie brute (Rappel de cours) — Dynamique sur un cercle tournant, Potentiel effectif & Bifurcation
-> - **Cinématique sphérique sur une sphère / un anneau de rayon fixe $R$ tournant à $\dot{\varphi} = \omega = \text{cste}$** :
->   Attention à la convention de l'angle $\theta$ sur le schéma ! Que $\theta$ soit mesuré depuis le haut ($\hat{e}_z$) ou depuis le bas ($-\hat{e}_z$), vérifie toujours que $(\hat{e}_r, \hat{e}_\theta, \hat{e}_\varphi)$ est **direct** ($\hat{e}_r \wedge \hat{e}_\theta = \hat{e}_\varphi$) et projette l'axe de rotation $\vec{\omega}_{\text{anneau}}$ sur $(\hat{e}_r, \hat{e}_\theta)$ :
->   $$\vec{\omega}_{\text{rep}} = \omega(\cos\theta\,\hat{e}_r - \sin\theta\,\hat{e}_\theta) + \dot{\theta}\hat{e}_\varphi \implies \vec{a} = -R\big(\dot{\theta}^2 + \omega^2\sin^2\theta\big)\hat{e}_r + R\big(\ddot{\theta} - \omega^2\sin\theta\cos\theta\big)\hat{e}_\theta + 2R\omega\dot{\theta}\cos\theta\,\hat{e}_\varphi$$
-> - **Réaction d'un anneau lisse en 3D** : la bille étant libre uniquement selon la tangente $\hat{e}_\theta$ à l'anneau, la réaction normale au fil circulaire possède **deux** composantes : $\vec{N} = N_r\hat{e}_r + N_\varphi\hat{e}_\varphi$ ($N_\theta = 0$). La projection sur $\hat{e}_\theta$ élimine donc totalement $\vec{N}$ et fournit l'EDM.
-> - **Lien avec le potentiel effectif $V_{\text{eff}}(\theta)$ & étude des équilibres / bifurcations** :
->   L'EDM $mR^2\ddot{\theta} + mR\sin\theta(g - R\omega^2\cos\theta) = 0$ s'écrit $mR^2\ddot{\theta} = -\dfrac{dV_{\text{eff}}}{d\theta}$ avec le **potentiel effectif** (gravité + potentiel centrifuge $-\frac{1}{2}m\omega^2\rho^2$ où $\rho = R\sin\theta$) :
->   $$V_{\text{eff}}(\theta) = -mgR\cos\theta - \frac{1}{2}m\omega^2 R^2\sin^2\theta$$
->   - *Équilibres relatifs* ($\dot{\theta} = \ddot{\theta} = 0 \iff V'_{\text{eff}}(\theta_0) = 0$) : $\sin\theta_0 = 0$ ou $\cos\theta_0 = \dfrac{g}{R\omega^2}$ (qui n'admet de solution réelle que si $\left|\dfrac{g}{R\omega^2}\right| \le 1 \iff \omega \ge \omega_c = \sqrt{\dfrac{g}{R}}$).
->   - *Linéarisation & critère de stabilité d'une EDO $\ddot{u} + \kappa\,u = 0$ autour de $\theta_0$* ($u = \theta - \theta_0 \ll 1$) :
->     - Si **$\kappa > 0$** ($V''_{\text{eff}}(\theta_0) > 0$) : solutions bornées oscillantes en $\cos(\sqrt{\kappa}\,t), \sin(\sqrt{\kappa}\,t) \implies$ **équilibre STABLE** de pulsation $\omega_0 = \sqrt{\kappa}$.
->     - Si **$\kappa < 0$** ($V''_{\text{eff}}(\theta_0) < 0$) : solutions exponentielles divergentes en $e^{+\sqrt{-\kappa}\,t} \implies$ **équilibre INSTABLE**.
+> **Le fil de l'exo** : vitesse → accélération → forces → équation selon $\hat{e}_\theta$ → équilibres → stabilité.
+>
+> #### 1. Le repère et sa rotation
+> - $\hat{e}_r$ : de $O$ vers la bille. $\hat{e}_\theta$ : le long du fil, vers le haut. $\hat{e}_\varphi$ : perpendiculaire à l'anneau, vers toi.
+> - Vérifie toujours qu'il est **direct** : $\hat{e}_r \wedge \hat{e}_\theta = \hat{e}_\varphi$.
+> - Le repère suit la bille, donc il tourne de **deux** façons à la fois :
+>   $$\vec{\omega}_{\text{rep}} = \underbrace{\omega(\cos\theta\,\hat{e}_r - \sin\theta\,\hat{e}_\theta)}_{\text{l'anneau tourne autour de l'axe}} + \underbrace{\dot{\theta}\,\hat{e}_\varphi}_{\text{la bille glisse sur le fil}}$$
+> - La parenthèse $(\cos\theta\,\hat{e}_r - \sin\theta\,\hat{e}_\theta)$ est simplement le vecteur unitaire **vertical vers le bas**, projeté sur la base. Il pointe vers le bas parce que $\theta$ part du bas. Si l'anneau tourne dans l'autre sens, $\omega \to -\omega$ : seul le signe de $N_\varphi$ change, car partout ailleurs on a $\omega^2$.
+>
+> #### 2. La vitesse
+> $$\vec{v} = \underbrace{R\dot{\theta}\,\hat{e}_\theta}_{\text{le long du fil}} + \underbrace{R\omega\sin\theta\,\hat{e}_\varphi}_{\text{autour de l'axe}}$$
+> Le second terme est un mouvement circulaire de rayon $\rho = R\sin\theta$, la distance **à l'axe** (et non à $O$).
+>
+> #### 3. L'accélération, terme à terme
+> On dérive $\vec{v}$. Les vecteurs de base tournent aussi, donc on les dérive avec Poisson ($\dot{\hat{e}}_i = \vec{\omega}_{\text{rep}} \wedge \hat{e}_i$) :
+> $$\dot{\hat{e}}_\theta = -\dot{\theta}\,\hat{e}_r + \omega\cos\theta\,\hat{e}_\varphi, \qquad \dot{\hat{e}}_\varphi = -\omega\sin\theta\,\hat{e}_r - \omega\cos\theta\,\hat{e}_\theta$$
+> Chaque produit de $\vec{v}$ donne deux morceaux (le coefficient dérivé, puis le vecteur dérivé) :
+> $$\frac{d}{dt}\big(R\dot{\theta}\,\hat{e}_\theta\big) = R\ddot{\theta}\,\hat{e}_\theta + R\dot{\theta}\big(-\dot{\theta}\,\hat{e}_r + \omega\cos\theta\,\hat{e}_\varphi\big)$$
+> $$\frac{d}{dt}\big(R\omega\sin\theta\,\hat{e}_\varphi\big) = R\omega\dot{\theta}\cos\theta\,\hat{e}_\varphi + R\omega\sin\theta\big(-\omega\sin\theta\,\hat{e}_r - \omega\cos\theta\,\hat{e}_\theta\big)$$
+> On regroupe par vecteur de base :
+> $$\vec{a} = -R\big(\dot{\theta}^2 + \omega^2\sin^2\theta\big)\hat{e}_r + R\big(\ddot{\theta} - \omega^2\sin\theta\cos\theta\big)\hat{e}_\theta + 2R\omega\dot{\theta}\cos\theta\,\hat{e}_\varphi$$
+>
+> ![[phys101_sc4_ex5_acceleration.png|900]]
+>
+> | Terme | D'où il vient | Quand il s'annule |
+> | :--- | :--- | :--- |
+> | $-R\dot{\theta}^2\,\hat{e}_r$ | centripète du mouvement sur le fil, vers $O$ | bille immobile sur l'anneau |
+> | $-R\omega^2\sin^2\theta\,\hat{e}_r$ | centripète $\rho\omega^2$ vers l'axe, part selon $\hat{e}_r$ | $\theta = 0$ (bille sur l'axe) |
+> | $R\ddot{\theta}\,\hat{e}_\theta$ | la bille accélère le long du fil | $\dot{\theta}$ constant |
+> | $-R\omega^2\sin\theta\cos\theta\,\hat{e}_\theta$ | centripète $\rho\omega^2$ vers l'axe, part selon $\hat{e}_\theta$ | $\theta = 0$ ou $\frac{\pi}{2}$ |
+> | $2R\omega\dot{\theta}\cos\theta\,\hat{e}_\varphi$ | Coriolis : la bille change de cercle en tournant | bille immobile, ou $\theta = \frac{\pi}{2}$ |
+>
+> **Pourquoi le 2 de Coriolis ?** Regarde les deux dérivées ci-dessus : $R\omega\dot{\theta}\cos\theta\,\hat{e}_\varphi$ apparaît une fois dans chacune. Une fois car la direction de la vitesse tourne, une fois car $\rho$ change.
+>
+> #### 4. Les forces
+> ![[phys101_sc4_ex5_forces.png|900]]
+> - **Poids** : $\vec{P} = mg\cos\theta\,\hat{e}_r - mg\sin\theta\,\hat{e}_\theta$. Test : en $\theta = 0$, il reste $mg\,\hat{e}_r$, bien vers le bas.
+> - **Réaction** : un fil lisse ne peut pas pousser le long de lui-même, donc $N_\theta = 0$. Il peut pousser dans les deux autres directions : $\vec{N} = N_r\hat{e}_r + N_\varphi\hat{e}_\varphi$.
+>   - $N_r$ retient la bille sur le cercle.
+>   - $N_\varphi$ l'entraîne sur le côté : c'est lui qui fournit le terme de Coriolis.
+> - **Le réflexe** : projeter sur $\hat{e}_\theta$, la seule direction sans réaction inconnue. On obtient directement l'équation du mouvement :
+>   $$mR\ddot{\theta} = \underbrace{-mg\sin\theta}_{\text{gravité : ramène en bas}} + \underbrace{mR\omega^2\sin\theta\cos\theta}_{\text{effet centrifuge : fait monter}}$$
+>
+> > [!warning] Ne pas compter deux fois
+> > Dans le **laboratoire**, il n'y a pas de force centrifuge : le terme en $\omega^2$ est dans $m\vec{a}$. Il ne devient une « force » que si on le passe à droite, c'est-à-dire si on se place **dans l'anneau**. C'est l'un ou l'autre.
+>
+> #### 5. Les équilibres
+> On pose $\dot{\theta} = \ddot{\theta} = 0$ et on factorise, **sans diviser par $\sin\theta$** (sinon on perd $\theta_1 = 0$) :
+> $$\sin\theta_0\,(g - R\omega^2\cos\theta_0) = 0$$
+> - $\sin\theta_0 = 0$ : la bille est en bas, $\theta_1 = 0$ (le sommet $\theta = \pi$ aussi, mais il est toujours instable).
+> - $\cos\theta_2 = \dfrac{g}{R\omega^2}$ : possible seulement si ce rapport est $\le 1$, donc si $\omega \ge \omega_c = \sqrt{\dfrac{g}{R}}$. Plus on tourne vite, plus $\theta_2$ s'approche de $\frac{\pi}{2}$, sans jamais l'atteindre.
+>
+> #### 6. Stable ou instable ?
+> ![[phys101_sc4_ex5_stabilite.png|900]]
+> **Idée** : on écarte un peu la bille. Si elle est ramenée, c'est stable ; si elle est poussée plus loin, c'est instable.
+>
+> **Par le calcul** : on pose $\theta = \theta_0 + u$ avec $u \ll 1$ et on garde le premier ordre en $u$. On obtient $\ddot{u} + \kappa\,u = 0$ avec
+> $$\kappa = \frac{g}{R}\cos\theta_0 - \omega^2\cos 2\theta_0$$
+> - **$\kappa > 0$** : solutions en $\cos(\sqrt{\kappa}\,t)$ et $\sin(\sqrt{\kappa}\,t)$, la bille oscille. **STABLE**, de pulsation $\omega_0 = \sqrt{\kappa}$.
+> - **$\kappa < 0$** : solution en $e^{+\sqrt{-\kappa}\,t}$, la bille s'échappe. **INSTABLE**.
+>
+> | Équilibre | $\kappa$ | Conclusion |
+> | :--- | :--- | :--- |
+> | $\theta_1 = 0$ | $\dfrac{g}{R} - \omega^2$ | stable si $\omega < \omega_c$, instable si $\omega > \omega_c$ |
+> | $\theta_2$ | $\omega^2\sin^2\theta_2$ | stable dès qu'il existe hors de l'axe ($\omega > \omega_c$) |
+>
+> $\theta_1$ perd donc sa stabilité au moment exact où $\theta_2$ apparaît : c'est la **bifurcation**.
+>
+> #### 7. La même chose avec le potentiel effectif
+> Multiplie l'équation du mouvement par $R$ et écris-la $mR^2\ddot{\theta} = -\dfrac{dV_{\text{eff}}}{d\theta}$. En intégrant :
+> $$V_{\text{eff}}(\theta) = \underbrace{-mgR\cos\theta}_{\text{gravité : minimum en bas}}\; \underbrace{-\,\tfrac{1}{2}m\omega^2R^2\sin^2\theta}_{\text{centrifuge } -\frac12 m\omega^2\rho^2\text{ : baisse loin de l'axe}}$$
+> Imagine une bille qui roule dans ce profil :
+> - **Équilibre** : $V'_{\text{eff}}(\theta_0) = 0$ (pente nulle).
+> - **Stable** : $V''_{\text{eff}}(\theta_0) > 0$ (creux). **Instable** : $V''_{\text{eff}}(\theta_0) < 0$ (bosse).
+> - C'est le même critère qu'au point 6, car $V''_{\text{eff}}(\theta_0) = mR^2\,\kappa$.
+>
+> Les courbes de $V_{\text{eff}}$ sont sur le schéma à la fin de la correction.
