@@ -101,9 +101,9 @@ Algèbre + physique ≥ **10.25**.
 
 | Session | Branche | À faire | Résultat | Temps | Ce qui a bloqué |
 | :-: | :--- | :--- | :-: | :-: | :--- |
-| 1 | Physique | [[Serie_Phys_5_Corps_Solide\|Module 5]] : Ex 1 et 2 (inertie, Steiner, roulement) |  |  |  |
-| 2 | Algèbre | [[Serie_Condensee_5_Bases_Changement_Rang\|SC5]] : théorie partie 2, puis Ex 5 à 8 (matrice de T, noyau, image, rang) |  |  |  |
-| 3 | Physique | [[Serie_Phys_5_Corps_Solide\|Module 5]] : Ex 3 (poulie à deux masses) |  |  |  |
+| 1 | Physique | [[Serie_Phys_5_Corps_Solide\|Module 5]] : Ex 1 et 2 (inertie, Steiner, roulement) | x |  |  |
+| 2 | Algèbre | [[Serie_Condensee_5_Bases_Changement_Rang\|SC5]] : théorie partie 2, puis Ex 5 à 8 (matrice de T, noyau, image, rang) | x |  |  |
+| 3 | Physique | [[Serie_Phys_5_Corps_Solide\|Module 5]] : Ex 3 (poulie à deux masses) | x |  |  |
 
 ## Jeudi 31 décembre (matin)
 

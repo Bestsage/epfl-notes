@@ -127,8 +127,19 @@ tags:
 > $$\boxed{\left(m_2R^2+\tfrac12MR^2+m_1d^2\right)\ddot\theta=m_1gd\cos\theta-m_2gR}$$
 > b) $\cos\theta_0=\dfrac{m_2R}{m_1d}$, possible si $m_2R<m_1d$. Deux solutions $\pm\theta_0$. En posant $f(\theta)$ le membre de droite, $f'(\theta_0)=-m_1gd\sin\theta_0$ : **stable pour $\theta_0>0$** ($m_1$ sous l'horizontale), instable pour $-\theta_0$.
 >
-> c) $\theta=\theta_0+\varepsilon$ :
+> c) On pose $I=m_2R^2+\frac12MR^2+m_1d^2$ et $\theta=\theta_0+\varepsilon$ avec $\varepsilon$ petit. Comme $\theta_0$ est constant, $\ddot\theta=\ddot\varepsilon$ :
+> $$I\ddot\varepsilon=m_1gd\cos(\theta_0+\varepsilon)-m_2gR$$
+> Formule d'addition, puis $\cos\varepsilon\approx1$ et $\sin\varepsilon\approx\varepsilon$ (**c'est de là que vient le sinus**) :
+> $$\cos(\theta_0+\varepsilon)=\cos\theta_0\cos\varepsilon-\sin\theta_0\sin\varepsilon\approx\cos\theta_0-\varepsilon\sin\theta_0$$
+> On remplace :
+> $$I\ddot\varepsilon=\underbrace{m_1gd\cos\theta_0-m_2gR}_{=\,0\text{ (équilibre, voir b)}}-m_1gd\sin\theta_0\,\varepsilon$$
+> On reconnaît l'oscillateur harmonique $\ddot\varepsilon+\omega^2\varepsilon=0$ :
+> $$\ddot\varepsilon+\frac{m_1gd\sin\theta_0}{I}\,\varepsilon=0$$
+> d'où, avec $\sin\theta_0>0$ (équilibre stable) :
 > $$\omega=\sqrt{\frac{m_1gd\sin\theta_0}{m_2R^2+\frac12MR^2+m_1d^2}}$$
+>
+> *Raccourci (Taylor à l'ordre 1) :* $f(\theta_0+\varepsilon)\approx f(\theta_0)+f'(\theta_0)\,\varepsilon$ avec $f(\theta_0)=0$, donc $\omega^2=-f'(\theta_0)/I$.
+>
 > *Dans les notes manuscrites, la dernière page échange $m_1$ et $m_2$ dans le dénominateur : garde la version ci-dessus.*
 
 ---

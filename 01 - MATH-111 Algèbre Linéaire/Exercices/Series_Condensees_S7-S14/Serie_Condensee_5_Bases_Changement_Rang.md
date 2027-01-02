@@ -200,8 +200,10 @@ tags:
 
 ### Exercice 6 — Noyau et image sur des polynômes `[HW8 Ex 6]`
 - [ ] $T:\mathbb R[t]_{\le3}\to\mathbb R[t]_{\le2}$, $T(a+bt+ct^2+dt^3)=(a+b+c+d)+(a+b)t+(c+d)t^2$.
-  a) Dimension et base de $\operatorname{Im}T$. b) Coordonnées de $7+5t+2t^2$ dans cette base.
-  c) Dimension et base de $\operatorname{Ker}T$. d) Coordonnées de $2-2t-5t^2+5t^3$ dans cette base.
+  a) Dimension et base de $\operatorname{Im}T$. 
+  b) Coordonnées de $7+5t+2t^2$ dans cette base.
+  c) Dimension et base de $\operatorname{Ker}T$. 
+  d) Coordonnées de $2-2t-5t^2+5t^3$ dans cette base.
 
 > [!tip]- Indice
 > Calcule $T$ sur $1,t,t^2,t^3$ : il y a des doublons.

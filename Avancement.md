@@ -124,9 +124,8 @@ function lignes(liste, parent) {
     }
 }
 
-function bloc(titre, liste, ouvert) {
+function bloc(titre, liste) {
     const details = dv.el("details", "");
-    details.open = ouvert;
     const resume = details.createEl("summary", { text: `${titre} (${compte(liste)}/${liste.length})` });
     resume.style.cssText = "cursor:pointer;font-weight:600;margin:8px 0";
     lignes(liste, details);
@@ -151,7 +150,6 @@ if (retard.length) {
 dv.header(2, "Tous les jours");
 for (const jour of new Set(sessions.map(s => s.jour))) {
     const liste = sessions.filter(s => s.jour === jour);
-    const passe = liste[0].date && liste[0].date < aujourdhui;
-    bloc(jour, liste, !passe && jour !== cible?.jour);
+    bloc(jour, liste);
 }
 ```
